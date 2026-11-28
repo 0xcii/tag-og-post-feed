@@ -35,6 +35,26 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
+          "author": "The Defiant",
+          "description": "World Liberty says some traders reported that positions showing a profit before closure settled at a loss. Binance has not publicly confirmed how it priced the exits.",
+          "link": "https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets",
+          "publishedOn": "2026-11-28T12:50:21.000Z",
+          "wordCount": null,
+          "title": "World Liberty Says Binance Closed WLFI Futures Bets",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
+          "author": "The Defiant",
+          "description": "The exploratory project would start with the Brazil–South Korea and Hong Kong–South Korea payment corridors.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot",
+          "publishedOn": "2026-11-28T12:10:34.000Z",
+          "wordCount": null,
+          "title": "BNB Chain Names Woori Bank in Planned Stablecoin Pilot",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn",
           "author": "The Defiant",
           "description": "Dolomite’s Ethereum lending contract held about 45,500 USD1 shortly after 4 a.m. ET Saturday, with the market’s borrow rate near 35% APY.",
@@ -1012,26 +1032,6 @@
           "publishedOn": "2026-11-25T17:36:45.000Z",
           "wordCount": null,
           "title": "Braiins Says Attacker Hijacked Hashrate at 1,000+ Sites",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/base-drives-morpho-blue-s-66-monthly-fee-increase",
-          "author": "The Defiant",
-          "description": "Base accounted for 83% of the increase in a metric combining borrower interest and liquidation bonuses—not Morpho’s own revenue.",
-          "link": "https://thedefiant.io/news/defi/base-drives-morpho-blue-s-66-monthly-fee-increase",
-          "publishedOn": "2026-11-25T17:28:03.000Z",
-          "wordCount": null,
-          "title": "Base Drives Morpho Blue’s 66% Monthly Fee Increase",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/tokens/bitway-s-btw-rallies-nearly-84-as-bitcoin-drops-7",
-          "author": "The Defiant",
-          "description": "CoinGecko reports $6.49 million in daily trading against a $1.35 billion circulating valuation, while the rebound has yet to erase BTW's 30-day loss.",
-          "link": "https://thedefiant.io/news/tokens/bitway-s-btw-rallies-nearly-84-as-bitcoin-drops-7",
-          "publishedOn": "2026-11-25T17:13:44.000Z",
-          "wordCount": null,
-          "title": "Bitway's BTW Rallies Nearly 84% as Bitcoin Drops 7%",
           "imageUrl": null
         }
       ]

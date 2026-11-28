@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-28T09:48:58.007Z</id>
+    <id>urn:2026-11-28T17:56:53.928Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-28T09:48:58.007Z</updated>
+    <updated>2026-11-28T17:56:53.928Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[World Liberty Says Binance Closed WLFI Futures Bets]]></title>
+        <id>https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets</id>
+        <link href="https://thedefiant.io/news/markets/world-liberty-says-binance-closed-wlfi-futures-bets"/>
+        <updated>2026-11-28T12:50:21.000Z</updated>
+        <summary type="html"><![CDATA[World Liberty says some traders reported that positions showing a profit before closure settled at a loss. Binance has not publicly confirmed how it priced the exits.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BNB Chain Names Woori Bank in Planned Stablecoin Pilot]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/bnb-chain-names-woori-bank-in-planned-stablecoin-pilot"/>
+        <updated>2026-11-28T12:10:34.000Z</updated>
+        <summary type="html"><![CDATA[The exploratory project would start with the Brazil–South Korea and Hong Kong–South Korea payment corridors.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Dolomite’s USD1 Liquidity Thins After 24.6M Withdrawn]]></title>
         <id>https://thedefiant.io/news/defi/dolomite-s-usd1-liquidity-thins-after-24-6m-withdrawn</id>
@@ -981,26 +1001,6 @@
         <link href="https://thedefiant.io/news/security/braiins-says-attacker-hijacked-hashrate-at-1-000-sites"/>
         <updated>2026-11-25T17:36:45.000Z</updated>
         <summary type="html"><![CDATA[The pool operator says unencrypted connections let an impostor divert miners' work, and urges operators to secure primary and backup pool links.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Base Drives Morpho Blue’s 66% Monthly Fee Increase]]></title>
-        <id>https://thedefiant.io/news/defi/base-drives-morpho-blue-s-66-monthly-fee-increase</id>
-        <link href="https://thedefiant.io/news/defi/base-drives-morpho-blue-s-66-monthly-fee-increase"/>
-        <updated>2026-11-25T17:28:03.000Z</updated>
-        <summary type="html"><![CDATA[Base accounted for 83% of the increase in a metric combining borrower interest and liquidation bonuses—not Morpho’s own revenue.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitway's BTW Rallies Nearly 84% as Bitcoin Drops 7%]]></title>
-        <id>https://thedefiant.io/news/tokens/bitway-s-btw-rallies-nearly-84-as-bitcoin-drops-7</id>
-        <link href="https://thedefiant.io/news/tokens/bitway-s-btw-rallies-nearly-84-as-bitcoin-drops-7"/>
-        <updated>2026-11-25T17:13:44.000Z</updated>
-        <summary type="html"><![CDATA[CoinGecko reports $6.49 million in daily trading against a $1.35 billion circulating valuation, while the rebound has yet to erase BTW's 30-day loss.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
