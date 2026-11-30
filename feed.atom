@@ -1,10 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-29T22:28:34.280Z</id>
+    <id>urn:2026-11-30T03:56:44.423Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-29T22:28:34.280Z</updated>
+    <updated>2026-11-30T03:56:44.423Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%]]></title>
+        <id>https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43</id>
+        <link href="https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43"/>
+        <updated>2026-11-30T03:28:43.000Z</updated>
+        <summary type="html"><![CDATA[The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[South Korea’s Upbit and Bithumb Set to Delist BLUR]]></title>
+        <id>https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur</id>
+        <link href="https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur"/>
+        <updated>2026-11-30T02:41:18.000Z</updated>
+        <summary type="html"><![CDATA[The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sakana AI Sets Up Defense and Intelligence Subsidiary]]></title>
+        <id>https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary</id>
+        <link href="https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary"/>
+        <updated>2026-11-30T02:11:13.000Z</updated>
+        <summary type="html"><![CDATA[The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000"/>
+        <updated>2026-11-30T00:39:18.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Huawei Convicted in US Sanctions and Fraud Case]]></title>
+        <id>https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case</id>
+        <link href="https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case"/>
+        <updated>2026-11-29T22:54:36.000Z</updated>
+        <summary type="html"><![CDATA[A Brooklyn jury found Huawei guilty on 10 counts and cleared it of racketeering conspiracy. The company and three subsidiaries face financial penalties at sentencing.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptographers Form Group to Advise on Disclosing Breaks]]></title>
+        <id>https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks</id>
+        <link href="https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks"/>
+        <updated>2026-11-29T22:43:05.000Z</updated>
+        <summary type="html"><![CDATA[The 21-member group includes organizers of a private MIT workshop. Its website does not identify a break, and Coinbase says it sees no immediate, practical threat.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin Heads for Its Worst Month Since June 2022]]></title>
         <id>https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022</id>
@@ -941,66 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers"/>
         <updated>2026-11-25T21:42:02.000Z</updated>
         <summary type="html"><![CDATA[The API preview promises confidential computing and verifiable controls. NEAR AI's founder argues that checking the computing environment is only part of the trust question.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Neuralink Says FDA Approved Pivotal Brain-Implant Trial]]></title>
-        <id>https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial</id>
-        <link href="https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial"/>
-        <updated>2026-11-25T21:15:03.000Z</updated>
-        <summary type="html"><![CDATA[The LINK study is recruiting adults with ALS in the US to test digital-device control. The N1 implant remains investigational.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Venice Token Gains 33% While Bitcoin and TAO Retreat]]></title>
-        <id>https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat</id>
-        <link href="https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat"/>
-        <updated>2026-11-25T21:14:30.000Z</updated>
-        <summary type="html"><![CDATA[Founder Erik Voorhees says Venice's annualized revenue has passed $200 million as the AI platform adds two ways to burn VVV.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sky’s Rune Pursues stUSDS Deal as Withdrawal Squeeze Persists]]></title>
-        <id>https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists</id>
-        <link href="https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists"/>
-        <updated>2026-11-25T20:06:17.000Z</updated>
-        <summary type="html"><![CDATA[The Sky co-founder previously said he owed about 77 million USDS and was exploring direct SKY sales to institutional investors to fund repayment.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[1Password Says Breach Exposed Account Data, Not Vaults]]></title>
-        <id>https://thedefiant.io/news/security/1password-says-breach-exposed-account-data-not-vaults</id>
-        <link href="https://thedefiant.io/news/security/1password-says-breach-exposed-account-data-not-vaults"/>
-        <updated>2026-11-25T19:29:48.000Z</updated>
-        <summary type="html"><![CDATA[The company says an attacker copied account information for a subset of customers through a compromised employee GitHub account. It advises vigilance against phishing, not password resets.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fidelity Files for Spot Chainlink Fund on Nasdaq]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-spot-chainlink-fund-on-nasdaq</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-spot-chainlink-fund-on-nasdaq"/>
-        <updated>2026-11-25T19:05:25.000Z</updated>
-        <summary type="html"><![CDATA[The proposed LINK product would hold tokens directly without staking them, joining a market already served by Grayscale and Bitwise. The filing is not a launch.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US Bitcoin Reserve Bill Reaches House Union Calendar]]></title>
-        <id>https://thedefiant.io/news/regulation/us-bitcoin-reserve-bill-reaches-house-union-calendar</id>
-        <link href="https://thedefiant.io/news/regulation/us-bitcoin-reserve-bill-reaches-house-union-calendar"/>
-        <updated>2026-11-25T19:05:10.000Z</updated>
-        <summary type="html"><![CDATA[Section 5 calls for federally acquired reserve bitcoin to be held for 20 years from enactment. House passage remains pending.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

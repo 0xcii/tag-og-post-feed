@@ -35,6 +35,66 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+          "author": "The Defiant",
+          "description": "The Bitcoin sidechain’s explorer showed 2,443.55 BTC in reserves after the withdrawals, just above the 2,443.28 L-BTC in circulation.",
+          "link": "https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43",
+          "publishedOn": "2026-11-30T03:28:43.000Z",
+          "wordCount": null,
+          "title": "Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+          "author": "The Defiant",
+          "description": "The two exchanges will cancel open orders when trading stops, but plan to keep standard BLUR withdrawals available until late December.",
+          "link": "https://thedefiant.io/news/cefi/south-korea-s-upbit-and-bithumb-set-to-delist-blur",
+          "publishedOn": "2026-11-30T02:41:18.000Z",
+          "wordCount": null,
+          "title": "South Korea’s Upbit and Bithumb Set to Delist BLUR",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+          "author": "The Defiant",
+          "description": "The Tokyo-based AI developer already works with Japan’s Ministry of Defense and says the new unit will help it handle classified information.",
+          "link": "https://thedefiant.io/frontier/ai/sakana-ai-sets-up-defense-and-intelligence-subsidiary",
+          "publishedOn": "2026-11-30T02:11:13.000Z",
+          "wordCount": null,
+          "title": "Sakana AI Sets Up Defense and Intelligence Subsidiary",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
+          "author": "The Defiant",
+          "description": "Bitcoin fell 30.7% from its Oct. 4 close on Coinbase. Only a nine-week slide in 2022 lasted longer in Bitfinex data going back to 2014.",
+          "link": "https://thedefiant.io/news/markets/bitcoin-posts-eighth-straight-weekly-loss-ends-below-60-000",
+          "publishedOn": "2026-11-30T00:39:18.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Posts Eighth Straight Weekly Loss, Ends Below $60,000",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
+          "author": "The Defiant",
+          "description": "A Brooklyn jury found Huawei guilty on 10 counts and cleared it of racketeering conspiracy. The company and three subsidiaries face financial penalties at sentencing.",
+          "link": "https://thedefiant.io/frontier/regulation/huawei-convicted-in-us-sanctions-and-fraud-case",
+          "publishedOn": "2026-11-29T22:54:36.000Z",
+          "wordCount": null,
+          "title": "Huawei Convicted in US Sanctions and Fraud Case",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
+          "author": "The Defiant",
+          "description": "The 21-member group includes organizers of a private MIT workshop. Its website does not identify a break, and Coinbase says it sees no immediate, practical threat.",
+          "link": "https://thedefiant.io/news/security/cryptographers-form-group-to-advise-on-disclosing-breaks",
+          "publishedOn": "2026-11-29T22:43:05.000Z",
+          "wordCount": null,
+          "title": "Cryptographers Form Group to Advise on Disclosing Breaks",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
           "author": "The Defiant",
           "description": "Bitcoin was down 22.7% in November as of Sunday afternoon. Only six completed months in Coinbase Exchange data going back to 2015 had steeper losses.",
@@ -972,66 +1032,6 @@
           "publishedOn": "2026-11-25T21:42:02.000Z",
           "wordCount": null,
           "title": "OpenAI Tests Private Inference With Select Customers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial",
-          "author": "The Defiant",
-          "description": "The LINK study is recruiting adults with ALS in the US to test digital-device control. The N1 implant remains investigational.",
-          "link": "https://thedefiant.io/frontier/technology/neuralink-says-fda-approved-pivotal-brain-implant-trial",
-          "publishedOn": "2026-11-25T21:15:03.000Z",
-          "wordCount": null,
-          "title": "Neuralink Says FDA Approved Pivotal Brain-Implant Trial",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat",
-          "author": "The Defiant",
-          "description": "Founder Erik Voorhees says Venice's annualized revenue has passed $200 million as the AI platform adds two ways to burn VVV.",
-          "link": "https://thedefiant.io/news/markets/venice-token-gains-33-while-bitcoin-and-tao-retreat",
-          "publishedOn": "2026-11-25T21:14:30.000Z",
-          "wordCount": null,
-          "title": "Venice Token Gains 33% While Bitcoin and TAO Retreat",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists",
-          "author": "The Defiant",
-          "description": "The Sky co-founder previously said he owed about 77 million USDS and was exploring direct SKY sales to institutional investors to fund repayment.",
-          "link": "https://thedefiant.io/news/defi/sky-s-rune-pursues-stusds-deal-as-withdrawal-squeeze-persists",
-          "publishedOn": "2026-11-25T20:06:17.000Z",
-          "wordCount": null,
-          "title": "Sky’s Rune Pursues stUSDS Deal as Withdrawal Squeeze Persists",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/1password-says-breach-exposed-account-data-not-vaults",
-          "author": "The Defiant",
-          "description": "The company says an attacker copied account information for a subset of customers through a compromised employee GitHub account. It advises vigilance against phishing, not password resets.",
-          "link": "https://thedefiant.io/news/security/1password-says-breach-exposed-account-data-not-vaults",
-          "publishedOn": "2026-11-25T19:29:48.000Z",
-          "wordCount": null,
-          "title": "1Password Says Breach Exposed Account Data, Not Vaults",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-spot-chainlink-fund-on-nasdaq",
-          "author": "The Defiant",
-          "description": "The proposed LINK product would hold tokens directly without staking them, joining a market already served by Grayscale and Bitwise. The filing is not a launch.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-files-for-spot-chainlink-fund-on-nasdaq",
-          "publishedOn": "2026-11-25T19:05:25.000Z",
-          "wordCount": null,
-          "title": "Fidelity Files for Spot Chainlink Fund on Nasdaq",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/us-bitcoin-reserve-bill-reaches-house-union-calendar",
-          "author": "The Defiant",
-          "description": "Section 5 calls for federally acquired reserve bitcoin to be held for 20 years from enactment. House passage remains pending.",
-          "link": "https://thedefiant.io/news/regulation/us-bitcoin-reserve-bill-reaches-house-union-calendar",
-          "publishedOn": "2026-11-25T19:05:10.000Z",
-          "wordCount": null,
-          "title": "US Bitcoin Reserve Bill Reaches House Union Calendar",
           "imageUrl": null
         }
       ]
