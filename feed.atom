@@ -1,10 +1,140 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-30T03:56:44.423Z</id>
+    <id>urn:2026-11-30T15:00:19.396Z</id>
     <title>web3::cave</title>
-    <updated>2026-11-30T03:56:44.423Z</updated>
+    <updated>2026-11-30T15:00:19.396Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Anthropic Shares Jump 8.8%, Extending Post-IPO Rebound]]></title>
+        <id>https://thedefiant.io/frontier/markets/anthropic-shares-jump-8-8-extending-post-ipo-rebound</id>
+        <link href="https://thedefiant.io/frontier/markets/anthropic-shares-jump-8-8-extending-post-ipo-rebound"/>
+        <updated>2026-11-30T14:55:55.000Z</updated>
+        <summary type="html"><![CDATA[The Claude developer traded near $100 early Monday, about 20% above its $83 offer price but still below its opening trade on debut day.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Galaxy-Led Group to Buy 3.2 Billion SKY Tokens to Help Repay stUSDS Loan]]></title>
+        <id>https://thedefiant.io/news/defi/galaxy-led-group-to-buy-3-2-billion-sky-tokens-to-help-repay-stusds-loan</id>
+        <link href="https://thedefiant.io/news/defi/galaxy-led-group-to-buy-3-2-billion-sky-tokens-to-help-repay-stusds-loan"/>
+        <updated>2026-11-30T14:46:44.000Z</updated>
+        <summary type="html"><![CDATA[The foundation says about $69 million of the proceeds would go toward the pool’s largest loan. Direct withdrawals were still unavailable Monday morning.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia to Require Fleet Intelligence for Non-US Neoclouds]]></title>
+        <id>https://thedefiant.io/frontier/ai/nvidia-to-require-fleet-intelligence-for-non-us-neoclouds</id>
+        <link href="https://thedefiant.io/frontier/ai/nvidia-to-require-fleet-intelligence-for-non-us-neoclouds"/>
+        <updated>2026-11-30T14:26:11.000Z</updated>
+        <summary type="html"><![CDATA[Nvidia says the previously optional software helps operators verify chip locations for audits. New US licensing rules also target remote access.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kobeissi Doubts Unpublished Finding Affects Bitcoin or Ethereum Today]]></title>
+        <id>https://thedefiant.io/news/security/kobeissi-doubts-unpublished-finding-affects-bitcoin-or-ethereum-today</id>
+        <link href="https://thedefiant.io/news/security/kobeissi-doubts-unpublished-finding-affects-bitcoin-or-ethereum-today"/>
+        <updated>2026-11-30T13:39:06.000Z</updated>
+        <summary type="html"><![CDATA[The applied cryptographer called the finding “very significant” and said he expects Anthropic to publish it this week. The company has not confirmed the release.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Binance Wallet Adds Bitwise’s Leveraged Credit Vault]]></title>
+        <id>https://thedefiant.io/converge/defi/binance-wallet-adds-bitwise-s-leveraged-credit-vault</id>
+        <link href="https://thedefiant.io/converge/defi/binance-wallet-adds-bitwise-s-leveraged-credit-vault"/>
+        <updated>2026-11-30T13:30:24.000Z</updated>
+        <summary type="html"><![CDATA[Bitwise says PPLUS borrows to target a net annual yield of 10%+ on tokenized credit. Only eligible non-US persons can invest.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Researcher Claims Classical Attack on a Narrow Form of LWE]]></title>
+        <id>https://thedefiant.io/news/security/researcher-claims-classical-attack-on-a-narrow-form-of-lwe</id>
+        <link href="https://thedefiant.io/news/security/researcher-claims-classical-attack-on-a-narrow-form-of-lwe"/>
+        <updated>2026-11-30T12:59:02.000Z</updated>
+        <summary type="html"><![CDATA[Lukasz Olejnik’s claim covers a restricted case in which the errors can take just three values. His announcement does not show a break of ML-KEM or ML-DSA.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Core Scientific Secures $1.125B Bridge for Data Centers]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/core-scientific-secures-1-125b-bridge-for-data-centers</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/core-scientific-secures-1-125b-bridge-for-data-centers"/>
+        <updated>2026-11-30T12:24:22.000Z</updated>
+        <summary type="html"><![CDATA[The company drew $925 million at closing to fund data center development as it winds down bitcoin mining and pursues project bonds.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[France’s Commercial Paper Market Readies Tokenized Issues]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/france-s-commercial-paper-market-readies-tokenized-issues"/>
+        <updated>2026-11-30T11:27:54.000Z</updated>
+        <summary type="html"><![CDATA[The Banque de France expects the first live issues in December under a plan announced in 2025 that targets a wider migration by 2028.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS Takes Aim at Microsoft Office With Three AI Apps]]></title>
+        <id>https://thedefiant.io/frontier/ai/aws-takes-aim-at-microsoft-office-with-three-ai-apps</id>
+        <link href="https://thedefiant.io/frontier/ai/aws-takes-aim-at-microsoft-office-with-three-ai-apps"/>
+        <updated>2026-11-30T11:09:43.000Z</updated>
+        <summary type="html"><![CDATA[Quick Docs opens to approved customers in December, with spreadsheet and presentation previews planned for January.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[South Korea’s Crypto Tax Delay Clears Key Committee]]></title>
+        <id>https://thedefiant.io/news/regulation/south-korea-s-crypto-tax-delay-clears-key-committee</id>
+        <link href="https://thedefiant.io/news/regulation/south-korea-s-crypto-tax-delay-clears-key-committee"/>
+        <updated>2026-11-30T10:44:24.000Z</updated>
+        <summary type="html"><![CDATA[The bill would let South Korean tax residents carry eligible crypto losses forward for three tax years. The tax is still set to start Jan. 1, 2027, unless the bill becomes law.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[598.5 BTC From Liquid’s September Hack Moves Again]]></title>
+        <id>https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again</id>
+        <link href="https://thedefiant.io/news/hacks/598-5-btc-from-liquid-s-september-hack-moves-again"/>
+        <updated>2026-11-30T07:49:27.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin records trace the funds to the address that kept them after 3,400 BTC was returned. The largest transfer, 578.5 BTC, remains unspent.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chainlink Set to End CCIP Support for 11 Blockchains]]></title>
+        <id>https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains</id>
+        <link href="https://thedefiant.io/news/infrastructure/chainlink-set-to-end-ccip-support-for-11-blockchains"/>
+        <updated>2026-11-30T06:42:03.000Z</updated>
+        <summary type="html"><![CDATA[The Nov. 30 cutoff affects token transfers and messages in both directions for networks including Core, Abstract and Zora. It does not shut down the chains themselves.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Japan’s Ueda Signals Possible December Rate Hike]]></title>
+        <id>https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike</id>
+        <link href="https://thedefiant.io/news/markets/bank-of-japan-s-ueda-signals-possible-december-rate-hike"/>
+        <updated>2026-11-30T05:42:57.000Z</updated>
+        <summary type="html"><![CDATA[The Bank of Japan’s policy rate is around 1.25%. A hike could make yen-funded trades more expensive, with potential spillovers into crypto.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Liquid Confirms Large Peg-Outs as L-BTC Supply Falls 43%]]></title>
         <id>https://thedefiant.io/news/security/liquid-confirms-large-peg-outs-as-l-btc-supply-falls-43</id>
@@ -871,136 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/wsj-nvidia-s-ex-sales-chief-dated-super-micro-executive"/>
         <updated>2026-11-26T06:18:13.000Z</updated>
         <summary type="html"><![CDATA[Jay Puri and Cenly Chen dealt with each other as Super Micro sought Nvidia chips, the Journal reported. Neither was among the three defendants the Justice Department named in March.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia Sells Top AI Chips to Chinese-Owned US Firms: CBS]]></title>
-        <id>https://thedefiant.io/frontier/ai/nvidia-sells-top-ai-chips-to-chinese-owned-us-firms-cbs</id>
-        <link href="https://thedefiant.io/frontier/ai/nvidia-sells-top-ai-chips-to-chinese-owned-us-firms-cbs"/>
-        <updated>2026-11-26T06:17:03.000Z</updated>
-        <summary type="html"><![CDATA[The report identifies two California partners, RiCloud AI and Aivres. It does not allege that Nvidia’s sales to either company violated export controls.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post: Pentagon Weighed Wartime Law to Pressure Nvidia]]></title>
-        <id>https://thedefiant.io/frontier/technology/post-pentagon-weighed-wartime-law-to-pressure-nvidia</id>
-        <link href="https://thedefiant.io/frontier/technology/post-pentagon-weighed-wartime-law-to-pressure-nvidia"/>
-        <updated>2026-11-26T06:10:12.000Z</updated>
-        <summary type="html"><![CDATA[The Pentagon denied the reported talks about using production powers to secure Jensen Huang’s return as CEO.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon’s Trainium3 Shows Cost Edge in AI Benchmark]]></title>
-        <id>https://thedefiant.io/frontier/ai/amazon-s-trainium3-shows-cost-edge-in-ai-benchmark</id>
-        <link href="https://thedefiant.io/frontier/ai/amazon-s-trainium3-shows-cost-edge-in-ai-benchmark"/>
-        <updated>2026-11-26T05:59:29.000Z</updated>
-        <summary type="html"><![CDATA[SemiAnalysis reported 2.28 times as many tokens per dollar as Nvidia’s GB300 NVL72 at one test point, using modeled costs rather than cloud rates.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zakura Urges Zcash to Cut Off Sapling Deposits Sooner]]></title>
-        <id>https://thedefiant.io/news/blockchains/zakura-urges-zcash-to-cut-off-sapling-deposits-sooner</id>
-        <link href="https://thedefiant.io/news/blockchains/zakura-urges-zcash-to-cut-off-sapling-deposits-sooner"/>
-        <updated>2026-11-26T05:59:22.000Z</updated>
-        <summary type="html"><![CDATA[About 376,530 ZEC remained in the legacy privacy pool on Thursday. The proposed deposit cutoff would leave withdrawals open.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lido Widens Operator Penalties After Slashing Exposed Gap]]></title>
-        <id>https://thedefiant.io/news/defi/lido-widens-operator-penalties-after-slashing-exposed-gap</id>
-        <link href="https://thedefiant.io/news/defi/lido-widens-operator-penalties-after-slashing-exposed-gap"/>
-        <updated>2026-11-26T05:56:38.000Z</updated>
-        <summary type="html"><![CDATA[A Nov. 23 vote expanded the community staking committee's powers, but recovery beyond an operator's collateral can still depend on future rewards or bond top-ups.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tempo's Native Multisig Goes Live on Testnet]]></title>
-        <id>https://thedefiant.io/news/blockchains/tempo-s-native-multisig-goes-live-on-testnet</id>
-        <link href="https://thedefiant.io/news/blockchains/tempo-s-native-multisig-goes-live-on-testnet"/>
-        <updated>2026-11-26T01:09:41.000Z</updated>
-        <summary type="html"><![CDATA[Configurable accounts add approval thresholds and key changes without moving funds. Mainnet activation is scheduled for Dec. 8, and adding signers to existing accounts is optional.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RISC Zero Patch Fixes Critical Proof-Forgery Flaw]]></title>
-        <id>https://thedefiant.io/news/security/risc-zero-patch-fixes-critical-proof-forgery-flaw</id>
-        <link href="https://thedefiant.io/news/security/risc-zero-patch-fixes-critical-proof-forgery-flaw"/>
-        <updated>2026-11-25T23:41:55.000Z</updated>
-        <summary type="html"><![CDATA[The Nov. 10 release requires developers to upgrade and regenerate proofs. Onchain repairs differ for Groth16 verification and set proofs against cached roots.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LayerZero Opens Canton Coin Bridge to BNB Smart Chain]]></title>
-        <id>https://thedefiant.io/news/infrastructure/layerzero-opens-canton-coin-bridge-to-bnb-smart-chain</id>
-        <link href="https://thedefiant.io/news/infrastructure/layerzero-opens-canton-coin-bridge-to-bnb-smart-chain"/>
-        <updated>2026-11-25T23:18:14.000Z</updated>
-        <summary type="html"><![CDATA[Traders can swap bridged CC on PancakeSwap. LayerZero says it is backed one-for-one by native Canton Coin, with LayerZero Labs administering the contracts.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sky Proposes Urgent 25M USDS Transfer to Foundation]]></title>
-        <id>https://thedefiant.io/news/defi/sky-proposes-urgent-25m-usds-transfer-to-foundation</id>
-        <link href="https://thedefiant.io/news/defi/sky-proposes-urgent-25m-usds-transfer-to-foundation"/>
-        <updated>2026-11-25T22:59:12.000Z</updated>
-        <summary type="html"><![CDATA[The funds were already earmarked for the Sky Frontier Foundation. The proposal seeks to accelerate debt repayment as stUSDS withdrawals remain unavailable.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pump.fun Plans 'Block0' Fee on New Launches From Dec. 4]]></title>
-        <id>https://thedefiant.io/news/defi/pump-fun-plans-block0-fee-on-new-launches-from-dec-4</id>
-        <link href="https://thedefiant.io/news/defi/pump-fun-plans-block0-fee-on-new-launches-from-dec-4"/>
-        <updated>2026-11-25T22:43:35.000Z</updated>
-        <summary type="html"><![CDATA[Each coin's creator wallet will be exempt, but other wallets would pay even if the creator controls them. The fee rate remains unannounced.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Convex TVL Falls 33%, More Than Twice Curve's Decline]]></title>
-        <id>https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline</id>
-        <link href="https://thedefiant.io/news/defi/convex-tvl-falls-33-more-than-twice-curve-s-decline"/>
-        <updated>2026-11-25T22:13:33.000Z</updated>
-        <summary type="html"><![CDATA[DefiLlama's daily snapshots show a $188 million contraction over 30 days. The change in dollar value is not a measure of withdrawals.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aaronson Qualifies Unverified AI Factoring Rumors]]></title>
-        <id>https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors</id>
-        <link href="https://thedefiant.io/news/security/aaronson-qualifies-unverified-ai-factoring-rumors"/>
-        <updated>2026-11-25T22:06:15.000Z</updated>
-        <summary type="html"><![CDATA[Ledger's CTO doubts a complete cryptographic break. As of Nov. 25, The Defiant found no public confirmation of a polynomial-time factoring algorithm at either AI lab.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Tests Private Inference With Select Customers]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-tests-private-inference-with-select-customers"/>
-        <updated>2026-11-25T21:42:02.000Z</updated>
-        <summary type="html"><![CDATA[The API preview promises confidential computing and verifiable controls. NEAR AI's founder argues that checking the computing environment is only part of the trust question.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
