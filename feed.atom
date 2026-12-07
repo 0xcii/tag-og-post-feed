@@ -1,10 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-06T19:53:39.744Z</id>
+    <id>urn:2026-12-07T01:44:27.215Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-06T19:53:39.745Z</updated>
+    <updated>2026-12-07T01:44:27.215Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Kairos Traces 9.7% of Reactivated BTC to Exchanges]]></title>
+        <id>https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges</id>
+        <link href="https://thedefiant.io/news/markets/kairos-traces-9-7-of-reactivated-btc-to-exchanges"/>
+        <updated>2026-12-07T00:54:48.000Z</updated>
+        <summary type="html"><![CDATA[The research firm tracked about $2 billion in bitcoin that had gone unspent for at least seven years. Roughly 88% remained in unlabeled wallets.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DOJ Probes Alice Huang Over Foreign Agent Laws: CBS]]></title>
+        <id>https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs</id>
+        <link href="https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs"/>
+        <updated>2026-12-07T00:52:52.000Z</updated>
+        <summary type="html"><![CDATA[The reported FBI inquiry is separate from the Megaspeed chip export investigation. No charges against Alice Huang have been reported.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Posts Ninth Straight Weekly Loss, Tying 2022 Run]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-posts-ninth-straight-weekly-loss-tying-2022-run"/>
+        <updated>2026-12-07T00:43:19.000Z</updated>
+        <summary type="html"><![CDATA[A Sunday rebound above $47,000 wasn't enough to reverse a 22.6% weekly drop on Coinbase.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ethlabs Maps a Path to Post-Quantum Ethereum Accounts]]></title>
+        <id>https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts</id>
+        <link href="https://thedefiant.io/news/security/ethlabs-maps-a-path-to-post-quantum-ethereum-accounts"/>
+        <updated>2026-12-07T00:32:41.000Z</updated>
+        <summary type="html"><![CDATA[Existing smart accounts offer a manual workaround. Ethlabs and the Ethereum Foundation are developing accounts that would use hash-based signatures without waiting for a network upgrade.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US Ether ETF Net Outflows Hit $957 Million in 14 Sessions]]></title>
+        <id>https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions</id>
+        <link href="https://thedefiant.io/news/markets/us-ether-etf-net-outflows-hit-957-million-in-14-sessions"/>
+        <updated>2026-12-06T23:27:25.000Z</updated>
+        <summary type="html"><![CDATA[BlackRock’s ETHA accounted for about 79% of the net withdrawals. Ether fell to $1,242 on Coinbase on Saturday before rebounding.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bebop Says $5.24 Million Frozen After Dec. 5 Exploit]]></title>
+        <id>https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit</id>
+        <link href="https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit"/>
+        <updated>2026-12-06T21:29:09.000Z</updated>
+        <summary type="html"><![CDATA[The trading platform said the attack affected two market makers but did not expose user wallets or token approvals.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Rebounds After 30.5% Slide in Less Than Three Days]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-rebounds-after-30-5-slide-in-less-than-three-days"/>
+        <updated>2026-12-06T21:06:04.000Z</updated>
+        <summary type="html"><![CDATA[Ether fell 23% over the same stretch. OpenAI and Anthropic said their cryptography findings pose no immediate threat to the public but did not name the affected algorithms.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sui Testnet Patch Prepares Post-Quantum Mainnet Signing]]></title>
+        <id>https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing</id>
+        <link href="https://thedefiant.io/news/blockchains/sui-testnet-patch-prepares-post-quantum-mainnet-signing"/>
+        <updated>2026-12-06T20:09:24.000Z</updated>
+        <summary type="html"><![CDATA[The testnet build supports protocol version 145. New controls for regulated coins and stricter signature checks for one public-key format are slated for version 146.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ledger CTO Challenges Ethereum’s BN254 Security Warning]]></title>
         <id>https://thedefiant.io/news/security/ledger-cto-challenges-ethereum-s-bn254-security-warning</id>
@@ -921,86 +1001,6 @@
         <link href="https://thedefiant.io/news/blockchains/about-4-900-btc-moves-from-2009-and-2010-addresses"/>
         <updated>2026-12-04T16:01:26.000Z</updated>
         <summary type="html"><![CDATA[BTCparser logged outgoing funds from 98 early Bitcoin addresses. Thirty-four also appear on a 2020 signature list rebutting Craig Wright’s claim to be Satoshi.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CFTC Proposes New Rules for Direct Derivatives Clearing]]></title>
-        <id>https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing</id>
-        <link href="https://thedefiant.io/converge/regulation/cftc-proposes-new-rules-for-direct-derivatives-clearing"/>
-        <updated>2026-12-04T16:00:46.000Z</updated>
-        <summary type="html"><![CDATA[The retail protection proposal covers marketing, incentives and customer safeguards. A separate final rule governs how the CFTC reviews certain prediction-market contracts.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mercado Bitcoin Targets Dec. 17 for Crypto Withdrawals]]></title>
-        <id>https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals</id>
-        <link href="https://thedefiant.io/news/hacks/mercado-bitcoin-targets-dec-17-for-crypto-withdrawals"/>
-        <updated>2026-12-04T15:52:01.000Z</updated>
-        <summary type="html"><![CDATA[The Brazilian exchange plans to reopen crypto deposits Dec. 11 and credit transfers sent during the pause that followed its November hack.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cosmos Hub Opens Onchain Vote to Slow ATOM Issuance]]></title>
-        <id>https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance</id>
-        <link href="https://thedefiant.io/news/blockchains/cosmos-hub-opens-onchain-vote-to-slow-atom-issuance"/>
-        <updated>2026-12-04T15:25:12.000Z</updated>
-        <summary type="html"><![CDATA[The authors of Proposal 1063 estimate it would bring annualized issuance from about 12.8% to roughly 10%, leaving fewer new ATOM for staking rewards.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethereum Teams Back Dropping Hegotá’s Anti-Censorship Feature]]></title>
-        <id>https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature</id>
-        <link href="https://thedefiant.io/news/blockchains/ethereum-teams-back-dropping-hegot-s-anti-censorship-feature"/>
-        <updated>2026-12-04T15:24:10.000Z</updated>
-        <summary type="html"><![CDATA[Six execution-client teams backed removing FOCIL, leaving formal sign-off to a consensus call. Execution call facilitator Ansgar Dietrichs floated March or April for a smaller upgrade; no date was agreed.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aave’s Savings App Is Open on iOS and Android]]></title>
-        <id>https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android</id>
-        <link href="https://thedefiant.io/news/defi/aave-s-savings-app-is-open-on-ios-and-android"/>
-        <updated>2026-12-04T14:43:13.000Z</updated>
-        <summary type="html"><![CDATA[Aave ended its mobile waitlist on Nov. 25, giving eligible users a way to earn from its lending markets without setting up a separate crypto wallet.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NIST Backs Post-Quantum Standards, Urges Faster Shift]]></title>
-        <id>https://thedefiant.io/frontier/technology/nist-backs-post-quantum-standards-urges-faster-shift</id>
-        <link href="https://thedefiant.io/frontier/technology/nist-backs-post-quantum-standards-urges-faster-shift"/>
-        <updated>2026-12-04T14:01:17.000Z</updated>
-        <summary type="html"><![CDATA[After reviewing Anthropic’s research, the standards agency urged organizations to upgrade critical systems first and said it would issue a more aggressive timetable for deprecating quantum-vulnerable cryptography.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump Urges Congress to End Hearings on Nvidia’s Huang]]></title>
-        <id>https://thedefiant.io/frontier/ai/trump-urges-congress-to-end-hearings-on-nvidia-s-huang</id>
-        <link href="https://thedefiant.io/frontier/ai/trump-urges-congress-to-end-hearings-on-nvidia-s-huang"/>
-        <updated>2026-12-04T13:54:29.000Z</updated>
-        <summary type="html"><![CDATA[Sen. Elizabeth Warren said she would ask other Senate Banking Committee members about a Justice Department referral after the hearing on AI chip exports.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Rises After US Payrolls Fall by 6,000]]></title>
-        <id>https://thedefiant.io/news/markets/bitcoin-rises-after-us-payrolls-fall-by-6-000</id>
-        <link href="https://thedefiant.io/news/markets/bitcoin-rises-after-us-payrolls-fall-by-6-000"/>
-        <updated>2026-12-04T13:40:21.000Z</updated>
-        <summary type="html"><![CDATA[Unemployment edged down to 4.0%, and traders on Kalshi still favored a quarter-point Fed hike next week.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
