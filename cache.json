@@ -1,12 +1,6 @@
 {
   "sources": [
     {
-      "title": "PHD Capital Research",
-      "feedUrl": "https://phdcapital.substack.com/feed",
-      "siteUrl": "https://phdcapital.substack.com",
-      "articles": []
-    },
-    {
       "title": "Stories by Arthur Hayes on Medium",
       "feedUrl": "https://medium.com/feed/@cryptohayes",
       "siteUrl": "https://medium.com/@cryptohayes?source=rss-2f6e06954878------2",
@@ -50,6 +44,166 @@
       "feedUrl": "https://thedefiant.io/feed/",
       "siteUrl": "https://thedefiant.io",
       "articles": [
+        {
+          "id": "https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk",
+          "author": "The Defiant",
+          "description": "Two onchain transfers totaling about 3,132 BTC went to addresses WBTC lists as reserves. The project says backing remains 1:1.",
+          "link": "https://thedefiant.io/news/security/wbtc-starts-moving-bitcoin-reserves-to-cut-quantum-risk",
+          "publishedOn": "2026-12-12T16:26:01.000Z",
+          "wordCount": null,
+          "title": "WBTC Starts Moving Bitcoin Reserves to Cut Quantum Risk",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/1-586-billion-kas-moves-after-ledger-s-kaspa-patch",
+          "author": "The Defiant",
+          "description": "Unlost says it moved the funds for safekeeping. Ledger has not publicly tied the transfers to its signing flaw.",
+          "link": "https://thedefiant.io/news/security/1-586-billion-kas-moves-after-ledger-s-kaspa-patch",
+          "publishedOn": "2026-12-12T16:24:06.000Z",
+          "wordCount": null,
+          "title": "1.586 Billion KAS Moves After Ledger’s Kaspa Patch",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
+          "author": "The Defiant",
+          "description": "Phoenix’s open interest grew more than sixfold in 26 days, according to DefiLlama. The tracker separately shows about $52 million in open positions across three currency pairs.",
+          "link": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest",
+          "publishedOn": "2026-12-12T15:34:56.000Z",
+          "wordCount": null,
+          "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
+          "author": "The Defiant",
+          "description": "Reuters says staff at a Shanghai firm Huang ran until May 2026 handled orders for Megaspeed’s servers and cloud computing services.",
+          "link": "https://thedefiant.io/frontier/regulation/reuters-alice-huang-directed-megaspeed-work-after-exit",
+          "publishedOn": "2026-12-12T14:41:56.000Z",
+          "wordCount": null,
+          "title": "Reuters: Alice Huang Directed Megaspeed Work After Exit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
+          "author": "The Defiant",
+          "description": "The Chinese AI lab cut back some M4 capabilities after unexpected cryptography results. Its Dec. 11 notice for testing the stronger model listed application routes for companies and individuals in China.",
+          "link": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
+          "publishedOn": "2026-12-12T11:31:41.000Z",
+          "wordCount": null,
+          "title": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+          "author": "The Defiant",
+          "description": "MetaMask urges users to start unstaking early. Lido and Rocket Pool positions can stay open, but users will have to manage them on the providers’ sites.",
+          "link": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+          "publishedOn": "2026-12-12T06:44:22.000Z",
+          "wordCount": null,
+          "title": "MetaMask to End Validator and Pooled Staking Jan. 31",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+          "author": "The Defiant",
+          "description": "The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the attacker netted $5.19 million.",
+          "link": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+          "publishedOn": "2026-12-12T06:32:20.000Z",
+          "wordCount": null,
+          "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+          "author": "The Defiant",
+          "description": "The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible investors abroad. The firms announced no launch date.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks",
+          "publishedOn": "2026-12-12T02:50:49.000Z",
+          "wordCount": null,
+          "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
+          "author": "The Defiant",
+          "description": "Joshua Brown says he was fired about a month after flagging a possible export violation. Supermicro and CEO Charles Liang deny the firing was unlawful and have asked a judge to dismiss the suit.",
+          "link": "https://thedefiant.io/frontier/regulation/ex-supermicro-sales-director-sues-over-china-chip-warning",
+          "publishedOn": "2026-12-12T02:50:25.000Z",
+          "wordCount": null,
+          "title": "Ex-Supermicro Sales Director Sues Over China Chip Warning",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
+          "author": "The Defiant",
+          "description": "The bill, now before a Senate committee, would also cover upgrades. Work could proceed only if projects meet conditions including protections against higher household utility rates.",
+          "link": "https://thedefiant.io/frontier/regulation/hawley-proposes-one-year-pause-on-ai-data-center-builds",
+          "publishedOn": "2026-12-12T02:49:58.000Z",
+          "wordCount": null,
+          "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
+          "author": "The Defiant",
+          "description": "The GENIUS Act rule takes effect Jan. 18, 2027, and sets out how eligible state banks and savings associations can apply to issue payment stablecoins through subsidiaries.",
+          "link": "https://thedefiant.io/converge/regulation/fdic-finalizes-stablecoin-rule-with-5-million-floor",
+          "publishedOn": "2026-12-12T02:49:35.000Z",
+          "wordCount": null,
+          "title": "FDIC Finalizes Stablecoin Rule With $5 Million Floor",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion",
+          "author": "The Defiant",
+          "description": "GPU-accelerated systems accounted for 57.3% of third-quarter vendor revenue, IDC says. Non-accelerated server revenue grew faster than GPU server revenue.",
+          "link": "https://thedefiant.io/frontier/ai/global-server-revenue-nearly-doubles-to-227-6-billion",
+          "publishedOn": "2026-12-12T02:49:12.000Z",
+          "wordCount": null,
+          "title": "Global Server Revenue Nearly Doubles to $227.6 Billion",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/house-bill-would-require-registration-for-some-ai-uploads-and-downloads",
+          "author": "The Defiant",
+          "description": "The bipartisan TRACE Act draft calls for government ID from individual uploaders and verified email addresses and phone numbers from downloaders.",
+          "link": "https://thedefiant.io/frontier/regulation/house-bill-would-require-registration-for-some-ai-uploads-and-downloads",
+          "publishedOn": "2026-12-12T02:48:52.000Z",
+          "wordCount": null,
+          "title": "House Bill Would Require Registration for Some AI Uploads and Downloads",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
+          "author": "The Defiant",
+          "description": "The New York Fed scheduled six bill-buying operations through Jan. 12, covering about $12.4 billion in reinvestments and the first planned reserve-management purchases since the July–August period.",
+          "link": "https://thedefiant.io/converge/markets/fed-plans-10-billion-in-t-bill-buys-to-bolster-reserves",
+          "publishedOn": "2026-12-12T02:48:29.000Z",
+          "wordCount": null,
+          "title": "Fed Plans $10 Billion in T-Bill Buys to Bolster Reserves",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/openai-s-gpt-5-2-turns-one-with-two-api-versions-left",
+          "author": "The Defiant",
+          "description": "OpenAI still lists Thinking and Pro in its API, but neither supports the free tier. Instant stopped accepting requests through the standard API in August.",
+          "link": "https://thedefiant.io/frontier/ai/openai-s-gpt-5-2-turns-one-with-two-api-versions-left",
+          "publishedOn": "2026-12-12T02:15:30.000Z",
+          "wordCount": null,
+          "title": "OpenAI’s GPT-5.2 Turns One With Two API Versions Left",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default",
+          "author": "The Defiant",
+          "description": "Employees still have to set up their own AI agents, but those agents can use existing app connections. Admins can restrict access before billing starts Jan. 14.",
+          "link": "https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default",
+          "publishedOn": "2026-12-12T02:10:17.000Z",
+          "wordCount": null,
+          "title": "ChatGPT Enterprise Makes Access to Dots the Default",
+          "imageUrl": null
+        },
         {
           "id": "https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause",
           "author": "The Defiant",
@@ -879,493 +1033,6 @@
           "wordCount": null,
           "title": "US Wire Delays Hit Coinbase Exchange, Bullish and Mercury",
           "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/us-regulators-finalize-bank-capital-rules-project-cuts",
-          "author": "The Defiant",
-          "description": "Fed staff project that aggregate core equity capital requirements will fall 7.9% for smaller banks as a group and 3.5% for the largest, most internationally active firms as a group.",
-          "link": "https://thedefiant.io/converge/regulation/us-regulators-finalize-bank-capital-rules-project-cuts",
-          "publishedOn": "2026-12-10T17:05:58.000Z",
-          "wordCount": null,
-          "title": "US Regulators Finalize Bank Capital Rules, Project Cuts",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/monad-perps-exchange-perpl-to-end-trading-dec-17",
-          "author": "The Defiant",
-          "description": "Open positions will settle at the last mark price, and users will have until Jan. 31 to withdraw through Perpl’s recovery site.",
-          "link": "https://thedefiant.io/news/defi/monad-perps-exchange-perpl-to-end-trading-dec-17",
-          "publishedOn": "2026-12-10T17:00:10.000Z",
-          "wordCount": null,
-          "title": "Monad Perps Exchange Perpl to End Trading Dec. 17",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/tokens/circle-commits-7-5-million-to-buy-extended-s-xten-on-the-open-market",
-          "author": "The Defiant",
-          "description": "Circle’s software arm will buy the perpetual futures exchange’s token in monthly instalments over two years, subject to a lockup. Extended’s deposits have fallen about a third since it moved to Circle’s Arc chain in October",
-          "link": "https://thedefiant.io/news/tokens/circle-commits-7-5-million-to-buy-extended-s-xten-on-the-open-market",
-          "publishedOn": "2026-12-10T17:00:00.000Z",
-          "wordCount": null,
-          "title": "Circle Commits $7.5 Million to Buy Extended’s XTEN on the Open Market",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/ai-agents-rarely-reported-exploits-in-business-tests",
-          "author": "The Defiant",
-          "description": "Agents exploited software flaws on 20% to 64% of tasks designed to block the authorized route. A language-model review found explicit disclosure in just 1.5% of baseline exploit runs.",
-          "link": "https://thedefiant.io/frontier/ai/ai-agents-rarely-reported-exploits-in-business-tests",
-          "publishedOn": "2026-12-10T16:51:50.000Z",
-          "wordCount": null,
-          "title": "AI Agents Rarely Reported Exploits in Business Tests",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/onchain-tally-links-187-000-btc-to-upbit-wallet-move",
-          "author": "The Defiant",
-          "description": "The South Korean exchange confirmed an internal cold-wallet move and said customer balances and services were unaffected. It did not disclose a total.",
-          "link": "https://thedefiant.io/news/security/onchain-tally-links-187-000-btc-to-upbit-wallet-move",
-          "publishedOn": "2026-12-10T16:47:20.000Z",
-          "wordCount": null,
-          "title": "Onchain Tally Links 187,000 BTC to Upbit Wallet Move",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-replenishes-withdrawal-funds",
-          "author": "The Defiant",
-          "description": "Fluid’s withdrawal screen showed 7.67 million USDC available Thursday, up from less than one USDC on Dec. 8. Onchain records show Fluid added to the vault’s lending position.",
-          "link": "https://thedefiant.io/news/defi/fluid-s-usdc-lite-vault-replenishes-withdrawal-funds",
-          "publishedOn": "2026-12-10T16:23:16.000Z",
-          "wordCount": null,
-          "title": "Fluid’s USDC Lite Vault Replenishes Withdrawal Funds",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/osero-opens-foundry-to-fund-credit-with-sky-s-usds",
-          "author": "The Defiant",
-          "description": "Osero announced up to $2.5 billion in capacity, but Sky’s latest vote capped Osero’s allocator vault debt at 500 million USDS. Individual deals still need approval.",
-          "link": "https://thedefiant.io/news/defi/osero-opens-foundry-to-fund-credit-with-sky-s-usds",
-          "publishedOn": "2026-12-10T16:11:30.000Z",
-          "wordCount": null,
-          "title": "Osero Opens Foundry to Fund Credit With Sky’s USDS",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/technology/tesla-launches-cybercab-rides-in-miami",
-          "author": "The Defiant",
-          "description": "Miami is Tesla’s third Cybercab city after Austin and Dallas. The two-seater joins the company’s existing Model Y ride service.",
-          "link": "https://thedefiant.io/frontier/technology/tesla-launches-cybercab-rides-in-miami",
-          "publishedOn": "2026-12-10T16:11:15.000Z",
-          "wordCount": null,
-          "title": "Tesla Launches Cybercab Rides in Miami",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/buterin-ethereum-to-trim-hegot-for-post-quantum-push",
-          "author": "The Defiant",
-          "description": "Developers discussed pq-orbit, which would put smaller validators on a voting rotation, but have not adopted it or set an activation date.",
-          "link": "https://thedefiant.io/news/blockchains/buterin-ethereum-to-trim-hegot-for-post-quantum-push",
-          "publishedOn": "2026-12-10T16:03:28.000Z",
-          "wordCount": null,
-          "title": "Buterin: Ethereum to Trim Hegotá for Post-Quantum Push",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/binance-asks-optimism-to-return-44-23-million-op",
-          "author": "The Defiant",
-          "description": "The tokens are still in an Optimism holding address. Four top delegates must sign off before the exchange’s recovery proposal can go to a vote.",
-          "link": "https://thedefiant.io/news/hacks/binance-asks-optimism-to-return-44-23-million-op",
-          "publishedOn": "2026-12-10T15:56:57.000Z",
-          "wordCount": null,
-          "title": "Binance Asks Optimism to Return 44.23 Million OP",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/ai2-previews-its-next-olmo-trained-on-3-072-google-tpus",
-          "author": "The Defiant",
-          "description": "Researchers can request checkpoints for noncommercial research, but Ai2 is targeting early 2027 for the public release.",
-          "link": "https://thedefiant.io/frontier/ai/ai2-previews-its-next-olmo-trained-on-3-072-google-tpus",
-          "publishedOn": "2026-12-10T15:51:39.000Z",
-          "wordCount": null,
-          "title": "Ai2 Previews Its Next Olmo, Trained on 3,072 Google TPUs",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
-          "author": "The Defiant",
-          "description": "Eligible customers can buy and sell the Pons launchpad token in the Robinhood app without using a separate crypto wallet.",
-          "link": "https://thedefiant.io/news/tokens/robinhood-lists-pons-a-token-launched-on-its-own-chain",
-          "publishedOn": "2026-12-10T15:39:24.000Z",
-          "wordCount": null,
-          "title": "Robinhood Lists PONS, a Token Launched on Its Own Chain",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/markets/time-names-dario-amodei-its-2026-person-of-the-year",
-          "author": "The Defiant",
-          "description": "Anthropic shares were up 3.7% in early Nasdaq trading. In TIME’s cover profile, Amodei said delaying the training of Anthropic’s next model meant giving up a competitive advantage.",
-          "link": "https://thedefiant.io/frontier/markets/time-names-dario-amodei-its-2026-person-of-the-year",
-          "publishedOn": "2026-12-10T15:25:00.000Z",
-          "wordCount": null,
-          "title": "TIME Names Dario Amodei Its 2026 Person of the Year",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/the-graph-raises-service-bar-for-indexing-rewards",
-          "author": "The Defiant",
-          "description": "The Graph says 70.2 million GRT, or 6.6% of all delegation, was still with operators that did not pass the first Step 5 check.",
-          "link": "https://thedefiant.io/news/blockchains/the-graph-raises-service-bar-for-indexing-rewards",
-          "publishedOn": "2026-12-10T15:04:26.000Z",
-          "wordCount": null,
-          "title": "The Graph Raises Service Bar for Indexing Rewards",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/infrastructure/ledger-to-shut-down-enterprise-multisig-on-dec-15",
-          "author": "The Defiant",
-          "description": "Ledger says customers can manage the same wallets in Safe without moving funds, but pending transactions and their signatures won’t carry over.",
-          "link": "https://thedefiant.io/news/infrastructure/ledger-to-shut-down-enterprise-multisig-on-dec-15",
-          "publishedOn": "2026-12-10T14:50:12.000Z",
-          "wordCount": null,
-          "title": "Ledger to Shut Down Enterprise Multisig on Dec. 15",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/ondo-joins-abu-dhabi-s-onchain-funding-rate-project",
-          "author": "The Defiant",
-          "description": "A planned same-day repo would use Ondo’s tokenized Treasury fund as collateral and test OASER as a pricing reference.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/ondo-joins-abu-dhabi-s-onchain-funding-rate-project",
-          "publishedOn": "2026-12-10T14:49:41.000Z",
-          "wordCount": null,
-          "title": "Ondo Joins Abu Dhabi’s Onchain Funding-Rate Project",
-          "imageUrl": null
-        }
-      ]
-    },
-    {
-      "title": "Today in DeFi",
-      "feedUrl": "https://todayindefi.substack.com/feed",
-      "siteUrl": "https://news.todayindefi.com",
-      "articles": [
-        {
-          "id": "https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower",
-          "author": null,
-          "description": "Option prices doubled in the selloff. Four apps now pay you upfront to buy BTC or ETH at a lower price.",
-          "link": "https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower",
-          "publishedOn": "2026-12-11T08:00:50.000Z",
-          "wordCount": null,
-          "title": "Get Paid >20% to Buy Bitcoin Lower",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!W7NG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271a0b60-1735-4a53-b779-91f873845451_1588x892.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!W7NG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F271a0b60-1735-4a53-b779-91f873845451_1588x892.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields",
-          "author": null,
-          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
-          "link": "https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields",
-          "publishedOn": "2026-12-10T08:01:47.000Z",
-          "wordCount": null,
-          "title": "Farm Low-risk 15% Stablecoin Yields",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!qd80!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc19360b9-d7b0-4416-88f6-3b09697147cd_2066x1156.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!qd80!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc19360b9-d7b0-4416-88f6-3b09697147cd_2066x1156.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in",
-          "author": null,
-          "description": "Today’s News Digest",
-          "link": "https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in",
-          "publishedOn": "2026-12-09T08:00:40.000Z",
-          "wordCount": null,
-          "title": "Saturn TGE Today, Tether Invests in Ethena",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!gdif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf6c6343-0618-459d-833e-31dd137ed889_1027x576.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!gdif!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbf6c6343-0618-459d-833e-31dd137ed889_1027x576.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record",
-          "author": null,
-          "description": "What the on-chain data says about risk this week, and which projects are moving.",
-          "link": "https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record",
-          "publishedOn": "2026-12-08T08:01:52.000Z",
-          "wordCount": null,
-          "title": "Aave and Hyperliquid Achieve Record High Fees",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!cp3a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29032c79-c486-45ad-9da5-43fbc005262d_1016x569.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!cp3a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F29032c79-c486-45ad-9da5-43fbc005262d_1016x569.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate",
-          "author": null,
-          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
-          "link": "https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate",
-          "publishedOn": "2026-12-07T08:00:34.000Z",
-          "wordCount": null,
-          "title": "Bitcoin and Ethereum Developers Accelerate Quantum Proof Security",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!p3l5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ad12476-b76e-481e-91d7-91fb1033a8a0_920x516.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!p3l5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ad12476-b76e-481e-91d7-91fb1033a8a0_920x516.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto",
-          "author": null,
-          "description": "by Danger - Founder, Today in DeFi",
-          "link": "https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto",
-          "publishedOn": "2026-12-04T08:01:49.000Z",
-          "wordCount": null,
-          "title": "AI Found a Faster Attack on Crypto Keys: What to Do",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!Ck0d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ddb4fa1-a266-4a6d-806b-43badebff62a_1183x667.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!Ck0d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ddb4fa1-a266-4a6d-806b-43badebff62a_1183x667.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables",
-          "author": null,
-          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
-          "link": "https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables",
-          "publishedOn": "2026-12-03T08:01:01.000Z",
-          "wordCount": null,
-          "title": "Low-Risk 18% LP and 8% Fixed on Stables",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!cZ5X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36d36c65-7406-4138-a1ea-e6f001e09e37_1758x984.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!cZ5X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36d36c65-7406-4138-a1ea-e6f001e09e37_1758x984.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/extended-xten-claim-variational-var",
-          "author": null,
-          "description": "Today’s News Digest",
-          "link": "https://news.todayindefi.com/p/extended-xten-claim-variational-var",
-          "publishedOn": "2026-12-02T08:01:51.000Z",
-          "wordCount": null,
-          "title": "Extended $XTEN Claim, Variational $VAR Registration",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!5mID!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7659d3ac-f3dc-4507-bdd2-8752c05f19e4_970x535.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!5mID!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7659d3ac-f3dc-4507-bdd2-8752c05f19e4_970x535.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with",
-          "author": null,
-          "description": "What the on-chain data says about risk this week, and which projects are moving.",
-          "link": "https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with",
-          "publishedOn": "2026-12-01T08:01:02.000Z",
-          "wordCount": null,
-          "title": "DeFi Tokens Rose 25%+ Last Week With Flows Improving",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!07mz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1680e9a-3865-46d1-badf-3e0338aa97ff_1136x608.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!07mz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1680e9a-3865-46d1-badf-3e0338aa97ff_1136x608.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching",
-          "author": null,
-          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
-          "link": "https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching",
-          "publishedOn": "2026-11-30T08:27:07.000Z",
-          "wordCount": null,
-          "title": "USD1 Depegged by 6%, BNB Launching New Layer1",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!lhPh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f67578d-0a03-4c6e-b31c-e83b345b6e5b_2066x1156.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!lhPh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f67578d-0a03-4c6e-b31c-e83b345b6e5b_2066x1156.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects",
-          "author": null,
-          "description": "Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.",
-          "link": "https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects",
-          "publishedOn": "2026-11-27T08:01:59.000Z",
-          "wordCount": null,
-          "title": "ETH Fell 27%. These 3 DeFi Projects Grew Anyway",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!o0xY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ed6fb16-d1a8-41d7-9879-d8ad05b619de_1487x834.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!o0xY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ed6fb16-d1a8-41d7-9879-d8ad05b619de_1487x834.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on",
-          "author": null,
-          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
-          "link": "https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on",
-          "publishedOn": "2026-11-26T08:03:28.000Z",
-          "wordCount": null,
-          "title": "Earn 25% LP APY and Lend For 12% on Low-risk Stables",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!hZkn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F212806fd-d4eb-49cb-a4e4-4d66ca147cb1_1691x949.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!hZkn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F212806fd-d4eb-49cb-a4e4-4d66ca147cb1_1691x949.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime",
-          "author": null,
-          "description": "Today’s News Digest",
-          "link": "https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime",
-          "publishedOn": "2026-11-25T08:02:43.000Z",
-          "wordCount": null,
-          "title": "Ondo Perps Boosts Points, Arch Prime Pre-Deposits Live",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!NjC5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F456683c6-3492-4997-942b-12e00863a416_716x401.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!NjC5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F456683c6-3492-4997-942b-12e00863a416_716x401.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/metric-captured-60-of-ant-ipo-volume",
-          "author": null,
-          "description": "What the on-chain data says about risk this week, and which projects are moving.",
-          "link": "https://news.todayindefi.com/p/metric-captured-60-of-ant-ipo-volume",
-          "publishedOn": "2026-11-24T08:03:04.000Z",
-          "wordCount": null,
-          "title": "Metric Captured 60% of $ANT IPO Volume While Cash Left Crypto",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substack-post-media.s3.amazonaws.com/public/images/c7d79122-47cb-4383-be45-110c7d187f45_1920x1080.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/c7d79122-47cb-4383-be45-110c7d187f45_1920x1080.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/variational-raised-110m-chainflip",
-          "author": null,
-          "description": "The week’s biggest DeFi stories, hacks and launches, each with an official source.",
-          "link": "https://news.todayindefi.com/p/variational-raised-110m-chainflip",
-          "publishedOn": "2026-11-23T08:02:00.000Z",
-          "wordCount": null,
-          "title": "Variational Raised $110M, ChainFlip Hacked For $12M",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!5yEX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb21838b1-9fbb-4fbd-8c78-f9dc03f3a2f4_746x415.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!5yEX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb21838b1-9fbb-4fbd-8c78-f9dc03f3a2f4_746x415.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/metrics-propamm-earns-40-apr-and",
-          "author": null,
-          "description": "By Danger, Today in DeFi Founder",
-          "link": "https://news.todayindefi.com/p/metrics-propamm-earns-40-apr-and",
-          "publishedOn": "2026-11-20T08:00:59.000Z",
-          "wordCount": null,
-          "title": "Metric’s PropAMM Earns >40% APR and Beat Arb Bots",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substack-post-media.s3.amazonaws.com/public/images/87aad812-594f-4a08-8dce-0d7347c6dbd6_1920x1080.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/87aad812-594f-4a08-8dce-0d7347c6dbd6_1920x1080.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/lend-usdc-for-12-apr-lock-11-apr",
-          "author": null,
-          "description": "Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.",
-          "link": "https://news.todayindefi.com/p/lend-usdc-for-12-apr-lock-11-apr",
-          "publishedOn": "2026-11-19T08:02:09.000Z",
-          "wordCount": null,
-          "title": "Lend USDC For 12% APR, Lock 11% APR",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!5CCl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d743827-4c91-4ce5-9c01-5d763cca8008_1365x763.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!5CCl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d743827-4c91-4ce5-9c01-5d763cca8008_1365x763.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/extended-checker-live-predictfun",
-          "author": null,
-          "description": "Live claims, new points programs, and token launches worth your time.",
-          "link": "https://news.todayindefi.com/p/extended-checker-live-predictfun",
-          "publishedOn": "2026-11-18T08:00:41.000Z",
-          "wordCount": null,
-          "title": "InfiniFi Airdrop Live, Predict.Fun TGE Postponed - Airdrop Alpha",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!rsTD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e186435-a8ce-41d9-b6b2-31cf93468e9a_1060x593.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!rsTD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e186435-a8ce-41d9-b6b2-31cf93468e9a_1060x593.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/uniswap-and-aero-grew-revenue-while",
-          "author": null,
-          "description": "Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.",
-          "link": "https://news.todayindefi.com/p/uniswap-and-aero-grew-revenue-while",
-          "publishedOn": "2026-11-17T08:02:35.000Z",
-          "wordCount": null,
-          "title": "Uniswap and Aero Grew Revenue While $4.1B Left Crypto.",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!4rJe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa0e8ff3-b5d5-40cc-9598-69d1eaa2adf2_1271x713.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!4rJe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa0e8ff3-b5d5-40cc-9598-69d1eaa2adf2_1271x713.png"
-        },
-        {
-          "id": "https://news.todayindefi.com/p/variational-omni-opens-to-public",
-          "author": null,
-          "description": "Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.",
-          "link": "https://news.todayindefi.com/p/variational-omni-opens-to-public",
-          "publishedOn": "2026-11-16T08:32:29.000Z",
-          "wordCount": null,
-          "title": "Variational Opens to Public, Maple’s Co-Founder Resigned",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!_K4D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5d9c503-796f-4e51-af17-caa917fb5783_1697x953.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!_K4D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5d9c503-796f-4e51-af17-caa917fb5783_1697x953.png"
         }
       ]
     }
