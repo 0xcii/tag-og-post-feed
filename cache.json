@@ -45,6 +45,26 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
+          "author": "The Defiant",
+          "description": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system.",
+          "link": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
+          "publishedOn": "2026-12-13T12:30:34.000Z",
+          "wordCount": null,
+          "title": "South Korea Clears KDAC to Broker Off-Exchange Crypto Trades",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+          "author": "The Defiant",
+          "description": "The Financial Times traced six months of inflows to wallets controlled by the Russian fintech. The report says Tether froze six of the 169 wallets it identified.",
+          "link": "https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says",
+          "publishedOn": "2026-12-13T06:52:24.000Z",
+          "wordCount": null,
+          "title": "Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
           "author": "The Defiant",
           "description": "Upbit and Bithumb paused CFX deposits and withdrawals but kept trading open. For the half-hour ending at 11:30 p.m. ET, Upbit’s CFX closing price was more than twice Bithumb’s.",
@@ -1012,26 +1032,6 @@
           "publishedOn": "2026-12-10T18:53:00.000Z",
           "wordCount": null,
           "title": "Alpha Modus Plans Legal Action Over 3,170 Bitcoin",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft",
-          "author": "The Defiant",
-          "description": "The SHRINCS draft gives developers two ways to sign with the same key. It does not propose activating the scheme on Bitcoin.",
-          "link": "https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft",
-          "publishedOn": "2026-12-10T18:42:14.000Z",
-          "wordCount": null,
-          "title": "Bitcoin Developers Submit Post-Quantum Signature Draft",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et",
-          "author": "The Defiant",
-          "description": "The Dow fell 2.73% and bitcoin lost 5.3% from Wednesday’s stock-market close to 1:15 p.m. ET Thursday, even as November data showed a drop in monthly consumer prices.",
-          "link": "https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et",
-          "publishedOn": "2026-12-10T18:29:18.000Z",
-          "wordCount": null,
-          "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET",
           "imageUrl": null
         }
       ]

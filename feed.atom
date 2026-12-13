@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-13T06:44:13.027Z</id>
+    <id>urn:2026-12-13T22:36:24.720Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-13T06:44:13.027Z</updated>
+    <updated>2026-12-13T22:36:24.720Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[South Korea Clears KDAC to Broker Off-Exchange Crypto Trades]]></title>
+        <id>https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades</id>
+        <link href="https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades"/>
+        <updated>2026-12-13T12:30:34.000Z</updated>
+        <summary type="html"><![CDATA[The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kremlin-Backed A7 Took In $10.4 Billion in USDT, FT Says]]></title>
+        <id>https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says</id>
+        <link href="https://thedefiant.io/news/regulation/kremlin-backed-a7-took-in-10-4-billion-in-usdt-ft-says"/>
+        <updated>2026-12-13T06:52:24.000Z</updated>
+        <summary type="html"><![CDATA[The Financial Times traced six months of inflows to wallets controlled by the Russian fintech. The report says Tether froze six of the 169 wallets it identified.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Conflux Plans Emergency Hard Fork After Block Disruption]]></title>
         <id>https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption</id>
@@ -971,26 +991,6 @@
         <link href="https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin"/>
         <updated>2026-12-10T18:53:00.000Z</updated>
         <summary type="html"><![CDATA[The company says an escrow agent holds the coins in its Singapore subsidiary’s name. Its board removed co-CEO Wenlong Tong on Dec. 8.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Developers Submit Post-Quantum Signature Draft]]></title>
-        <id>https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft</id>
-        <link href="https://thedefiant.io/news/security/bitcoin-developers-submit-post-quantum-signature-draft"/>
-        <updated>2026-12-10T18:42:14.000Z</updated>
-        <summary type="html"><![CDATA[The SHRINCS draft gives developers two ways to sign with the same key. It does not propose activating the scheme on Bitcoin.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET]]></title>
-        <id>https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et</id>
-        <link href="https://thedefiant.io/converge/markets/s-p-500-nasdaq-100-down-over-2-5-at-1-15-p-m-et"/>
-        <updated>2026-12-10T18:29:18.000Z</updated>
-        <summary type="html"><![CDATA[The Dow fell 2.73% and bitcoin lost 5.3% from Wednesday’s stock-market close to 1:15 p.m. ET Thursday, even as November data showed a drop in monthly consumer prices.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
