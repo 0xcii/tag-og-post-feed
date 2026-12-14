@@ -1,10 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-13T22:36:24.720Z</id>
+    <id>urn:2026-12-14T10:28:22.700Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-13T22:36:24.720Z</updated>
+    <updated>2026-12-14T10:28:22.700Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Cosmos Hub’s ATOM Trades Below $1, Above December Low]]></title>
+        <id>https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low</id>
+        <link href="https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low"/>
+        <updated>2026-12-14T09:17:18.000Z</updated>
+        <summary type="html"><![CDATA[ATOM fell much more than bitcoin or ether over the past week, but it was still above the record low CoinGecko logged on Dec. 4.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[South Korea to Launch Three Free Public AI Assistants]]></title>
+        <id>https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants</id>
+        <link href="https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants"/>
+        <updated>2026-12-14T07:53:01.000Z</updated>
+        <summary type="html"><![CDATA[SK Telecom, Kakao and KT built the services around Korean AI models. Users will be able to reach them by phone, through KakaoTalk or even on TV, depending on the provider.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Etherscan Discloses Server Breach After Security Review]]></title>
+        <id>https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review</id>
+        <link href="https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review"/>
+        <updated>2026-12-14T07:19:59.000Z</updated>
+        <summary type="html"><![CDATA[The Ethereum explorer began applying patches and rotating credentials. It has not said whether customer API keys were affected.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17]]></title>
+        <id>https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17</id>
+        <link href="https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17"/>
+        <updated>2026-12-14T04:00:26.000Z</updated>
+        <summary type="html"><![CDATA[VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alibaba’s HappyWan Tops Six AI Video Benchmarks]]></title>
+        <id>https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks</id>
+        <link href="https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks"/>
+        <updated>2026-12-14T02:24:25.000Z</updated>
+        <summary type="html"><![CDATA[Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot]]></title>
+        <id>https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot</id>
+        <link href="https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot"/>
+        <updated>2026-12-13T23:43:58.000Z</updated>
+        <summary type="html"><![CDATA[OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure Storage Outage Persists as Microsoft Restores Servers]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers"/>
+        <updated>2026-12-13T22:49:34.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[South Korea Clears KDAC to Broker Off-Exchange Crypto Trades]]></title>
         <id>https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades</id>
@@ -921,76 +991,6 @@
         <link href="https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55"/>
         <updated>2026-12-11T01:14:09.000Z</updated>
         <summary type="html"><![CDATA[BITH closed 8.5% below its price in the first minute with reported trades. December CME bitcoin futures fell 2.1% over the US stock-market session.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Says Automated AI Research Risk Is 'Uncertain']]></title>
-        <id>https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain</id>
-        <link href="https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain"/>
-        <updated>2026-12-11T00:56:50.000Z</updated>
-        <summary type="html"><![CDATA[The lab still rates catastrophic risk from misalignment as low and has pushed its next major training run back to January at the earliest.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cardano Weighs 520 Million ADA Treasury Cap for 2027]]></title>
-        <id>https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027</id>
-        <link href="https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027"/>
-        <updated>2026-12-10T21:39:19.000Z</updated>
-        <summary type="html"><![CDATA[The proposal would replace a 500 million ADA cap that is already more than 90% used. Individual withdrawals would still need separate approval.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens]]></title>
-        <id>https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens</id>
-        <link href="https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens"/>
-        <updated>2026-12-10T21:25:33.000Z</updated>
-        <summary type="html"><![CDATA[Avalanche’s USAT module is full, and using its proposed holdings cap would require a separate deposit cap increase. The burn would remove unborrowed GHO from Prime and Horizon.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Says Astra Rebuilt a Protein Map in Hours]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours"/>
-        <updated>2026-12-10T20:56:11.000Z</updated>
-        <summary type="html"><![CDATA[In a 100-task benchmark developed with Ligo Biosciences, GPT-6.2 Astra came close to expert map resolution on three standard specimens. OpenAI says it mainly reached expert level on easier cases.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas]]></title>
-        <id>https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas</id>
-        <link href="https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas"/>
-        <updated>2026-12-10T19:40:01.000Z</updated>
-        <summary type="html"><![CDATA[Overseas regional cloud providers would have to identify their end users and secure any required US licenses before granting access, under a plan aimed at curbing chip diversion to China.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million]]></title>
-        <id>https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million</id>
-        <link href="https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million"/>
-        <updated>2026-12-10T19:20:31.000Z</updated>
-        <summary type="html"><![CDATA[The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alpha Modus Plans Legal Action Over 3,170 Bitcoin]]></title>
-        <id>https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin</id>
-        <link href="https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin"/>
-        <updated>2026-12-10T18:53:00.000Z</updated>
-        <summary type="html"><![CDATA[The company says an escrow agent holds the coins in its Singapore subsidiary’s name. Its board removed co-CEO Wenlong Tong on Dec. 8.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

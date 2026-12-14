@@ -45,6 +45,76 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low",
+          "author": "The Defiant",
+          "description": "ATOM fell much more than bitcoin or ether over the past week, but it was still above the record low CoinGecko logged on Dec. 4.",
+          "link": "https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low",
+          "publishedOn": "2026-12-14T09:17:18.000Z",
+          "wordCount": null,
+          "title": "Cosmos Hub’s ATOM Trades Below $1, Above December Low",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants",
+          "author": "The Defiant",
+          "description": "SK Telecom, Kakao and KT built the services around Korean AI models. Users will be able to reach them by phone, through KakaoTalk or even on TV, depending on the provider.",
+          "link": "https://thedefiant.io/frontier/ai/south-korea-to-launch-three-free-public-ai-assistants",
+          "publishedOn": "2026-12-14T07:53:01.000Z",
+          "wordCount": null,
+          "title": "South Korea to Launch Three Free Public AI Assistants",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review",
+          "author": "The Defiant",
+          "description": "The Ethereum explorer began applying patches and rotating credentials. It has not said whether customer API keys were affected.",
+          "link": "https://thedefiant.io/news/security/etherscan-discloses-server-breach-after-security-review",
+          "publishedOn": "2026-12-14T07:19:59.000Z",
+          "wordCount": null,
+          "title": "Etherscan Discloses Server Breach After Security Review",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
+          "author": "The Defiant",
+          "description": "VVS Finance says Cronos holders can still deposit WBTC before the cutoff. Withdrawals are already disabled, and the exchange will convert remaining balances to bitcoin later.",
+          "link": "https://thedefiant.io/news/tokens/crypto-com-exchange-to-delist-wbtc-at-10-p-m-et-dec-17",
+          "publishedOn": "2026-12-14T04:00:26.000Z",
+          "wordCount": null,
+          "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
+          "author": "The Defiant",
+          "description": "Artificial Analysis found the biggest rank gain over Wan 3.0 in animating still images. Alibaba lists the same Singapore International rates for both standard models at 1080p.",
+          "link": "https://thedefiant.io/frontier/ai/alibaba-s-happywan-tops-six-ai-video-benchmarks",
+          "publishedOn": "2026-12-14T02:24:25.000Z",
+          "wordCount": null,
+          "title": "Alibaba’s HappyWan Tops Six AI Video Benchmarks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
+          "author": "The Defiant",
+          "description": "OpenClaw, OpenCode, Pi and four other tools share one monthly allowance that leaves subscribers’ limits in Google’s own apps untouched.",
+          "link": "https://thedefiant.io/frontier/ai/google-opens-gemini-4-to-outside-coding-agents-in-ultra-pilot",
+          "publishedOn": "2026-12-13T23:43:58.000Z",
+          "wordCount": null,
+          "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
+          "author": "The Defiant",
+          "description": "Microsoft’s incident feed named 37 regions and listed virtual machines, databases and web apps among the affected services.",
+          "link": "https://thedefiant.io/frontier/infrastructure/azure-storage-outage-persists-as-microsoft-restores-servers",
+          "publishedOn": "2026-12-13T22:49:34.000Z",
+          "wordCount": null,
+          "title": "Azure Storage Outage Persists as Microsoft Restores Servers",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades",
           "author": "The Defiant",
           "description": "The custodian can arrange trades between existing clients through a trading desk and a bulletin board. Regulators say brokers must register even without an exchange-style matching system.",
@@ -962,76 +1032,6 @@
           "publishedOn": "2026-12-11T01:14:09.000Z",
           "wordCount": null,
           "title": "Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain",
-          "author": "The Defiant",
-          "description": "The lab still rates catastrophic risk from misalignment as low and has pushed its next major training run back to January at the earliest.",
-          "link": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain",
-          "publishedOn": "2026-12-11T00:56:50.000Z",
-          "wordCount": null,
-          "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027",
-          "author": "The Defiant",
-          "description": "The proposal would replace a 500 million ADA cap that is already more than 90% used. Individual withdrawals would still need separate approval.",
-          "link": "https://thedefiant.io/news/blockchains/cardano-weighs-520-million-ada-treasury-cap-for-2027",
-          "publishedOn": "2026-12-10T21:39:19.000Z",
-          "wordCount": null,
-          "title": "Cardano Weighs 520 Million ADA Treasury Cap for 2027",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens",
-          "author": "The Defiant",
-          "description": "Avalanche’s USAT module is full, and using its proposed holdings cap would require a separate deposit cap increase. The burn would remove unborrowed GHO from Prime and Horizon.",
-          "link": "https://thedefiant.io/news/defi/aave-proposal-would-raise-gho-swap-caps-burn-54m-tokens",
-          "publishedOn": "2026-12-10T21:25:33.000Z",
-          "wordCount": null,
-          "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours",
-          "author": "The Defiant",
-          "description": "In a 100-task benchmark developed with Ligo Biosciences, GPT-6.2 Astra came close to expert map resolution on three standard specimens. OpenAI says it mainly reached expert level on easier cases.",
-          "link": "https://thedefiant.io/frontier/ai/openai-says-astra-rebuilt-a-protein-map-in-hours",
-          "publishedOn": "2026-12-10T20:56:11.000Z",
-          "wordCount": null,
-          "title": "OpenAI Says Astra Rebuilt a Protein Map in Hours",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas",
-          "author": "The Defiant",
-          "description": "Overseas regional cloud providers would have to identify their end users and secure any required US licenses before granting access, under a plan aimed at curbing chip diversion to China.",
-          "link": "https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas",
-          "publishedOn": "2026-12-10T19:40:01.000Z",
-          "wordCount": null,
-          "title": "Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
-          "author": "The Defiant",
-          "description": "The exchange also confirmed Canadian access to its Morpho-powered USDC loans, which reached the UK in April.",
-          "link": "https://thedefiant.io/news/defi/coinbase-raises-bitcoin-backed-loan-cap-to-15-million",
-          "publishedOn": "2026-12-10T19:20:31.000Z",
-          "wordCount": null,
-          "title": "Coinbase Raises Bitcoin-Backed Loan Cap to $15 Million",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin",
-          "author": "The Defiant",
-          "description": "The company says an escrow agent holds the coins in its Singapore subsidiary’s name. Its board removed co-CEO Wenlong Tong on Dec. 8.",
-          "link": "https://thedefiant.io/converge/cefi/alpha-modus-plans-legal-action-over-3-170-bitcoin",
-          "publishedOn": "2026-12-10T18:53:00.000Z",
-          "wordCount": null,
-          "title": "Alpha Modus Plans Legal Action Over 3,170 Bitcoin",
           "imageUrl": null
         }
       ]
