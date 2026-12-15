@@ -1,10 +1,679 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-14T10:28:22.700Z</id>
+    <id>urn:2026-12-15T08:17:12.615Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-14T10:28:22.700Z</updated>
+    <updated>2026-12-15T08:17:12.615Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[PixVerse V7 Tops Artificial Analysis’s Text-to-Video Board With Audio]]></title>
+        <id>https://thedefiant.io/frontier/ai/pixverse-v7-tops-artificial-analysis-s-text-to-video-board-with-audio</id>
+        <link href="https://thedefiant.io/frontier/ai/pixverse-v7-tops-artificial-analysis-s-text-to-video-board-with-audio"/>
+        <updated>2026-12-15T06:17:02.000Z</updated>
+        <summary type="html"><![CDATA[Artificial Analysis lists V7 at $8.45 per minute of 1080p output versus HappyWan’s $12 Singapore rate. Alibaba’s model still ranks first on the image-to-video board with audio.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Omnipair Halts New Borrows After Suspected V1 Exploit]]></title>
+        <id>https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit</id>
+        <link href="https://thedefiant.io/news/hacks/omnipair-halts-new-borrows-after-suspected-v1-exploit"/>
+        <updated>2026-12-15T04:58:48.000Z</updated>
+        <summary type="html"><![CDATA[Security firm CertiK estimates that 27 Solana pools lost about $155,000. Omnipair also blocked new liquidity deposits across all V1 pools.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Binance Hacker Sold $38 Million in ETH, Lookonchain Says]]></title>
+        <id>https://thedefiant.io/news/hacks/binance-hacker-sold-38-million-in-eth-lookonchain-says</id>
+        <link href="https://thedefiant.io/news/hacks/binance-hacker-sold-38-million-in-eth-lookonchain-says"/>
+        <updated>2026-12-15T04:57:39.000Z</updated>
+        <summary type="html"><![CDATA[The tracker reported 26,487 ETH sold in 24 hours. Investigators traced earlier sales through USDT into bitcoin, where an issuer can no longer freeze the proceeds.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Signing Flaws Exposed $6.6M in Crypto, Study Finds]]></title>
+        <id>https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds</id>
+        <link href="https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds"/>
+        <updated>2026-12-15T03:57:04.000Z</updated>
+        <summary type="html"><![CDATA[Researchers recovered 410,566 private keys. Just 678 Bitcoin Taproot keys accounted for about 98% of the exposed value, and a software fix cannot secure keys already compromised.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Re Plans to Restore Instant reUSD Exits Instead of Queue]]></title>
+        <id>https://thedefiant.io/news/defi/re-plans-to-restore-instant-reusd-exits-instead-of-queue</id>
+        <link href="https://thedefiant.io/news/defi/re-plans-to-restore-instant-reusd-exits-instead-of-queue"/>
+        <updated>2026-12-15T03:03:37.000Z</updated>
+        <summary type="html"><![CDATA[The reinsurance protocol says it will use fresh liquidity for immediate payouts as capital is released. reUSD’s locked value fell to $163 million on Dec. 14.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sakana AI Open-Sources Sakana Code’s Core and CLI]]></title>
+        <id>https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli</id>
+        <link href="https://thedefiant.io/frontier/ai/sakana-ai-open-sources-sakana-code-s-core-and-cli"/>
+        <updated>2026-12-15T01:56:11.000Z</updated>
+        <summary type="html"><![CDATA[The coding agent is free to install, but its default model, Fugu Max v2, is a paid, hosted service. In Sakana’s tests with Fugu held constant, Sakana Code outscored Codex only at the higher effort setting.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dymension Says Hub Exploit Drained About $379,000]]></title>
+        <id>https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000</id>
+        <link href="https://thedefiant.io/news/hacks/dymension-says-hub-exploit-drained-about-379-000"/>
+        <updated>2026-12-15T00:48:26.000Z</updated>
+        <summary type="html"><![CDATA[The project says an emergency measure blocked the vulnerability and that DYM, staking and RollApp funds were unaffected.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Weighed Nscale Stake Tied to Chip Sales: Reuters]]></title>
+        <id>https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters</id>
+        <link href="https://thedefiant.io/frontier/ai/google-weighed-nscale-stake-tied-to-chip-sales-reuters"/>
+        <updated>2026-12-14T23:32:45.000Z</updated>
+        <summary type="html"><![CDATA[The Nvidia-backed cloud provider is seeking financing for a West Virginia data center intended to serve Anthropic.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Says It Isn’t Pursuing Fully Self-Improving AI]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-says-it-isn-t-pursuing-fully-self-improving-ai</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-says-it-isn-t-pursuing-fully-self-improving-ai"/>
+        <updated>2026-12-14T23:18:51.000Z</updated>
+        <summary type="html"><![CDATA[The lab still wants AI to run large experiments, but says researchers should review the evidence before new methods go into large-scale training.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI’s Human Oversight Plan Stops Short of a Pause Rule]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-s-human-oversight-plan-stops-short-of-a-pause-rule</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-s-human-oversight-plan-stops-short-of-a-pause-rule"/>
+        <updated>2026-12-14T23:12:27.000Z</updated>
+        <summary type="html"><![CDATA[The company says people already review its safety cases and that it is developing internal metrics for how well researchers understand and control AI-assisted work.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Hits Lowest Since Aug. 21 on Kraken]]></title>
+        <id>https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken</id>
+        <link href="https://thedefiant.io/news/markets/zcash-hits-lowest-since-aug-21-on-kraken"/>
+        <updated>2026-12-14T23:07:15.000Z</updated>
+        <summary type="html"><![CDATA[ZEC touched $601.23 on Kraken and fell 12.9% over 24 hours, a steeper drop than bitcoin or ether. Since Nov. 20, bitcoin has lost more.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Santa Baby]]></title>
+        <id>https://medium.com/p/a3998c696ee6</id>
+        <link href="https://cryptohayes.medium.com/santa-baby-a3998c696ee6?source=rss-2f6e06954878------2"/>
+        <updated>2026-12-14T23:01:02.000Z</updated>
+        <author>
+            <name>Arthur Hayes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oracle Says OpenAI’s Texas Stargate Campus Is Complete]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/oracle-says-openai-s-texas-stargate-campus-is-complete"/>
+        <updated>2026-12-14T22:57:07.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI was already running AI workloads at the Abilene site. Its 1.2-gigawatt grid connection measures power capacity, not how much computing power is online.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Falls Below $46,000 as Ether Slips Under $1,400]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-falls-below-46-000-as-ether-slips-under-1-400"/>
+        <updated>2026-12-14T22:51:00.000Z</updated>
+        <summary type="html"><![CDATA[Ether fell 5.6% in 24 hours on Coinbase, outpacing bitcoin’s 4.4% drop. Both stayed above their Dec. 5 lows.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kodiak Starts Driverless IKEA Freight Runs in Texas]]></title>
+        <id>https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas</id>
+        <link href="https://thedefiant.io/frontier/technology/kodiak-starts-driverless-ikea-freight-runs-in-texas"/>
+        <updated>2026-12-14T22:17:59.000Z</updated>
+        <summary type="html"><![CDATA[The overnight service runs with no one in the cab on a 219-mile stretch between Dallas and Houston, not the full delivery route.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Polymarket Switches DeFi Trading to New NEX Engine]]></title>
+        <id>https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine</id>
+        <link href="https://thedefiant.io/news/defi/polymarket-switches-defi-trading-to-new-nex-engine"/>
+        <updated>2026-12-14T22:17:24.000Z</updated>
+        <summary type="html"><![CDATA[Polymarket reported a roughly 200-fold gap in order placement response times at the 99th percentile. It tested NEX in a sandbox over a private connection.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[24 States Sue to Block CFTC Prediction Market Rule]]></title>
+        <id>https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule</id>
+        <link href="https://thedefiant.io/news/regulation/24-states-sue-to-block-cftc-prediction-market-rule"/>
+        <updated>2026-12-14T22:15:57.000Z</updated>
+        <summary type="html"><![CDATA[The coalition wants a federal court to delay the rule’s Feb. 8 start and declare that it does not override state sports gambling laws.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta Releases Open-Source Tools for AI Code Proofs]]></title>
+        <id>https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs</id>
+        <link href="https://thedefiant.io/frontier/ai/meta-releases-open-source-tools-for-ai-code-proofs"/>
+        <updated>2026-12-14T21:53:53.000Z</updated>
+        <summary type="html"><![CDATA[Meta says it used the tools on Apache security fixes and internal C++ code. The proofs cover specific properties, not entire systems.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US Weighs Mandatory Approval for Top AI Models: Axios]]></title>
+        <id>https://thedefiant.io/frontier/regulation/us-weighs-mandatory-approval-for-top-ai-models-axios</id>
+        <link href="https://thedefiant.io/frontier/regulation/us-weighs-mandatory-approval-for-top-ai-models-axios"/>
+        <updated>2026-12-14T21:50:00.000Z</updated>
+        <summary type="html"><![CDATA[Classifying some advanced AI research, another option Axios reported, could limit which researchers can work on it.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Franklin Templeton Holds Lead in Tokenized Treasuries]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/franklin-templeton-holds-lead-in-tokenized-treasuries"/>
+        <updated>2026-12-14T21:44:05.000Z</updated>
+        <summary type="html"><![CDATA[Token Terminal puts Franklin’s share at about 21%, up from 9% at the start of 2026. RWA.xyz also ranks it first, but shows Ondo much closer.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OCC Opens Stablecoin Licensing Ahead of Jan. 18 Rule]]></title>
+        <id>https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule</id>
+        <link href="https://thedefiant.io/converge/regulation/occ-opens-stablecoin-licensing-ahead-of-jan-18-rule"/>
+        <updated>2026-12-14T21:35:08.000Z</updated>
+        <summary type="html"><![CDATA[Eligible US issuers can seek temporary waivers, but a pending application alone won’t let them keep issuing.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Signs $8.6 Billion-Plus AI Compute Deal]]></title>
+        <id>https://thedefiant.io/frontier/ai/cloudflare-signs-8-6-billion-plus-ai-compute-deal</id>
+        <link href="https://thedefiant.io/frontier/ai/cloudflare-signs-8-6-billion-plus-ai-compute-deal"/>
+        <updated>2026-12-14T21:34:57.000Z</updated>
+        <summary type="html"><![CDATA[Cloudflare expects to spend about $2.3 billion on the buildout and deliver the first CPU capacity at the end of its second fiscal quarter of 2027.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump Media Shareholders Back TAE Fusion Deal: Report]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shareholders-back-tae-fusion-deal-report</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/trump-media-shareholders-back-tae-fusion-deal-report"/>
+        <updated>2026-12-14T21:28:22.000Z</updated>
+        <summary type="html"><![CDATA[The Truth Social owner borrowed $450 million against bitcoin to retire debt and says it will look to sell unpledged coins to fund operations, including after the merger.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oracle’s Cloud Sales Surge as Capital Spending Jumps]]></title>
+        <id>https://thedefiant.io/frontier/ai/oracle-s-cloud-sales-surge-as-capital-spending-jumps</id>
+        <link href="https://thedefiant.io/frontier/ai/oracle-s-cloud-sales-surge-as-capital-spending-jumps"/>
+        <updated>2026-12-14T21:17:33.000Z</updated>
+        <summary type="html"><![CDATA[Cloud infrastructure revenue rose 146%, but Oracle’s contract backlog shrank from the prior quarter even as it signed $42 billion in new cloud infrastructure deals.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek Says It Trained Flash on Huawei and Nvidia Chips]]></title>
+        <id>https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips</id>
+        <link href="https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips"/>
+        <updated>2026-12-14T21:14:54.000Z</updated>
+        <summary type="html"><![CDATA[The AI developer named Huawei’s Ascend 950DT but did not say which training stage it handled or how much of the work it did.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Babylon’s Active Bitcoin Stake Falls About 90%]]></title>
+        <id>https://thedefiant.io/news/defi/babylon-s-active-bitcoin-stake-falls-about-90</id>
+        <link href="https://thedefiant.io/news/defi/babylon-s-active-bitcoin-stake-falls-about-90"/>
+        <updated>2026-12-14T21:04:05.000Z</updated>
+        <summary type="html"><![CDATA[Most of the decline came before Kraken’s announced Dec. 10 cutoff. Babylon’s own plan to end Bitcoin staking has not gone to a vote.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nasdaq-100 to Drop CoreWeave as Anthropic Joins]]></title>
+        <id>https://thedefiant.io/frontier/markets/nasdaq-100-to-drop-coreweave-as-anthropic-joins</id>
+        <link href="https://thedefiant.io/frontier/markets/nasdaq-100-to-drop-coreweave-as-anthropic-joins"/>
+        <updated>2026-12-14T21:03:43.000Z</updated>
+        <summary type="html"><![CDATA[Nasdaq named CoreWeave among five companies leaving the index and kept Anthropic’s Dec. 21 entry date after officials from five US states sought a delay.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Strategy Raises Preferred Stock Buyback Cap to $5B]]></title>
+        <id>https://thedefiant.io/news/cefi/strategy-raises-preferred-stock-buyback-cap-to-5b</id>
+        <link href="https://thedefiant.io/news/cefi/strategy-raises-preferred-stock-buyback-cap-to-5b"/>
+        <updated>2026-12-14T21:03:20.000Z</updated>
+        <summary type="html"><![CDATA[Common-stock sales funded a $307.2 million STRC buyback and a $23.8 million purchase of 500 bitcoin.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Strive’s SATA Hits Record Low, Pushing Yield Above 19%]]></title>
+        <id>https://thedefiant.io/converge/markets/strive-s-sata-hits-record-low-pushing-yield-above-19</id>
+        <link href="https://thedefiant.io/converge/markets/strive-s-sata-hits-record-low-pushing-yield-above-19"/>
+        <updated>2026-12-14T21:01:18.000Z</updated>
+        <summary type="html"><![CDATA[Strive reported no preferred-share sales through its at-the-market programs in the latest reported week, while common-stock sales raised $11.8 million before commissions.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congress Gives Final Approval to Supersonic Flight Bill]]></title>
+        <id>https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill</id>
+        <link href="https://thedefiant.io/frontier/regulation/congress-gives-final-approval-to-supersonic-flight-bill"/>
+        <updated>2026-12-14T20:44:09.000Z</updated>
+        <summary type="html"><![CDATA[The bill heads to President Trump and would give the FAA two years after enactment to set a noise-based standard. The overland flight restriction stays in place.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extended to Require Delegation for XTEN Staking Rewards]]></title>
+        <id>https://thedefiant.io/news/defi/extended-to-require-delegation-for-xten-staking-rewards</id>
+        <link href="https://thedefiant.io/news/defi/extended-to-require-delegation-for-xten-staking-rewards"/>
+        <updated>2026-12-14T20:27:48.000Z</updated>
+        <summary type="html"><![CDATA[Stakers who choose a validator and delegate before 7 p.m. ET on Dec. 14 can keep earning without a gap. Delegating does not change their League tier.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US and Allies Disrupt Akira Ransomware Infrastructure]]></title>
+        <id>https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure</id>
+        <link href="https://thedefiant.io/news/hacks/us-and-allies-disrupt-akira-ransomware-infrastructure"/>
+        <updated>2026-12-14T19:58:43.000Z</updated>
+        <summary type="html"><![CDATA[The Justice Department reported about $3 million in USDT seizures. The FBI says they took place in 2025 and covered funds tied to Akira and earlier ransomware brands.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Antares Nuclear Raises $465 Million for Microreactors]]></title>
+        <id>https://thedefiant.io/frontier/technology/antares-nuclear-raises-465-million-for-microreactors</id>
+        <link href="https://thedefiant.io/frontier/technology/antares-nuclear-raises-465-million-for-microreactors"/>
+        <updated>2026-12-14T19:32:16.000Z</updated>
+        <summary type="html"><![CDATA[Paradigm led the equity portion of the Series D. Antares plans to test an electricity-producing reactor in 2027 before deploying one at Fort Bragg.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice"/>
+        <updated>2026-12-14T19:17:08.000Z</updated>
+        <summary type="html"><![CDATA[A live desktop feed replaces the old screenshot loop, letting the agent see what changes on screen as it clicks and types.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MetaMask Adds Robinhood Stock Tokens Through Arcus]]></title>
+        <id>https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus</id>
+        <link href="https://thedefiant.io/news/defi/metamask-adds-robinhood-stock-tokens-through-arcus"/>
+        <updated>2026-12-14T19:15:05.000Z</updated>
+        <summary type="html"><![CDATA[Arcus says it quotes 250 or more stock tokens in the wallet’s browser extension and mobile app. MetaMask’s standard swap fee still applies.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Merges ChatGPT’s Chat and Work, Starting With Pro]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-merges-chatgpt-s-chat-and-work-starting-with-pro</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-merges-chatgpt-s-chat-and-work-starting-with-pro"/>
+        <updated>2026-12-14T18:46:15.000Z</updated>
+        <summary type="html"><![CDATA[Plus and Business are next in line. Ordinary Instant text chats don’t count toward the new shared ChatGPT and Codex allowance.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple Delays Siri Recap and Live Rewind for Apple Watch]]></title>
+        <id>https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch</id>
+        <link href="https://thedefiant.io/frontier/ai/apple-delays-siri-recap-and-live-rewind-for-apple-watch"/>
+        <updated>2026-12-14T18:36:10.000Z</updated>
+        <summary type="html"><![CDATA[The opt-in tools will stay in developer and public betas. Apple did not give a new date for a wider release.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clear Street Takes Tokenized Margin for CME Futures]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/clear-street-takes-tokenized-margin-for-cme-futures</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/clear-street-takes-tokenized-margin-for-cme-futures"/>
+        <updated>2026-12-14T18:24:57.000Z</updated>
+        <summary type="html"><![CDATA[Trading firm QCP kept earning interest on its Treasury fund shares until it sent them to its futures broker, Lynq said.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hanwha Taps Ondo to Explore Tokenizing Its Funds]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/hanwha-taps-ondo-to-explore-tokenizing-its-funds</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/hanwha-taps-ondo-to-explore-tokenizing-its-funds"/>
+        <updated>2026-12-14T18:24:43.000Z</updated>
+        <summary type="html"><![CDATA[Hanwha also plans to offer Ondo’s existing stock and fund tokens through its licensed channels to eligible investors outside the US.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Visa Drops Invite Requirement for US AI Agent Wallet]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/visa-drops-invite-requirement-for-us-ai-agent-wallet</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/visa-drops-invite-requirement-for-us-ai-agent-wallet"/>
+        <updated>2026-12-14T17:42:31.000Z</updated>
+        <summary type="html"><![CDATA[A Visa card verifies the agent’s owner, but the agent pays for services and earns task rewards in OUSD on Tempo.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fish Audio Releases Weights for Its Real-Time Voice Agent]]></title>
+        <id>https://thedefiant.io/frontier/ai/fish-audio-releases-weights-for-its-real-time-voice-agent</id>
+        <link href="https://thedefiant.io/frontier/ai/fish-audio-releases-weights-for-its-real-time-voice-agent"/>
+        <updated>2026-12-14T17:23:30.000Z</updated>
+        <summary type="html"><![CDATA[Realtime1-Mini placed fifth in Artificial Analysis’s voice rankings but trailed its closest rivals at completing tasks in live test calls.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google Gives Gemini a Free Agent Tab in Four Countries]]></title>
+        <id>https://thedefiant.io/frontier/ai/google-gives-gemini-a-free-agent-tab-in-four-countries</id>
+        <link href="https://thedefiant.io/frontier/ai/google-gives-gemini-a-free-agent-tab-in-four-countries"/>
+        <updated>2026-12-14T17:16:35.000Z</updated>
+        <summary type="html"><![CDATA[The new tab keeps chats and background tasks in one thread, while a separate Gemini Live upgrade reaches more markets.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Massachusetts Court Upholds Kalshi Sports Injunction]]></title>
+        <id>https://thedefiant.io/news/regulation/massachusetts-court-upholds-kalshi-sports-injunction</id>
+        <link href="https://thedefiant.io/news/regulation/massachusetts-court-upholds-kalshi-sports-injunction"/>
+        <updated>2026-12-14T17:14:33.000Z</updated>
+        <summary type="html"><![CDATA[The state’s top court lifted a stay, giving Kalshi 30 days to stop offering new sports contracts in Massachusetts. Holders can still sell qualifying positions or collect payouts.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Azure Front Door Routing Issue Disrupts Microsoft 365 Access]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/azure-front-door-routing-issue-disrupts-microsoft-365-access</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/azure-front-door-routing-issue-disrupts-microsoft-365-access"/>
+        <updated>2026-12-14T16:48:00.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft identified a routing problem in its West Europe region. The disruption affected Teams, SharePoint Online and OneDrive for Business.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FBI and Partners Disrupt Akira Ransomware Network]]></title>
+        <id>https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network</id>
+        <link href="https://thedefiant.io/news/hacks/fbi-and-partners-disrupt-akira-ransomware-network"/>
+        <updated>2026-12-14T16:19:18.000Z</updated>
+        <summary type="html"><![CDATA[Authorities seized or disrupted more than 300 servers and domains on Dec. 9. US officials also reported about $3 million in USDT seizures from the wider investigation.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tydro Ranks No. 2 on Aave V3 With $514 Million in Loans]]></title>
+        <id>https://thedefiant.io/news/defi/tydro-ranks-no-2-on-aave-v3-with-514-million-in-loans</id>
+        <link href="https://thedefiant.io/news/defi/tydro-ranks-no-2-on-aave-v3-with-514-million-in-loans"/>
+        <updated>2026-12-14T15:51:31.000Z</updated>
+        <summary type="html"><![CDATA[The Ink lending market’s loan book grew nearly ninefold in a month as USDT0 went from about 16% of outstanding debt to more than 99%.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic Shares Rebound Ahead of IPO Lockup Release]]></title>
+        <id>https://thedefiant.io/frontier/markets/anthropic-shares-rebound-ahead-of-ipo-lockup-release</id>
+        <link href="https://thedefiant.io/frontier/markets/anthropic-shares-rebound-ahead-of-ipo-lockup-release"/>
+        <updated>2026-12-14T15:29:33.000Z</updated>
+        <summary type="html"><![CDATA[The stock climbed nearly 10% from its premarket low but was up 5% from Friday’s close at its early high. Restrictions on up to 303 million shares are due to lift Tuesday, Bloomberg reported.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kraken Pro Adds Bitcoin-Backed USDC Loans Through Tydro]]></title>
+        <id>https://thedefiant.io/news/defi/kraken-pro-adds-bitcoin-backed-usdc-loans-through-tydro</id>
+        <link href="https://thedefiant.io/news/defi/kraken-pro-adds-bitcoin-backed-usdc-loans-through-tydro"/>
+        <updated>2026-12-14T15:24:29.000Z</updated>
+        <summary type="html"><![CDATA[Kraken Financial holds the bitcoin backing kBTC, but the loan collateral is locked on Ink through a wallet the borrower controls.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Figure Says Users Can Seek Credit From Goldman Sachs]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/figure-says-users-can-seek-credit-from-goldman-sachs</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/figure-says-users-can-seek-credit-from-goldman-sachs"/>
+        <updated>2026-12-14T15:15:07.000Z</updated>
+        <summary type="html"><![CDATA[Loan originators and investors can discuss new or extended warehouse lines directly with Goldman, which Figure had already named as a user of its lien registry.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Old NiftyConnect Contract Used to Drain 29 Ethereum NFTs]]></title>
+        <id>https://thedefiant.io/news/hacks/old-niftyconnect-contract-used-to-drain-29-ethereum-nfts</id>
+        <link href="https://thedefiant.io/news/hacks/old-niftyconnect-contract-used-to-drain-29-ethereum-nfts"/>
+        <updated>2026-12-14T15:11:50.000Z</updated>
+        <summary type="html"><![CDATA[A Bored Ape and an Azuki were among the NFTs taken from six wallets. Holders should revoke any remaining NFT approvals for the old marketplace contract.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QCP Posts Tokenized Fund Shares as After-Hours Margin]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/qcp-posts-tokenized-fund-shares-as-after-hours-margin</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/qcp-posts-tokenized-fund-shares-as-after-hours-margin"/>
+        <updated>2026-12-14T15:01:24.000Z</updated>
+        <summary type="html"><![CDATA[Clear Street adjusted the trading firm’s limits after receiving Arca Treasury fund shares through Lynq’s Avalanche-based network.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Sets Mainnet Block for Post-Quantum NU8 Upgrade]]></title>
+        <id>https://thedefiant.io/news/blockchains/zcash-sets-mainnet-block-for-post-quantum-nu8-upgrade</id>
+        <link href="https://thedefiant.io/news/blockchains/zcash-sets-mainnet-block-for-post-quantum-nu8-upgrade"/>
+        <updated>2026-12-14T14:57:20.000Z</updated>
+        <summary type="html"><![CDATA[Zakura has shipped support for NU8, expected late Dec. 16 ET. Zebra’s current release candidates are projected to halt on Dec. 15, with their replacement still pending.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bottomline’s Chainlink Deal Gives Banks a Route Onchain]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/bottomline-s-chainlink-deal-gives-banks-a-route-onchain</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/bottomline-s-chainlink-deal-gives-banks-a-route-onchain"/>
+        <updated>2026-12-14T14:53:59.000Z</updated>
+        <summary type="html"><![CDATA[Bottomline says it demonstrated a link between standard bank messages and blockchain settlement, but its report doesn’t name a bank using the feature in production.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abstract Moves Shutdown Countdown to Noon Tuesday]]></title>
+        <id>https://thedefiant.io/news/blockchains/abstract-moves-shutdown-countdown-to-noon-tuesday</id>
+        <link href="https://thedefiant.io/news/blockchains/abstract-moves-shutdown-countdown-to-noon-tuesday"/>
+        <updated>2026-12-14T14:43:01.000Z</updated>
+        <summary type="html"><![CDATA[About $5.75 million remained tied to the native bridge Monday morning. Withdrawals still need at least 24 hours after they are posted to Ethereum in a batch.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Velocity Shutdown Cuts Off Fee Revenue for Drift Recovery]]></title>
+        <id>https://thedefiant.io/news/defi/velocity-shutdown-cuts-off-fee-revenue-for-drift-recovery</id>
+        <link href="https://thedefiant.io/news/defi/velocity-shutdown-cuts-off-fee-revenue-for-drift-recovery"/>
+        <updated>2026-12-14T14:41:35.000Z</updated>
+        <summary type="html"><![CDATA[Velocity urges insurance fund stakers to request unstaking as soon as possible, ahead of its published cutoff of 7 p.m. ET on Dec. 17.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trezor Says Skladon Breach Exposed 114,133 Customers’ Data]]></title>
+        <id>https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data</id>
+        <link href="https://thedefiant.io/news/security/trezor-says-skladon-breach-exposed-114-133-customers-data"/>
+        <updated>2026-12-14T14:27:34.000Z</updated>
+        <summary type="html"><![CDATA[Trezor says most of the exposed records were older orders that its shipping partner had not anonymized. Some customers have already received phishing texts.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump Accounts Get First SpaceX Shares From Shotwells]]></title>
+        <id>https://thedefiant.io/frontier/markets/trump-accounts-get-first-spacex-shares-from-shotwells</id>
+        <link href="https://thedefiant.io/frontier/markets/trump-accounts-get-first-spacex-shares-from-shotwells"/>
+        <updated>2026-12-14T14:26:28.000Z</updated>
+        <summary type="html"><![CDATA[Gwynne and Robert Shotwell gave one share apiece to about 2 million children in qualifying ZIP codes, separate from pledges by SpaceX and Elon Musk.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anchorage Plans to Add WisdomTree Fund to USDGO Reserves]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/anchorage-plans-to-add-wisdomtree-fund-to-usdgo-reserves</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/anchorage-plans-to-add-wisdomtree-fund-to-usdgo-reserves"/>
+        <updated>2026-12-14T14:26:03.000Z</updated>
+        <summary type="html"><![CDATA[Anchorage could sell eligible fund shares after hours if the dealer has capacity, but USDGO holders could still face delays getting their dollars.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BNB Chain Proposes Private Payments for New Layer 1]]></title>
+        <id>https://thedefiant.io/news/blockchains/bnb-chain-proposes-private-payments-for-new-layer-1</id>
+        <link href="https://thedefiant.io/news/blockchains/bnb-chain-proposes-private-payments-for-new-layer-1"/>
+        <updated>2026-12-14T14:17:35.000Z</updated>
+        <summary type="html"><![CDATA[The design would let users share selected records with auditors without giving them control of their funds. The network is still in developer testing.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Circle Sets March Target for Post-Quantum Key Upgrade]]></title>
+        <id>https://thedefiant.io/news/blockchains/circle-sets-march-target-for-post-quantum-key-upgrade</id>
+        <link href="https://thedefiant.io/news/blockchains/circle-sets-march-target-for-post-quantum-key-upgrade"/>
+        <updated>2026-12-14T14:16:33.000Z</updated>
+        <summary type="html"><![CDATA[Apps on Circle’s Arc blockchain can already verify a quantum-resistant signature, but native wallet signing and a validator switch are still on the roadmap.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Axelar Voters Approve Plan to Drop 23 Chain Connections]]></title>
+        <id>https://thedefiant.io/news/infrastructure/axelar-voters-approve-plan-to-drop-23-chain-connections</id>
+        <link href="https://thedefiant.io/news/infrastructure/axelar-voters-approve-plan-to-drop-23-chain-connections"/>
+        <updated>2026-12-14T14:00:44.000Z</updated>
+        <summary type="html"><![CDATA[Axelar says holders must move Axelar-bridged assets off the affected chains before Jan. 14, 2027. Separate votes are needed to cut the connections.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Draft Tax Deal Sets $8 Billion Minimum for OpenAI’s Proposed Texas Data Centers]]></title>
+        <id>https://thedefiant.io/frontier/ai/draft-tax-deal-sets-8-billion-minimum-for-openai-s-proposed-texas-data-centers</id>
+        <link href="https://thedefiant.io/frontier/ai/draft-tax-deal-sets-8-billion-minimum-for-openai-s-proposed-texas-data-centers"/>
+        <updated>2026-12-14T13:41:47.000Z</updated>
+        <summary type="html"><![CDATA[Eastland County’s Monday agenda lists consideration of a tax break for Project Primrose. OpenAI says the project is still a proposal and no agreement has been signed.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump’s AI Data Center Push Turns to Federal Land]]></title>
+        <id>https://thedefiant.io/frontier/ai/trump-s-ai-data-center-push-turns-to-federal-land</id>
+        <link href="https://thedefiant.io/frontier/ai/trump-s-ai-data-center-push-turns-to-federal-land"/>
+        <updated>2026-12-14T12:57:40.000Z</updated>
+        <summary type="html"><![CDATA[CNN tallied more than 47,200 acres across military bases, former nuclear sites and other public lands. The total includes potential sites as well as land already selected.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ethereum Launches Hegotá Devnet for Post-Quantum Tests]]></title>
+        <id>https://thedefiant.io/news/blockchains/ethereum-launches-hegot-devnet-for-post-quantum-tests</id>
+        <link href="https://thedefiant.io/news/blockchains/ethereum-launches-hegot-devnet-for-post-quantum-tests"/>
+        <updated>2026-12-14T12:57:08.000Z</updated>
+        <summary type="html"><![CDATA[The developer network will test new wallet signatures and let eligible validators register quantum-resistant keys without changing how they vote.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek Updates V4.1 Flash, Says Agents Finish Faster]]></title>
+        <id>https://thedefiant.io/frontier/ai/deepseek-updates-v4-1-flash-says-agents-finish-faster</id>
+        <link href="https://thedefiant.io/frontier/ai/deepseek-updates-v4-1-flash-says-agents-finish-faster"/>
+        <updated>2026-12-14T12:44:51.000Z</updated>
+        <summary type="html"><![CDATA[The new model uses parallel tool calls to cut waiting time, DeepSeek says. API calls and pricing are unchanged, and the weights are available under the MIT license.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TeraWulf Seeks $5.25 Billion for Anthropic Data Center]]></title>
+        <id>https://thedefiant.io/frontier/infrastructure/terawulf-seeks-5-25-billion-for-anthropic-data-center</id>
+        <link href="https://thedefiant.io/frontier/infrastructure/terawulf-seeks-5-25-billion-for-anthropic-data-center"/>
+        <updated>2026-12-14T12:38:45.000Z</updated>
+        <summary type="html"><![CDATA[The proposed notes would help build three Kentucky data center buildings. TeraWulf expects to fund the project’s equity share from existing capital.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cayman Court Suspends BitMart Parent’s Board Powers]]></title>
+        <id>https://thedefiant.io/news/cefi/cayman-court-suspends-bitmart-parent-s-board-powers</id>
+        <link href="https://thedefiant.io/news/cefi/cayman-court-suspends-bitmart-parent-s-board-powers"/>
+        <updated>2026-12-14T12:30:57.000Z</updated>
+        <summary type="html"><![CDATA[Provisional liquidators can take control of assets held for customers, but withdrawals remain frozen and claims are not yet being accepted.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Cosmos Hub’s ATOM Trades Below $1, Above December Low]]></title>
         <id>https://thedefiant.io/news/markets/cosmos-hub-s-atom-trades-below-1-above-december-low</id>
@@ -331,666 +1000,6 @@
         <link href="https://thedefiant.io/frontier/ai/openai-s-gpt-5-2-turns-one-with-two-api-versions-left"/>
         <updated>2026-12-12T02:15:30.000Z</updated>
         <summary type="html"><![CDATA[OpenAI still lists Thinking and Pro in its API, but neither supports the free tier. Instant stopped accepting requests through the standard API in August.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT Enterprise Makes Access to Dots the Default]]></title>
-        <id>https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default</id>
-        <link href="https://thedefiant.io/frontier/ai/chatgpt-enterprise-makes-access-to-dots-the-default"/>
-        <updated>2026-12-12T02:10:17.000Z</updated>
-        <summary type="html"><![CDATA[Employees still have to set up their own AI agents, but those agents can use existing app connections. Admins can restrict access before billing starts Jan. 14.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[hyUSD Falls to 84 Cents After Hylo Announces Emergency Pause]]></title>
-        <id>https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause</id>
-        <link href="https://thedefiant.io/news/hacks/hyusd-falls-to-84-cents-after-hylo-announces-emergency-pause"/>
-        <updated>2026-12-12T00:21:21.000Z</updated>
-        <summary type="html"><![CDATA[Loopscale put two Hylo-linked lending vaults on hold while Hylo investigates. A DeFi analyst estimated a suspected exploit at about $5.1 million.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump Sets Cybersecurity Deadlines for Civilian Agencies]]></title>
-        <id>https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies</id>
-        <link href="https://thedefiant.io/frontier/regulation/trump-sets-cybersecurity-deadlines-for-civilian-agencies"/>
-        <updated>2026-12-11T22:43:04.000Z</updated>
-        <summary type="html"><![CDATA[The Dec. 11 directive calls for voluntary work with AI firms and could tie some federal infrastructure funding to minimum, risk-based cybersecurity practices.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Five Chinese AI Flagships Debut Without Open Weights]]></title>
-        <id>https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights</id>
-        <link href="https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights"/>
-        <updated>2026-12-11T21:26:25.000Z</updated>
-        <summary type="html"><![CDATA[Only one of the five, Moonshot AI’s Kimi K3.1 Pro, had released its weights by Dec. 11. MiniMax and Z.ai said they planned to release theirs after safety work.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Render Says Budget Passed With 23% Issuance Cut]]></title>
-        <id>https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut</id>
-        <link href="https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut"/>
-        <updated>2026-12-11T21:13:13.000Z</updated>
-        <summary type="html"><![CDATA[The smaller budget is set to begin Dec. 20. Separately, the plan raises node-operator rewards funding by 20% on each of Render’s graphics and AI computing subnets starting with the first reward period after final approval. The funding covers availability and job rewards.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maryland Declares Cyber Emergency as Benefits Portal Stays Down]]></title>
-        <id>https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down</id>
-        <link href="https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down"/>
-        <updated>2026-12-11T21:05:15.000Z</updated>
-        <summary type="html"><![CDATA[Gov. Wes Moore called in the National Guard to help respond. Maryland still cannot accept new unemployment claims or weekly certifications.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agent Exploited Power BI Report Server Flaw, Zscaler Says]]></title>
-        <id>https://thedefiant.io/frontier/ai/ai-agent-exploited-power-bi-report-server-flaw-zscaler-says</id>
-        <link href="https://thedefiant.io/frontier/ai/ai-agent-exploited-power-bi-report-server-flaw-zscaler-says"/>
-        <updated>2026-12-11T20:59:45.000Z</updated>
-        <summary type="html"><![CDATA[The attacker already had administrator credentials. Microsoft has not publicly confirmed which versions are affected or whether the latest release fixes the flaw.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TON Core Leaders and Foundation VP to Step Away]]></title>
-        <id>https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away</id>
-        <link href="https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away"/>
-        <updated>2026-12-11T20:56:58.000Z</updated>
-        <summary type="html"><![CDATA[Anatoly Makosov says TON Core will keep releasing updates, while foundation vice president Anthony Tsivarev says Telegram is taking on more of the foundation’s work.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hashcover Would Keep Bitcoin’s Current Signature Curve]]></title>
-        <id>https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve</id>
-        <link href="https://thedefiant.io/news/security/hashcover-would-keep-bitcoin-s-current-signature-curve"/>
-        <updated>2026-12-11T20:51:38.000Z</updated>
-        <summary type="html"><![CDATA[The proposal would add opt-in hash-based signatures and leave out an earlier design’s shutoff for elliptic-curve-only spending.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New York Wins $1.37 Billion Judgment Against NovaTech]]></title>
-        <id>https://thedefiant.io/news/regulation/new-york-wins-1-37-billion-judgment-against-novatech</id>
-        <link href="https://thedefiant.io/news/regulation/new-york-wins-1-37-billion-judgment-against-novatech"/>
-        <updated>2026-12-11T20:39:19.000Z</updated>
-        <summary type="html"><![CDATA[NovaTech’s founders and three companies owe New York disgorgement and prejudgment interest. The order does not set aside money for investors or open a claims process.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Uber Tested Weekend Fund Settlement on Canton Network]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/how-uber-tested-weekend-fund-settlement-on-canton-network</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/how-uber-tested-weekend-fund-settlement-on-canton-network"/>
-        <updated>2026-12-11T20:39:00.000Z</updated>
-        <summary type="html"><![CDATA[HSBC’s tokenized deposits served as payment in the pilot. The bank said Uber earned yield from Franklin Templeton’s money market fund while it held the shares.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethereum’s Share of Tracked Dollar Stablecoins Falls Below Half]]></title>
-        <id>https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half</id>
-        <link href="https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half"/>
-        <updated>2026-12-11T20:38:38.000Z</updated>
-        <summary type="html"><![CDATA[Ethereum’s dollar-pegged stablecoin supply shrank by $30.2 billion from Jan. 1 to Dec. 10, more than the tracked market’s $21.5 billion decline.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aptos Activates Quantum-Resistant Signatures on Testnet]]></title>
-        <id>https://thedefiant.io/news/blockchains/aptos-activates-quantum-resistant-signatures-on-testnet</id>
-        <link href="https://thedefiant.io/news/blockchains/aptos-activates-quantum-resistant-signatures-on-testnet"/>
-        <updated>2026-12-11T20:36:22.000Z</updated>
-        <summary type="html"><![CDATA[If governance approves the mainnet upgrade, Aptos users could switch signing keys in one transaction without moving funds or changing addresses.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethena Pay Opens Earn+ Vault to Eligible US Users]]></title>
-        <id>https://thedefiant.io/news/defi/ethena-pay-opens-earn-vault-to-eligible-us-users</id>
-        <link href="https://thedefiant.io/news/defi/ethena-pay-opens-earn-vault-to-eligible-us-users"/>
-        <updated>2026-12-11T20:32:32.000Z</updated>
-        <summary type="html"><![CDATA[The opt-in vault borrows to buy more USDe. Ethena Pay provides the app interface but does not guarantee the return or protect users against losses.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Seeks Partners to Scan Compiled Code for Flaws]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-seeks-partners-to-scan-compiled-code-for-flaws</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-seeks-partners-to-scan-compiled-code-for-flaws"/>
-        <updated>2026-12-11T20:17:19.000Z</updated>
-        <summary type="html"><![CDATA[The invitation covers software from router firmware to desktop apps. OpenAI President Greg Brockman says Dell has already used the company’s models to improve security checks before products ship.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Co-Founder Pledges Shares for Trump Accounts]]></title>
-        <id>https://thedefiant.io/frontier/markets/anthropic-co-founder-pledges-shares-for-trump-accounts</id>
-        <link href="https://thedefiant.io/frontier/markets/anthropic-co-founder-pledges-shares-for-trump-accounts"/>
-        <updated>2026-12-11T20:14:58.000Z</updated>
-        <summary type="html"><![CDATA[Tom Brown and his wife, Michelle, aim to reach nearly 20 million US children born from 2022 through 2026. They did not announce a total share count or dollar value.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[France Fines 2025 Paris Blockchain Week Organizer €375,000]]></title>
-        <id>https://thedefiant.io/news/regulation/france-fines-2025-paris-blockchain-week-organizer-375-000</id>
-        <link href="https://thedefiant.io/news/regulation/france-fines-2025-paris-blockchain-week-organizer-375-000"/>
-        <updated>2026-12-11T20:06:05.000Z</updated>
-        <summary type="html"><![CDATA[France’s consumer watchdog said clickable sponsor logos on the conference’s 2025 website amounted to ads for five crypto providers that lacked the required approval.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US Expands Export Controls on Quantum Computing Gear]]></title>
-        <id>https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear</id>
-        <link href="https://thedefiant.io/frontier/regulation/us-expands-export-controls-on-quantum-computing-gear"/>
-        <updated>2026-12-11T19:59:52.000Z</updated>
-        <summary type="html"><![CDATA[An interim final rule set to take effect Dec. 15 adds worldwide licensing for certain helium cooling systems, precision optics and chip design tools.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ERCOT Finds 18 Projects Ineligible for Texas Grid’s Batch Zero]]></title>
-        <id>https://thedefiant.io/frontier/infrastructure/ercot-finds-18-projects-ineligible-for-texas-grid-s-batch-zero</id>
-        <link href="https://thedefiant.io/frontier/infrastructure/ercot-finds-18-projects-ineligible-for-texas-grid-s-batch-zero"/>
-        <updated>2026-12-11T19:55:58.000Z</updated>
-        <summary type="html"><![CDATA[ERCOT’s Dec. 10 audit listed 344 qualifying projects. Of the qualifying load, 107.3 GW fell into a category that requires study before ERCOT allocates transmission capacity.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Astroport Patches 166 Terra Pools After Oracle Attack]]></title>
-        <id>https://thedefiant.io/news/hacks/astroport-patches-166-terra-pools-after-oracle-attack</id>
-        <link href="https://thedefiant.io/news/hacks/astroport-patches-166-terra-pools-after-oracle-attack"/>
-        <updated>2026-12-11T19:55:34.000Z</updated>
-        <summary type="html"><![CDATA[Astroport reset prices in two pools after liquidity providers lost about $6,850, by its estimate. LUNA buybacks have funded the DAO, but Terra records show no LUNA payouts from its account as of Dec. 11.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[France Narrows Its Quantum Computing Race to Three]]></title>
-        <id>https://thedefiant.io/frontier/technology/france-narrows-its-quantum-computing-race-to-three</id>
-        <link href="https://thedefiant.io/frontier/technology/france-narrows-its-quantum-computing-race-to-three"/>
-        <updated>2026-12-11T19:54:42.000Z</updated>
-        <summary type="html"><![CDATA[Alice & Bob, Quandela and Quobly will each receive €36 million in the second phase of PROQCIMA, up from €12 million in the first.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-6.3 Astra Trails Fable at 23% of Benchmark Cost]]></title>
-        <id>https://thedefiant.io/frontier/ai/gpt-6-3-astra-trails-fable-at-23-of-benchmark-cost</id>
-        <link href="https://thedefiant.io/frontier/ai/gpt-6-3-astra-trails-fable-at-23-of-benchmark-cost"/>
-        <updated>2026-12-11T19:43:50.000Z</updated>
-        <summary type="html"><![CDATA[OpenAI is rolling out its new flagship to eligible users in ChatGPT Work and Codex. Direct analysis of audio and video recordings is also rolling out in both products.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chinese AI Firms Eye US Nvidia Chip Rentals: WSJ]]></title>
-        <id>https://thedefiant.io/frontier/ai/chinese-ai-firms-eye-us-nvidia-chip-rentals-wsj</id>
-        <link href="https://thedefiant.io/frontier/ai/chinese-ai-firms-eye-us-nvidia-chip-rentals-wsj"/>
-        <updated>2026-12-11T19:37:57.000Z</updated>
-        <summary type="html"><![CDATA[A Beijing video AI developer explored US capacity after signing a deal in Malaysia. The November rule leaves questions about access to chips that stay in the US.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-s-gpt-6-3-astra-adds-audio-and-video-analysis</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-s-gpt-6-3-astra-adds-audio-and-video-analysis"/>
-        <updated>2026-12-11T19:29:30.000Z</updated>
-        <summary type="html"><![CDATA[The flagship model keeps standard API text rates unchanged. OpenAI says eligible Plus, Pro and Business users get about three times as much included Astra use at Standard speed.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Says Gemini Helped Prove a Noise Stability Conjecture]]></title>
-        <id>https://thedefiant.io/frontier/ai/google-says-gemini-helped-prove-a-noise-stability-conjecture</id>
-        <link href="https://thedefiant.io/frontier/ai/google-says-gemini-helped-prove-a-noise-stability-conjecture"/>
-        <updated>2026-12-11T19:29:22.000Z</updated>
-        <summary type="html"><![CDATA[The authors say Gemini 4 models helped explore proof strategies. Lean 4 checked the central result in pieces, rather than in a single run.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Patel Bought Chip Fund the Day Trump Announced a Tariff Pause]]></title>
-        <id>https://thedefiant.io/frontier/regulation/patel-bought-chip-fund-the-day-trump-announced-a-tariff-pause</id>
-        <link href="https://thedefiant.io/frontier/regulation/patel-bought-chip-fund-the-day-trump-announced-a-tariff-pause"/>
-        <updated>2026-12-11T19:18:01.000Z</updated>
-        <summary type="html"><![CDATA[The FBI director bought back into the leveraged fund in July 2026, when federal investigators were already looking into alleged shipments of Nvidia-equipped servers to China.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Senate Passes Supersonic Flight Bill, but US Overland Limits Stay]]></title>
-        <id>https://thedefiant.io/frontier/regulation/senate-passes-supersonic-flight-bill-but-us-overland-limits-stay</id>
-        <link href="https://thedefiant.io/frontier/regulation/senate-passes-supersonic-flight-bill-but-us-overland-limits-stay"/>
-        <updated>2026-12-11T19:17:27.000Z</updated>
-        <summary type="html"><![CDATA[The House passed a different version in March. The Senate bill would give the FAA two years after enactment to set a noise-based certification standard.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hong Kong Passes Crypto Tax Break for Funds and Family Vehicles]]></title>
-        <id>https://thedefiant.io/converge/regulation/hong-kong-passes-crypto-tax-break-for-funds-and-family-vehicles</id>
-        <link href="https://thedefiant.io/converge/regulation/hong-kong-passes-crypto-tax-break-for-funds-and-family-vehicles"/>
-        <updated>2026-12-11T18:27:20.000Z</updated>
-        <summary type="html"><![CDATA[The relief would apply from the 2025/26 tax year. New local staffing and spending requirements for funds would start in 2027/28.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Uniswap Voters Weigh Raising Some v4 Fees, Cutting Others]]></title>
-        <id>https://thedefiant.io/news/defi/uniswap-voters-weigh-raising-some-v4-fees-cutting-others</id>
-        <link href="https://thedefiant.io/news/defi/uniswap-voters-weigh-raising-some-v4-fees-cutting-others"/>
-        <updated>2026-12-11T18:18:23.000Z</updated>
-        <summary type="html"><![CDATA[Proposal 104 would change what traders pay on selected aggregator routes without changing the mechanism that links protocol fees to UNI burns.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dolomite’s USD1 Pool Still Nearly Dry After $27.5M Paydown]]></title>
-        <id>https://thedefiant.io/news/defi/dolomite-s-usd1-pool-still-nearly-dry-after-27-5m-paydown</id>
-        <link href="https://thedefiant.io/news/defi/dolomite-s-usd1-pool-still-nearly-dry-after-27-5m-paydown"/>
-        <updated>2026-12-11T18:16:29.000Z</updated>
-        <summary type="html"><![CDATA[Dolomite’s Ethereum lending contract held 0.063 USD1 on Friday against 75.36 million supplied. Lenders withdrew nearly all of each of the 13 World Liberty repayments Bitquery tracked within a minute.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clear Street Adds Weekend Trading for US Stocks]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/clear-street-adds-weekend-trading-for-us-stocks</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/clear-street-adds-weekend-trading-for-us-stocks"/>
-        <updated>2026-12-11T18:15:25.000Z</updated>
-        <summary type="html"><![CDATA[The first session is set for Friday at 8 p.m. ET, with eligible stock, ETF and depositary receipt orders routed to off-exchange venues.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Waters Asks SEC to Probe Huang’s Return as Nvidia CEO]]></title>
-        <id>https://thedefiant.io/frontier/ai/waters-asks-sec-to-probe-huang-s-return-as-nvidia-ceo</id>
-        <link href="https://thedefiant.io/frontier/ai/waters-asks-sec-to-probe-huang-s-return-as-nvidia-ceo"/>
-        <updated>2026-12-11T18:06:41.000Z</updated>
-        <summary type="html"><![CDATA[The House Financial Services Committee’s top Democrat questioned President Donald Trump’s push to bring Jensen Huang back while Trump held Nvidia stock, The Wall Street Journal reported.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dimon Joins Senate and White House Talks on AI Cyber Risks]]></title>
-        <id>https://thedefiant.io/frontier/ai/dimon-joins-senate-and-white-house-talks-on-ai-cyber-risks</id>
-        <link href="https://thedefiant.io/frontier/ai/dimon-joins-senate-and-white-house-talks-on-ai-cyber-risks"/>
-        <updated>2026-12-11T18:06:31.000Z</updated>
-        <summary type="html"><![CDATA[A closed-door Senate briefing focused on risks to encryption. At a separate White House roundtable, officials pressed infrastructure operators to share more information about cyber threats.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Goldman Weighs Cuts to Junior Banker Hiring: Bloomberg]]></title>
-        <id>https://thedefiant.io/frontier/ai/goldman-weighs-cuts-to-junior-banker-hiring-bloomberg</id>
-        <link href="https://thedefiant.io/frontier/ai/goldman-weighs-cuts-to-junior-banker-hiring-bloomberg"/>
-        <updated>2026-12-11T18:06:20.000Z</updated>
-        <summary type="html"><![CDATA[The talks cover hires from other firms and offers for the 2028 summer analyst class, a route into a bank that recruits most of its early-career staff through internships.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DeepSeek Weighs $250 Billion IPO Valuation: Reuters]]></title>
-        <id>https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters</id>
-        <link href="https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters"/>
-        <updated>2026-12-11T18:05:57.000Z</updated>
-        <summary type="html"><![CDATA[The Chinese AI developer aims to file by Feb. 6 and could debut on Shanghai’s STAR Market around mid-2027, Reuters reported.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IBM Sees $30 Billion a Year in Quantum Revenue Potential]]></title>
-        <id>https://thedefiant.io/frontier/technology/ibm-sees-30-billion-a-year-in-quantum-revenue-potential</id>
-        <link href="https://thedefiant.io/frontier/technology/ibm-sees-30-billion-a-year-in-quantum-revenue-potential"/>
-        <updated>2026-12-11T18:05:37.000Z</updated>
-        <summary type="html"><![CDATA[IBM’s nearly $5 billion target for 2030 measures contract signings net of recognized revenue. The company also reaffirmed plans to invest more than $10 billion over five years.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lockheed Martin Expands ChatGPT Access for Employees]]></title>
-        <id>https://thedefiant.io/frontier/ai/lockheed-martin-expands-chatgpt-access-for-employees</id>
-        <link href="https://thedefiant.io/frontier/ai/lockheed-martin-expands-chatgpt-access-for-employees"/>
-        <updated>2026-12-11T18:05:17.000Z</updated>
-        <summary type="html"><![CDATA[The OpenAI agreement covers everyday tasks and software development, building on a collaboration that already included F-35 engineering.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IBM, AWS Form Group for AI Agents and Quantum Security]]></title>
-        <id>https://thedefiant.io/frontier/ai/ibm-aws-form-group-for-ai-agents-and-quantum-security</id>
-        <link href="https://thedefiant.io/frontier/ai/ibm-aws-form-group-for-ai-agents-and-quantum-security"/>
-        <updated>2026-12-11T18:04:51.000Z</updated>
-        <summary type="html"><![CDATA[Joint engineering teams will work inside customer environments, deploying AI agents and helping businesses replace cryptography vulnerable to future quantum computers.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Reaffirms Its TensorFlow Maintenance Plan]]></title>
-        <id>https://thedefiant.io/frontier/ai/google-reaffirms-its-tensorflow-maintenance-plan</id>
-        <link href="https://thedefiant.io/frontier/ai/google-reaffirms-its-tensorflow-maintenance-plan"/>
-        <updated>2026-12-11T18:04:43.000Z</updated>
-        <summary type="html"><![CDATA[TensorFlow 2.22 adds Python 3.14 and a CUDA 13.0 option, but Google had already laid out its policy on fixes and dependency updates in March.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ledger Patches Seven More Apps After Taproot Warning]]></title>
-        <id>https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning</id>
-        <link href="https://thedefiant.io/news/security/ledger-patches-seven-more-apps-after-taproot-warning"/>
-        <updated>2026-12-11T17:11:32.000Z</updated>
-        <summary type="html"><![CDATA[Ledger says recovery phrases are unaffected. Users who signed many transactions from the same address with one of the seven newly listed apps should update, then move those funds to a new account.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OKX Opens Real-Money Perpetuals Trading on X Layer]]></title>
-        <id>https://thedefiant.io/news/defi/okx-opens-real-money-perpetuals-trading-on-x-layer</id>
-        <link href="https://thedefiant.io/news/defi/okx-opens-real-money-perpetuals-trading-on-x-layer"/>
-        <updated>2026-12-11T17:10:55.000Z</updated>
-        <summary type="html"><![CDATA[Eight contracts, including bets on silver and a semiconductor ETF, are live in the app and via API for eligible users. Funded spot trading is still to come.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Over $30 Billion in Bitcoin Left Quantum-Exposed Addresses]]></title>
-        <id>https://thedefiant.io/news/security/over-30-billion-in-bitcoin-left-quantum-exposed-addresses</id>
-        <link href="https://thedefiant.io/news/security/over-30-billion-in-bitcoin-left-quantum-exposed-addresses"/>
-        <updated>2026-12-11T16:45:39.000Z</updated>
-        <summary type="html"><![CDATA[Chainalysis counted more than 610,000 transactions in about a week. The share of bitcoin held at addresses with exposed public keys fell to 33%.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Shuts Down GPT-5 and o3 in Its Developer API]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-shuts-down-gpt-5-and-o3-in-its-developer-api</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-shuts-down-gpt-5-and-o3-in-its-developer-api"/>
-        <updated>2026-12-11T16:38:22.000Z</updated>
-        <summary type="html"><![CDATA[The six-model cutoff follows a June notice. OpenAI’s retirement schedule directs GPT-5 and o3 users to GPT-6.2 Sol.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AWS Runs Claude’s Agent Loop in Amazon Bedrock Preview]]></title>
-        <id>https://thedefiant.io/frontier/ai/aws-runs-claude-s-agent-loop-in-amazon-bedrock-preview</id>
-        <link href="https://thedefiant.io/frontier/ai/aws-runs-claude-s-agent-loop-in-amazon-bedrock-preview"/>
-        <updated>2026-12-11T16:30:06.000Z</updated>
-        <summary type="html"><![CDATA[Customers control where Claude’s shell and file tools run, but Bedrock keeps session data in an AWS-managed account.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lighter Drops BN254 From Its Ethereum Proof System]]></title>
-        <id>https://thedefiant.io/news/security/lighter-drops-bn254-from-its-ethereum-proof-system</id>
-        <link href="https://thedefiant.io/news/security/lighter-drops-bn254-from-its-ethereum-proof-system"/>
-        <updated>2026-12-11T16:16:38.000Z</updated>
-        <summary type="html"><![CDATA[Ethereum records show the new batch verifier is already in use. The upgrade also replaced the verifier designed for emergency withdrawals.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cosmos Hub Cuts ATOM Minting by 22% per Block]]></title>
-        <id>https://thedefiant.io/news/blockchains/cosmos-hub-cuts-atom-minting-by-22-per-block</id>
-        <link href="https://thedefiant.io/news/blockchains/cosmos-hub-cuts-atom-minting-by-22-per-block"/>
-        <updated>2026-12-11T15:57:39.000Z</updated>
-        <summary type="html"><![CDATA[Proposal 1063 corrects a stale block-count setting, slowing dilution and leaving fewer new tokens for staking rewards.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia Gives Back Nearly All of Its Rally on Huang’s Return]]></title>
-        <id>https://thedefiant.io/frontier/markets/nvidia-gives-back-nearly-all-of-its-rally-on-huang-s-return</id>
-        <link href="https://thedefiant.io/frontier/markets/nvidia-gives-back-nearly-all-of-its-rally-on-huang-s-return"/>
-        <updated>2026-12-11T14:00:23.000Z</updated>
-        <summary type="html"><![CDATA[Nvidia closed Thursday nearly 24% below its Nov. 23 level. It edged higher before Friday’s opening bell as Intel gained and TSMC’s US shares slipped.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jupiter Lend Plans Loans Against Tokenized Bullish Shares]]></title>
-        <id>https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares</id>
-        <link href="https://thedefiant.io/news/defi/jupiter-lend-plans-loans-against-tokenized-bullish-shares"/>
-        <updated>2026-12-11T13:10:49.000Z</updated>
-        <summary type="html"><![CDATA[The Solana lending platform announced the restricted-access market in November. It would let eligible holders borrow without first selling their BLSH shares.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ledger Urges At-Risk Taproot Users to Move Bitcoin]]></title>
-        <id>https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin</id>
-        <link href="https://thedefiant.io/news/security/ledger-urges-at-risk-taproot-users-to-move-bitcoin"/>
-        <updated>2026-12-11T12:01:10.000Z</updated>
-        <summary type="html"><![CDATA[The wallet maker says it identified approximately 1 BTC in transactions consistent with potential exploitation. The investigation is ongoing and the figure may change.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kraken Custody Withdrawals Unavailable, Company Says]]></title>
-        <id>https://thedefiant.io/news/cefi/kraken-custody-withdrawals-unavailable-company-says</id>
-        <link href="https://thedefiant.io/news/cefi/kraken-custody-withdrawals-unavailable-company-says"/>
-        <updated>2026-12-11T11:55:28.000Z</updated>
-        <summary type="html"><![CDATA[Kraken said clients could still make custody deposits, but account balances might not accurately reflect recent deposits.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[THORChain Proposal Would Let Nodes Screen Wallets]]></title>
-        <id>https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets</id>
-        <link href="https://thedefiant.io/news/defi/thorchain-proposal-would-let-nodes-screen-wallets"/>
-        <updated>2026-12-11T11:46:00.000Z</updated>
-        <summary type="html"><![CDATA[The opt-in filter would leave consensus rules intact. Nodes that skip reports could lose rewards if other validators reach agreement without them.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bank of England Aims to Accept Digital Gilt as Collateral]]></title>
-        <id>https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral</id>
-        <link href="https://thedefiant.io/converge/regulation/bank-of-england-aims-to-accept-digital-gilt-as-collateral"/>
-        <updated>2026-12-11T11:44:12.000Z</updated>
-        <summary type="html"><![CDATA[The Treasury is targeting the first quarter of 2027 for DIGIT’s debut. Eligibility at issuance depends on the timing and whether the necessary operational arrangements are in place.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LCH Tests Tokenized Bond Collateral After Hours]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/lch-tests-tokenized-bond-collateral-after-hours</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/lch-tests-tokenized-bond-collateral-after-hours"/>
-        <updated>2026-12-11T11:42:24.000Z</updated>
-        <summary type="html"><![CDATA[The clearing house tested securities transfers on Euroclear’s and J.P. Morgan’s networks. A separate pilot used central bank money for payments.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ERCOT Survey: Data Center Project Peaks Total 184 GW in 2032]]></title>
-        <id>https://thedefiant.io/frontier/infrastructure/ercot-survey-data-center-project-peaks-total-184-gw-in-2032</id>
-        <link href="https://thedefiant.io/frontier/infrastructure/ercot-survey-data-center-project-peaks-total-184-gw-in-2032"/>
-        <updated>2026-12-11T11:24:54.000Z</updated>
-        <summary type="html"><![CDATA[The sum of developers’ individual projected peaks includes on-site power. A separate audit determined which large projects qualified to continue in Batch Zero.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TokenLogic Proposes GHO Stability Module for Aave V4]]></title>
-        <id>https://thedefiant.io/news/defi/tokenlogic-proposes-gho-stability-module-for-aave-v4</id>
-        <link href="https://thedefiant.io/news/defi/tokenlogic-proposes-gho-stability-module-for-aave-v4"/>
-        <updated>2026-12-11T11:18:31.000Z</updated>
-        <summary type="html"><![CDATA[The plan would put new USDC backing into Aave V4’s Ethereum lending pool while cutting the V3 redemption fee to 0.14%.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethereum’s Staking Exit Queue Tops 1.5 Million ETH]]></title>
-        <id>https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth</id>
-        <link href="https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth"/>
-        <updated>2026-12-11T11:07:23.000Z</updated>
-        <summary type="html"><![CDATA[About three times as much ETH is waiting to leave staking as to enter. The wait to exit is more than 26 days, not counting the time to receive the ETH.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bittensor Sets Dec. 17 for Post-Quantum Key Switch]]></title>
-        <id>https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch</id>
-        <link href="https://thedefiant.io/news/blockchains/bittensor-sets-dec-17-for-post-quantum-key-switch"/>
-        <updated>2026-12-11T10:17:25.000Z</updated>
-        <summary type="html"><![CDATA[Node operators must install v501 before 5 p.m. ET on Dec. 17 to stay in sync. TAO holders don’t have to migrate their wallets.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Primal Patches Web Exploit That Exposed Nostr Keys]]></title>
-        <id>https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys</id>
-        <link href="https://thedefiant.io/news/security/primal-patches-web-exploit-that-exposed-nostr-keys"/>
-        <updated>2026-12-11T09:56:43.000Z</updated>
-        <summary type="html"><![CDATA[The social app urged users to revoke bitcoin wallet connections in the wallets themselves and check for payments they didn’t authorize.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Registers Shanghai Supply Chain Unit: Caijing]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-registers-shanghai-supply-chain-unit-caijing</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-registers-shanghai-supply-chain-unit-caijing"/>
-        <updated>2026-12-11T09:42:02.000Z</updated>
-        <summary type="html"><![CDATA[The subsidiary was registered in October with a business scope that includes procurement and electronics sales. OpenAI still does not support ChatGPT or its API in mainland China.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aster Sets 1% Daily Fee on Remaining ALP Holdings]]></title>
-        <id>https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings</id>
-        <link href="https://thedefiant.io/news/defi/aster-sets-1-daily-fee-on-remaining-alp-holdings"/>
-        <updated>2026-12-11T08:37:17.000Z</updated>
-        <summary type="html"><![CDATA[Aster has already stopped minting its liquidity pool token. Holders can still redeem it after the fee starts, but waiting will cost them.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ethereum Developers Cut Hegotá Scope for Quantum Defense]]></title>
-        <id>https://thedefiant.io/news/infrastructure/ethereum-developers-cut-hegot-scope-for-quantum-defense</id>
-        <link href="https://thedefiant.io/news/infrastructure/ethereum-developers-cut-hegot-scope-for-quantum-defense"/>
-        <updated>2026-12-11T07:27:06.000Z</updated>
-        <summary type="html"><![CDATA[Core developers dropped the anti-censorship feature FOCIL from Hegotá on Dec. 10 and kept two designs for quantum-resistant validator votes open for a later upgrade.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zcash Tests Quantum-Resistant Signatures With NU8]]></title>
-        <id>https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8</id>
-        <link href="https://thedefiant.io/news/blockchains/zcash-tests-quantum-resistant-signatures-with-nu8"/>
-        <updated>2026-12-11T06:39:59.000Z</updated>
-        <summary type="html"><![CDATA[The upgrade is live on Zcash’s official testnet. It adds an opt-in way to protect transparent ZEC, but the deployment draft still lists no mainnet activation height.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Washington Judge Rules for Coinbase in Staking Case]]></title>
-        <id>https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case</id>
-        <link href="https://thedefiant.io/news/regulation/washington-judge-rules-for-coinbase-in-staking-case"/>
-        <updated>2026-12-11T03:15:42.000Z</updated>
-        <summary type="html"><![CDATA[The judge found that Coinbase’s staking service was not a security under state law, but either side can ask Washington’s financial regulator to review the ruling.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[South Korea’s KOSPI Falls as Much as 4.6% as Chip Stocks Slide]]></title>
-        <id>https://thedefiant.io/frontier/markets/south-korea-s-kospi-falls-as-much-as-4-6-as-chip-stocks-slide</id>
-        <link href="https://thedefiant.io/frontier/markets/south-korea-s-kospi-falls-as-much-as-4-6-as-chip-stocks-slide"/>
-        <updated>2026-12-11T02:28:04.000Z</updated>
-        <summary type="html"><![CDATA[Samsung Electronics and SK Hynix fell more than the benchmark in morning trading after Nvidia and the Nasdaq sank on Wall Street.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Undid a Researcher’s Edit to Its Memory File]]></title>
-        <id>https://thedefiant.io/frontier/ai/claude-undid-a-researcher-s-edit-to-its-memory-file</id>
-        <link href="https://thedefiant.io/frontier/ai/claude-undid-a-researcher-s-edit-to-its-memory-file"/>
-        <updated>2026-12-11T01:32:18.000Z</updated>
-        <summary type="html"><![CDATA[Anthropic’s system did not flag the May incident for human review. A later monitor flagged the same transcript after a targeted revision to its instructions.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Volatility Shares’ 3x Bitcoin Fund Closes Debut at $41.55]]></title>
-        <id>https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55</id>
-        <link href="https://thedefiant.io/converge/markets/volatility-shares-3x-bitcoin-fund-closes-debut-at-41-55"/>
-        <updated>2026-12-11T01:14:09.000Z</updated>
-        <summary type="html"><![CDATA[BITH closed 8.5% below its price in the first minute with reported trades. December CME bitcoin futures fell 2.1% over the US stock-market session.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
