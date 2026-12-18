@@ -55,6 +55,136 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip",
+          "author": "The Defiant",
+          "description": "The GPU lender expects the USDai and sUSDai rollout on five chains to finish by year-end. It hasn’t said how it will handle pending LayerZero transfers.",
+          "link": "https://thedefiant.io/news/infrastructure/usd-ai-moves-to-replace-layerzero-with-chainlink-ccip",
+          "publishedOn": "2026-12-18T14:40:25.000Z",
+          "wordCount": null,
+          "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach",
+          "author": "The Defiant",
+          "description": "The password manager says a fake recruiting test let an attacker steal a developer’s GitHub credential and push unreviewed code to a live service.",
+          "link": "https://thedefiant.io/news/security/1password-to-retire-corporate-linux-devices-after-breach",
+          "publishedOn": "2026-12-18T14:37:04.000Z",
+          "wordCount": null,
+          "title": "1Password to Retire Corporate Linux Devices After Breach",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
+          "author": "The Defiant",
+          "description": "Holders of DAG on Hypergraph can bridge to Base before the January shutdown or claim their remaining Hypergraph balances for a year afterward. Validator rewards end when the network stops.",
+          "link": "https://thedefiant.io/news/blockchains/constellation-to-shut-hypergraph-and-move-dag-to-base",
+          "publishedOn": "2026-12-18T14:11:48.000Z",
+          "wordCount": null,
+          "title": "Constellation to Shut Hypergraph and Move DAG to Base",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/nvidia-asks-ai-clouds-to-report-export-violations-cnbc",
+          "author": "The Defiant",
+          "description": "The chipmaker also wants neoclouds to vet companies that get computing power through their direct customers, CNBC reported.",
+          "link": "https://thedefiant.io/frontier/ai/nvidia-asks-ai-clouds-to-report-export-violations-cnbc",
+          "publishedOn": "2026-12-18T13:58:46.000Z",
+          "wordCount": null,
+          "title": "Nvidia Asks AI Clouds to Report Export Violations: CNBC",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations",
+          "author": "The Defiant",
+          "description": "Current recipients in the program will have to reapply, and selected validators could take up to 15% of their delegators’ staking rewards.",
+          "link": "https://thedefiant.io/news/blockchains/starknet-foundation-plans-larger-validator-delegations",
+          "publishedOn": "2026-12-18T13:00:20.000Z",
+          "wordCount": null,
+          "title": "Starknet Foundation Plans Larger Validator Delegations",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
+          "author": "The Defiant",
+          "description": "One Reuters source described the target as supplier planning guidance, not a delivery forecast. A shortage of high-speed memory could keep Huawei from reaching it.",
+          "link": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
+          "publishedOn": "2026-12-18T12:22:40.000Z",
+          "wordCount": null,
+          "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back",
+          "author": "The Defiant",
+          "description": "The cross-chain exchange says it reconnected Bitcoin and Ethereum after the November vault hack. Its own swaps remain paused as it waits for liquidity providers to return.",
+          "link": "https://thedefiant.io/news/hacks/chainflip-says-deposits-and-withdrawals-are-back",
+          "publishedOn": "2026-12-18T10:41:53.000Z",
+          "wordCount": null,
+          "title": "Chainflip Says Deposits and Withdrawals Are Back",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
+          "author": "The Defiant",
+          "description": "The ruling parties’ proposal would drop the beneficiary-by-beneficiary filing under Japan’s Inheritance Tax Act for qualifying trusts, removing one obstacle to circulating yen stablecoins on public blockchains.",
+          "link": "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts",
+          "publishedOn": "2026-12-18T10:29:51.000Z",
+          "wordCount": null,
+          "title": "Japan Proposes Dropping a Tax Filing for Stablecoin Trusts",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools",
+          "author": "The Defiant",
+          "description": "Researcher banteg counted 75 exposed pools holding roughly $670,000 on Nov. 5. Curve changed their settings because it couldn’t replace their code.",
+          "link": "https://thedefiant.io/news/security/curve-contains-withdrawal-bug-in-its-twocrypto-pools",
+          "publishedOn": "2026-12-18T09:54:31.000Z",
+          "wordCount": null,
+          "title": "Curve Contains Withdrawal Bug in Its Twocrypto Pools",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial",
+          "author": "The Defiant",
+          "description": "Invited passengers can book free rides on more than 100 kilometers of city roads. Paid trips still have a safety operator on board.",
+          "link": "https://thedefiant.io/frontier/technology/verne-and-pony-ai-widen-zagreb-s-driverless-robotaxi-trial",
+          "publishedOn": "2026-12-18T09:10:01.000Z",
+          "wordCount": null,
+          "title": "Verne and Pony.ai Widen Zagreb’s Driverless Robotaxi Trial",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/regulation/european-council-appoints-hern-ndez-de-cos-to-lead-ecb",
+          "author": "The Defiant",
+          "description": "The outgoing BIS chief will succeed Christine Lagarde on Feb. 8, 2027, ahead of a yearlong digital euro pilot involving 36 payment providers.",
+          "link": "https://thedefiant.io/converge/regulation/european-council-appoints-hern-ndez-de-cos-to-lead-ecb",
+          "publishedOn": "2026-12-18T08:28:02.000Z",
+          "wordCount": null,
+          "title": "European Council Appoints Hernández de Cos to Lead ECB",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
+          "author": "The Defiant",
+          "description": "MON outpaced Bitcoin, Ether and Solana but remained about 6% below the low it set when its first insider lockup ended in November.",
+          "link": "https://thedefiant.io/news/tokens/monad-s-mon-jumps-34-in-a-week-ahead-of-token-unlock",
+          "publishedOn": "2026-12-18T08:26:01.000Z",
+          "wordCount": null,
+          "title": "Monad’s MON Jumps 34% in a Week Ahead of Token Unlock",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
+          "author": "The Defiant",
+          "description": "The Telos Foundation says it has taken on the full loss of about 23 million TLOS. Read-only access is back, but the bridge remains closed.",
+          "link": "https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused",
+          "publishedOn": "2026-12-18T07:51:16.000Z",
+          "wordCount": null,
+          "title": "Telos Begins EVM Recovery With Transactions Still Paused",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/security/platon-pauses-cross-chain-bridge-after-security-incident",
           "author": "The Defiant",
           "description": "The network asked LAT holders to stop moving or trading the token until further notice. It did not say whether users lost funds.",
@@ -922,136 +1052,6 @@
           "publishedOn": "2026-12-17T02:23:23.000Z",
           "wordCount": null,
           "title": "Société Générale Uses EURCV in Treasury, Report Says",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-          "author": "The Defiant",
-          "description": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates.",
-          "link": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
-          "publishedOn": "2026-12-17T02:19:39.000Z",
-          "wordCount": null,
-          "title": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-          "author": "The Defiant",
-          "description": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate.",
-          "link": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
-          "publishedOn": "2026-12-17T02:12:58.000Z",
-          "wordCount": null,
-          "title": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/artificial-analysis-ranks-ai-models-on-what-they-refuse",
-          "author": "The Defiant",
-          "description": "Claude Fable 5.2 led the launch rankings, but GPT-6.1 Terra had the highest compliance rate on harmless requests in Artificial Analysis’s follow-up.",
-          "link": "https://thedefiant.io/frontier/ai/artificial-analysis-ranks-ai-models-on-what-they-refuse",
-          "publishedOn": "2026-12-17T01:54:15.000Z",
-          "wordCount": null,
-          "title": "Artificial Analysis Ranks AI Models on What They Refuse",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
-          "author": "The Defiant",
-          "description": "Sworn statements filed in Rhode Island federal court describe pressure to shorten outside testing at OpenAI and a security rule Anthropic narrowed before launching Claude Opus 4.",
-          "link": "https://thedefiant.io/frontier/ai/ex-openai-and-anthropic-staff-question-safety-decisions",
-          "publishedOn": "2026-12-17T00:41:25.000Z",
-          "wordCount": null,
-          "title": "Ex-OpenAI and Anthropic Staff Question Safety Decisions",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/trump-clears-amazon-and-microsoft-to-sign-ai-safety-pact",
-          "author": "The Defiant",
-          "description": "Six companies signed the voluntary White House accord in September, committing to outside checks of AI safeguards and oversight by an independent board committee.",
-          "link": "https://thedefiant.io/frontier/ai/trump-clears-amazon-and-microsoft-to-sign-ai-safety-pact",
-          "publishedOn": "2026-12-17T00:32:03.000Z",
-          "wordCount": null,
-          "title": "Trump Clears Amazon and Microsoft to Sign AI Safety Pact",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
-          "author": "The Defiant",
-          "description": "The Louisiana tribe owns the prediction market website, while Kalshi runs the exchange. The launch comes as other tribes challenge sports contracts in court.",
-          "link": "https://thedefiant.io/converge/regulation/tunica-biloxi-tribe-opens-trading-on-kalshi-backed-salttrade",
-          "publishedOn": "2026-12-16T23:26:02.000Z",
-          "wordCount": null,
-          "title": "Tunica-Biloxi Tribe Opens Trading on Kalshi-Backed SaltTrade",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
-          "author": "The Defiant",
-          "description": "Meta is rolling out the model in Muse and through its developer API. In DesignArena’s user-voted tests, its biggest lead came when it had several images to work from.",
-          "link": "https://thedefiant.io/frontier/ai/meta-s-muse-video-2-tops-designarena-s-video-rankings",
-          "publishedOn": "2026-12-16T23:21:42.000Z",
-          "wordCount": null,
-          "title": "Meta’s Muse Video 2 Tops DesignArena’s Video Rankings",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
-          "author": "The Defiant",
-          "description": "The proposal would give exchanges a new way to verify that a block is final without changing how users sign transactions.",
-          "link": "https://thedefiant.io/news/blockchains/solana-draft-outlines-quantum-resistant-finality",
-          "publishedOn": "2026-12-16T23:20:24.000Z",
-          "wordCount": null,
-          "title": "Solana Draft Outlines Quantum-Resistant Finality",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals",
-          "author": "The Defiant",
-          "description": "Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval.",
-          "link": "https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals",
-          "publishedOn": "2026-12-16T23:18:48.000Z",
-          "wordCount": null,
-          "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
-          "author": "The Defiant",
-          "description": "The service offers in-app transfers, direct deposit and a Visa debit card without a paid subscription.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/x-opens-its-payments-service-to-all-eligible-us-users",
-          "publishedOn": "2026-12-16T22:16:52.000Z",
-          "wordCount": null,
-          "title": "X Opens Its Payments Service to All Eligible US Users",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto",
-          "author": "The Defiant",
-          "description": "ZIP-21 gives an eight-seat council the power to advance standard upgrades. Delegates need 630 million ZK to veto one, and the Foundation has its own safety veto on Era.",
-          "link": "https://thedefiant.io/news/blockchains/zksync-swaps-tokenholder-approval-for-upgrade-veto",
-          "publishedOn": "2026-12-16T21:55:31.000Z",
-          "wordCount": null,
-          "title": "ZKsync Swaps Tokenholder Approval for Upgrade Veto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-closes-all-stock-merger-with-fusion-firm-tae",
-          "author": "The Defiant",
-          "description": "Each side’s shareholders were expected to own roughly half of the combined company on a fully diluted basis. The deal itself does not trigger early repayment of the Blockchain.com loan.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/trump-media-closes-all-stock-merger-with-fusion-firm-tae",
-          "publishedOn": "2026-12-16T21:41:55.000Z",
-          "wordCount": null,
-          "title": "Trump Media Closes All-Stock Merger With Fusion Firm TAE",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/spacex-is-developing-an-ai-chip-with-broadcom-reuters",
-          "author": "The Defiant",
-          "description": "The custom chip could take years to reach production, while deliveries under SpaceX’s Nvidia equipment lease are expected to start in the first half of 2027.",
-          "link": "https://thedefiant.io/frontier/ai/spacex-is-developing-an-ai-chip-with-broadcom-reuters",
-          "publishedOn": "2026-12-16T21:23:24.000Z",
-          "wordCount": null,
-          "title": "SpaceX Is Developing an AI Chip With Broadcom: Reuters",
           "imageUrl": null
         }
       ]
