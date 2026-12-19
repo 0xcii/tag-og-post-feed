@@ -1,10 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-18T23:21:21.505Z</id>
+    <id>urn:2026-12-19T03:58:32.443Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-18T23:21:21.505Z</updated>
+    <updated>2026-12-19T03:58:32.443Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Next Claude Opus to Block LLM Pretraining Research Requests]]></title>
+        <id>https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests</id>
+        <link href="https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests"/>
+        <updated>2026-12-19T02:15:26.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the same limits.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion]]></title>
+        <id>https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion</id>
+        <link href="https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion"/>
+        <updated>2026-12-19T01:21:19.000Z</updated>
+        <summary type="html"><![CDATA[The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks]]></title>
+        <id>https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks</id>
+        <link href="https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks"/>
+        <updated>2026-12-19T00:48:48.000Z</updated>
+        <summary type="html"><![CDATA[The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alpöge Says Claude Interrupted Riemann Proof Cleanup]]></title>
+        <id>https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup</id>
+        <link href="https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup"/>
+        <updated>2026-12-19T00:40:13.000Z</updated>
+        <summary type="html"><![CDATA[The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SEC Adopts Repeal of US Stock Order Protection Rule]]></title>
+        <id>https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule</id>
+        <link href="https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule"/>
+        <updated>2026-12-18T23:46:53.000Z</updated>
+        <summary type="html"><![CDATA[Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[University of Toronto Tells Staff to Plan for Cyber Outages]]></title>
         <id>https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages</id>
@@ -951,56 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"/>
         <updated>2026-12-17T17:30:20.000Z</updated>
         <summary type="html"><![CDATA[Anthropic says the program could provide up to $100 million. An initial award includes $120,000 in cash and, where available, $100,000 in Claude credits.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Review: 11 Privacy Tools Give Others Instant Power Over Funds]]></title>
-        <id>https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds</id>
-        <link href="https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds"/>
-        <updated>2026-12-17T17:16:06.000Z</updated>
-        <summary type="html"><![CDATA[ETHBEAT found that control of app delivery alone gave third parties that power in seven cases. A separate BN254 warning shows why the power to upgrade a privacy pool matters, too.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift]]></title>
-        <id>https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift</id>
-        <link href="https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift"/>
-        <updated>2026-12-17T17:16:04.000Z</updated>
-        <summary type="html"><![CDATA[The plan would end staking rewards paid with newly minted EIGEN and burn nearly 60 million tokens held by EigenLayer’s Incentives Committee.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Solana Moves Post-Quantum Finality Target to February]]></title>
-        <id>https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february</id>
-        <link href="https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february"/>
-        <updated>2026-12-17T17:05:44.000Z</updated>
-        <summary type="html"><![CDATA[Native transaction signatures are also targeted for February 2027. Replacing the signatures validators use to vote is still targeted for the end of 2027.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Justin Drake Urges Quick Withdrawals From Tornado Cash]]></title>
-        <id>https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash</id>
-        <link href="https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash"/>
-        <updated>2026-12-17T17:02:42.000Z</updated>
-        <summary type="html"><![CDATA[The Ethereum Foundation researcher separately urged large institutions holding others’ funds in wallets with exposed public keys to move those funds “relatively soon.” He also described an unpublished attack whose practical impact remains unverified.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand]]></title>
-        <id>https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand</id>
-        <link href="https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand"/>
-        <updated>2026-12-17T16:58:29.000Z</updated>
-        <summary type="html"><![CDATA[Garrington demanded full repayment of a secured loan after missed payments. House of Doge and McQueen Labs also signed an agreement to abandon a planned acquisition.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

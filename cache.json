@@ -55,6 +55,56 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+          "author": "The Defiant",
+          "description": "Anthropic is also changing how it trains public Claude models to slow their gains in large language model research. Its internal research models won’t have the same limits.",
+          "link": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests",
+          "publishedOn": "2026-12-19T02:15:26.000Z",
+          "wordCount": null,
+          "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+          "author": "The Defiant",
+          "description": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.",
+          "link": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+          "publishedOn": "2026-12-19T01:21:19.000Z",
+          "wordCount": null,
+          "title": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+          "author": "The Defiant",
+          "description": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.",
+          "link": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+          "publishedOn": "2026-12-19T00:48:48.000Z",
+          "wordCount": null,
+          "title": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+          "author": "The Defiant",
+          "description": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.",
+          "link": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+          "publishedOn": "2026-12-19T00:40:13.000Z",
+          "wordCount": null,
+          "title": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+          "author": "The Defiant",
+          "description": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.",
+          "link": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+          "publishedOn": "2026-12-18T23:46:53.000Z",
+          "wordCount": null,
+          "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
           "author": "The Defiant",
           "description": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.",
@@ -1002,56 +1052,6 @@
           "publishedOn": "2026-12-17T17:30:20.000Z",
           "wordCount": null,
           "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
-          "author": "The Defiant",
-          "description": "ETHBEAT found that control of app delivery alone gave third parties that power in seven cases. A separate BN254 warning shows why the power to upgrade a privacy pool matters, too.",
-          "link": "https://thedefiant.io/news/security/review-11-privacy-tools-give-others-instant-power-over-funds",
-          "publishedOn": "2026-12-17T17:16:06.000Z",
-          "wordCount": null,
-          "title": "Review: 11 Privacy Tools Give Others Instant Power Over Funds",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
-          "author": "The Defiant",
-          "description": "The plan would end staking rewards paid with newly minted EIGEN and burn nearly 60 million tokens held by EigenLayer’s Incentives Committee.",
-          "link": "https://thedefiant.io/news/tokens/eigen-labs-seeks-end-to-scheduled-eigen-issuance-in-ai-shift",
-          "publishedOn": "2026-12-17T17:16:04.000Z",
-          "wordCount": null,
-          "title": "Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
-          "author": "The Defiant",
-          "description": "Native transaction signatures are also targeted for February 2027. Replacing the signatures validators use to vote is still targeted for the end of 2027.",
-          "link": "https://thedefiant.io/news/blockchains/solana-moves-post-quantum-finality-target-to-february",
-          "publishedOn": "2026-12-17T17:05:44.000Z",
-          "wordCount": null,
-          "title": "Solana Moves Post-Quantum Finality Target to February",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash",
-          "author": "The Defiant",
-          "description": "The Ethereum Foundation researcher separately urged large institutions holding others’ funds in wallets with exposed public keys to move those funds “relatively soon.” He also described an unpublished attack whose practical impact remains unverified.",
-          "link": "https://thedefiant.io/news/security/justin-drake-urges-quick-withdrawals-from-tornado-cash",
-          "publishedOn": "2026-12-17T17:02:42.000Z",
-          "wordCount": null,
-          "title": "Justin Drake Urges Quick Withdrawals From Tornado Cash",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand",
-          "author": "The Defiant",
-          "description": "Garrington demanded full repayment of a secured loan after missed payments. House of Doge and McQueen Labs also signed an agreement to abandon a planned acquisition.",
-          "link": "https://thedefiant.io/news/cefi/house-of-doge-drops-nasdaq-appeal-faces-5-82m-demand",
-          "publishedOn": "2026-12-17T16:58:29.000Z",
-          "wordCount": null,
-          "title": "House of Doge Drops Nasdaq Appeal, Faces $5.82M Demand",
           "imageUrl": null
         }
       ]
