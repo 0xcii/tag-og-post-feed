@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-19T19:30:50.516Z</id>
+    <id>urn:2026-12-19T22:47:06.445Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-19T19:30:50.516Z</updated>
+    <updated>2026-12-19T22:47:06.445Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Canton Network Activates Post-Quantum Signing on Mainnet]]></title>
+        <id>https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet</id>
+        <link href="https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"/>
+        <updated>2026-12-19T20:43:42.000Z</updated>
+        <summary type="html"><![CDATA[Validators had to update their software, but switching signing keys is optional. Canton plans to add post-quantum encryption in 2027.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[TeraWulf Offers $100M in Kentucky Power Bill Credits]]></title>
         <id>https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits</id>
@@ -696,6 +706,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[20% Yields That Get Paid In Scary Markets]]></title>
+        <id>https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary</id>
+        <link href="https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary"/>
+        <updated>2026-12-18T08:02:17.000Z</updated>
+        <summary type="html"><![CDATA[By Danger, Today in DeFi Founder]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Telos Begins EVM Recovery With Transactions Still Paused]]></title>
         <id>https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused</id>
         <link href="https://thedefiant.io/news/hacks/telos-begins-evm-recovery-with-transactions-still-paused"/>
@@ -713,6 +733,16 @@
         <summary type="html"><![CDATA[The network asked LAT holders to stop moving or trading the token until further notice. It did not say whether users lost funds.]]></summary>
         <author>
             <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two 20%+ Risk-Adjusted Farms for a Rough Market]]></title>
+        <id>https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough</id>
+        <link href="https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough"/>
+        <updated>2026-12-18T07:20:03.000Z</updated>
+        <summary type="html"><![CDATA[Picked by Danger, Today in DeFi Founder]]></summary>
+        <author>
+            <name>𝕯𝖆𝖓𝖌𝖊𝖗</name>
         </author>
     </entry>
     <entry>
@@ -996,13 +1026,43 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mistral 5 Debuts With Open-Weight Nano and Flash Models]]></title>
-        <id>https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models</id>
-        <link href="https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models"/>
-        <updated>2026-12-17T18:42:18.000Z</updated>
-        <summary type="html"><![CDATA[Both previews handle up to 1 million tokens of context. Nano’s standard per-token rates on Mistral’s API are half of Flash’s, and some businesses need a separate license to self-host.]]></summary>
+        <title type="html"><![CDATA[Farm 15% Low-Risk Stablecoin Yields]]></title>
+        <id>https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr</id>
+        <link href="https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr"/>
+        <updated>2026-12-17T08:02:00.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PT USDat Looping on Morpho XLayer For up to 20% APR]]></title>
+        <id>https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer</id>
+        <link href="https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer"/>
+        <updated>2026-12-17T05:14:45.000Z</updated>
+        <summary type="html"><![CDATA[The short version]]></summary>
+        <author>
+            <name>Stephen</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jumper Airdrop Checker, Predict.fun Claims]]></title>
+        <id>https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun</id>
+        <link href="https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun"/>
+        <updated>2026-12-16T08:01:55.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This $10M RWA Perp did $1B of Volume in a Day]]></title>
+        <id>https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume</id>
+        <link href="https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume"/>
+        <updated>2026-12-15T08:04:01.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Stephen</name>
         </author>
     </entry>
     <entry>
@@ -1015,6 +1075,36 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Hylo Exploited for $5M, Aavenomics 3.0 Unveiled]]></title>
+        <id>https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics</id>
+        <link href="https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics"/>
+        <updated>2026-12-14T08:01:20.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get Paid >20% to Buy Bitcoin Lower]]></title>
+        <id>https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower</id>
+        <link href="https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower"/>
+        <updated>2026-12-11T08:00:50.000Z</updated>
+        <summary type="html"><![CDATA[Option prices doubled in the selloff. Four apps now pay you upfront to buy BTC or ETH at a lower price.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Farm Low-risk 15% Stablecoin Yields]]></title>
+        <id>https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields</id>
+        <link href="https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields"/>
+        <updated>2026-12-10T08:01:47.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Fear is the Mind Killer]]></title>
         <id>https://medium.com/p/8f5ffca23147</id>
         <link href="https://cryptohayes.medium.com/fear-is-the-mind-killer-8f5ffca23147?source=rss-2f6e06954878------2"/>
@@ -1024,12 +1114,122 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Saturn TGE Today, Tether Invests in Ethena]]></title>
+        <id>https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in</id>
+        <link href="https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"/>
+        <updated>2026-12-09T08:00:40.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aave and Hyperliquid Achieve Record High Fees]]></title>
+        <id>https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record</id>
+        <link href="https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record"/>
+        <updated>2026-12-08T08:01:52.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin and Ethereum Developers Accelerate Quantum Proof Security]]></title>
+        <id>https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate</id>
+        <link href="https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate"/>
+        <updated>2026-12-07T08:00:34.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Found a Faster Attack on Crypto Keys: What to Do]]></title>
+        <id>https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto</id>
+        <link href="https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto"/>
+        <updated>2026-12-04T08:01:49.000Z</updated>
+        <summary type="html"><![CDATA[by Danger - Founder, Today in DeFi]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Low-Risk 18% LP and 8% Fixed on Stables]]></title>
+        <id>https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables</id>
+        <link href="https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables"/>
+        <updated>2026-12-03T08:01:01.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The Gospel According to Huang]]></title>
         <id>https://medium.com/p/9fa0c7d3e412</id>
         <link href="https://cryptohayes.medium.com/the-gospel-according-to-huang-9fa0c7d3e412?source=rss-2f6e06954878------2"/>
         <updated>2026-12-02T23:01:03.000Z</updated>
         <author>
             <name>Arthur Hayes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extended $XTEN Claim, Variational $VAR Registration]]></title>
+        <id>https://news.todayindefi.com/p/extended-xten-claim-variational-var</id>
+        <link href="https://news.todayindefi.com/p/extended-xten-claim-variational-var"/>
+        <updated>2026-12-02T08:01:51.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeFi Tokens Rose 25%+ Last Week With Flows Improving]]></title>
+        <id>https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with</id>
+        <link href="https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with"/>
+        <updated>2026-12-01T08:01:02.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USD1 Depegged by 6%, BNB Launching New Layer1]]></title>
+        <id>https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching</id>
+        <link href="https://news.todayindefi.com/p/usd1-depegged-by-6-bnb-launching"/>
+        <updated>2026-11-30T08:27:07.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ETH Fell 27%. These 3 DeFi Projects Grew Anyway]]></title>
+        <id>https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects</id>
+        <link href="https://news.todayindefi.com/p/eth-fell-27-these-3-defi-projects"/>
+        <updated>2026-11-27T08:01:59.000Z</updated>
+        <summary type="html"><![CDATA[Subscribe for daily free DeFi news covering launches, tradable catalysts, and actionable farming opportunities.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Earn 25% LP APY and Lend For 12% on Low-risk Stables]]></title>
+        <id>https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on</id>
+        <link href="https://news.todayindefi.com/p/earn-25-lp-apy-and-lend-for-12-on"/>
+        <updated>2026-11-26T08:03:28.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ondo Perps Boosts Points, Arch Prime Pre-Deposits Live]]></title>
+        <id>https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime</id>
+        <link href="https://news.todayindefi.com/p/ondo-perps-boosts-points-arch-prime"/>
+        <updated>2026-11-25T08:02:43.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
         </author>
     </entry>
 </feed>
