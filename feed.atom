@@ -1,10 +1,90 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-21T21:27:06.658Z</id>
+    <id>urn:2026-12-22T03:00:36.626Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-21T21:27:06.659Z</updated>
+    <updated>2026-12-22T03:00:36.626Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark]]></title>
+        <id>https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark</id>
+        <link href="https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark"/>
+        <updated>2026-12-22T02:53:54.000Z</updated>
+        <summary type="html"><![CDATA[Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kansas Declares Disaster After Unemployment System Hack]]></title>
+        <id>https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack</id>
+        <link href="https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack"/>
+        <updated>2026-12-22T01:08:31.000Z</updated>
+        <summary type="html"><![CDATA[Gov. Laura Kelly called the attack ‘AI-driven.’ A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US Weighs Curbs on Chinese Access to Domestic AI Compute]]></title>
+        <id>https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute</id>
+        <link href="https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute"/>
+        <updated>2026-12-22T00:52:05.000Z</updated>
+        <summary type="html"><![CDATA[A Commerce Department draft targeting remote access to US data centers is under White House review. November’s rule already covers certain advanced-chip transactions worldwide.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BitGo Wins $100 Million Ruling in Galaxy Merger Fight]]></title>
+        <id>https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight</id>
+        <link href="https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight"/>
+        <updated>2026-12-21T23:30:02.000Z</updated>
+        <summary type="html"><![CDATA[A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aptos Enables Quantum-Resistant Signing on Mainnet]]></title>
+        <id>https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet</id>
+        <link href="https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet"/>
+        <updated>2026-12-21T23:04:54.000Z</updated>
+        <summary type="html"><![CDATA[The opt-in upgrade lets users replace the key that authorizes transactions without moving funds or changing their address.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX’s Starship Deploys 24 Starlink V3 Satellites]]></title>
+        <id>https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites</id>
+        <link href="https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites"/>
+        <updated>2026-12-21T22:40:45.000Z</updated>
+        <summary type="html"><![CDATA[Flight 16 was Starship’s third delivery of next-generation Starlink satellites, each designed for about 10 times the downlink capacity of its predecessor.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta Rolls Out Muse Network to Let AI Agents Team Up]]></title>
+        <id>https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up</id>
+        <link href="https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up"/>
+        <updated>2026-12-21T22:15:34.000Z</updated>
+        <summary type="html"><![CDATA[Two Muse agents can compare schedules without handing over full calendars. Meta says the feature will also come to WhatsApp.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI, Anthropic Float Paid Early AI Access: Axios]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios"/>
+        <updated>2026-12-21T21:51:26.000Z</updated>
+        <summary type="html"><![CDATA[Some prospective deals were discussed at nine figures. OpenAI’s Voyager program gives select partners access to GPT-Ada, but the company did not announce pricing.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Nvidia GB300 Leads Kimi K3.1 Pro Power Efficiency Test]]></title>
         <id>https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test</id>
@@ -921,86 +1001,6 @@
         <link href="https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule"/>
         <updated>2026-12-18T23:46:53.000Z</updated>
         <summary type="html"><![CDATA[Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[University of Toronto Tells Staff to Plan for Cyber Outages]]></title>
-        <id>https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages</id>
-        <link href="https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages"/>
-        <updated>2026-12-18T23:19:39.000Z</updated>
-        <summary type="html"><![CDATA[Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Soldier Guilty of Wire Fraud in Maduro Polymarket Case]]></title>
-        <id>https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case</id>
-        <link href="https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case"/>
-        <updated>2026-12-18T23:01:21.000Z</updated>
-        <summary type="html"><![CDATA[Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Backpack Touts Stock Transfers for Crypto Margin]]></title>
-        <id>https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin</id>
-        <link href="https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin"/>
-        <updated>2026-12-18T22:48:40.000Z</updated>
-        <summary type="html"><![CDATA[The exchange says customers can move shares both ways without fees, but its brokerage guide documents only transfers in. Eligible holdings can back crypto trades and dollar loans.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Shares Jump 12.78% to Close at Record $155.07]]></title>
-        <id>https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07</id>
-        <link href="https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07"/>
-        <updated>2026-12-18T21:53:44.000Z</updated>
-        <summary type="html"><![CDATA[Shares of the Claude maker rose 12.78% Friday, three days after some pre-IPO holders became eligible to sell and ahead of its Nasdaq-100 debut.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted]]></title>
-        <id>https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted</id>
-        <link href="https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted"/>
-        <updated>2026-12-18T21:50:25.000Z</updated>
-        <summary type="html"><![CDATA[Kraken says GALA deposits on Ethereum may be delayed or temporarily unavailable. Its notice did not link the issue to the bridge activity.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows"/>
-        <updated>2026-12-18T21:47:08.000Z</updated>
-        <summary type="html"><![CDATA[The rollout is gradual, and a holiday trial offers eligible ChatGPT Plus and Business Standard users up to an hour a week.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EDX Markets to Add SoFiUSD for Trading and Collateral]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral"/>
-        <updated>2026-12-18T21:44:43.000Z</updated>
-        <summary type="html"><![CDATA[The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi’s interest-bearing deposits for institutions.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Galaxy Says Wallet Moves Inflated Bitcoin Loss Data]]></title>
-        <id>https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data</id>
-        <link href="https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data"/>
-        <updated>2026-12-18T21:44:02.000Z</updated>
-        <summary type="html"><![CDATA[Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec. 16 loss estimate from $7.69 billion to $1.93 billion.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>

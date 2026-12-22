@@ -55,6 +55,86 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+          "author": "The Defiant",
+          "description": "Flash generated 3.4 times as many output tokens per benchmark task. At Moonshot’s planned API rates, its output would still cost less than Pro’s, but the full cost per task is unknown.",
+          "link": "https://thedefiant.io/frontier/ai/kimi-k3-2-flash-matches-pro-s-score-on-ai-benchmark",
+          "publishedOn": "2026-12-22T02:53:54.000Z",
+          "wordCount": null,
+          "title": "Kimi K3.2 Flash Matches Pro’s Score on AI Benchmark",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+          "author": "The Defiant",
+          "description": "Gov. Laura Kelly called the attack ‘AI-driven.’ A separate executive order lets the state backdate unemployment claims that residents could not file during the outage.",
+          "link": "https://thedefiant.io/frontier/ai/kansas-declares-disaster-after-unemployment-system-hack",
+          "publishedOn": "2026-12-22T01:08:31.000Z",
+          "wordCount": null,
+          "title": "Kansas Declares Disaster After Unemployment System Hack",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+          "author": "The Defiant",
+          "description": "A Commerce Department draft targeting remote access to US data centers is under White House review. November’s rule already covers certain advanced-chip transactions worldwide.",
+          "link": "https://thedefiant.io/frontier/regulation/us-weighs-curbs-on-chinese-access-to-domestic-ai-compute",
+          "publishedOn": "2026-12-22T00:52:05.000Z",
+          "wordCount": null,
+          "title": "US Weighs Curbs on Chinese Access to Domestic AI Compute",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+          "author": "The Defiant",
+          "description": "A Delaware judge found Galaxy Digital had no right to walk away when it did and awarded BitGo the value of the breakup fee the firms had negotiated, plus interest.",
+          "link": "https://thedefiant.io/converge/cefi/bitgo-wins-100-million-ruling-in-galaxy-merger-fight",
+          "publishedOn": "2026-12-21T23:30:02.000Z",
+          "wordCount": null,
+          "title": "BitGo Wins $100 Million Ruling in Galaxy Merger Fight",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+          "author": "The Defiant",
+          "description": "The opt-in upgrade lets users replace the key that authorizes transactions without moving funds or changing their address.",
+          "link": "https://thedefiant.io/news/blockchains/aptos-enables-quantum-resistant-signing-on-mainnet",
+          "publishedOn": "2026-12-21T23:04:54.000Z",
+          "wordCount": null,
+          "title": "Aptos Enables Quantum-Resistant Signing on Mainnet",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
+          "author": "The Defiant",
+          "description": "Flight 16 was Starship’s third delivery of next-generation Starlink satellites, each designed for about 10 times the downlink capacity of its predecessor.",
+          "link": "https://thedefiant.io/frontier/technology/spacex-s-starship-deploys-24-starlink-v3-satellites",
+          "publishedOn": "2026-12-21T22:40:45.000Z",
+          "wordCount": null,
+          "title": "SpaceX’s Starship Deploys 24 Starlink V3 Satellites",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up",
+          "author": "The Defiant",
+          "description": "Two Muse agents can compare schedules without handing over full calendars. Meta says the feature will also come to WhatsApp.",
+          "link": "https://thedefiant.io/frontier/ai/meta-rolls-out-muse-network-to-let-ai-agents-team-up",
+          "publishedOn": "2026-12-21T22:15:34.000Z",
+          "wordCount": null,
+          "title": "Meta Rolls Out Muse Network to Let AI Agents Team Up",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
+          "author": "The Defiant",
+          "description": "Some prospective deals were discussed at nine figures. OpenAI’s Voyager program gives select partners access to GPT-Ada, but the company did not announce pricing.",
+          "link": "https://thedefiant.io/frontier/ai/openai-anthropic-float-paid-early-ai-access-axios",
+          "publishedOn": "2026-12-21T21:51:26.000Z",
+          "wordCount": null,
+          "title": "OpenAI, Anthropic Float Paid Early AI Access: Axios",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/frontier/ai/nvidia-gb300-leads-kimi-k3-1-pro-power-efficiency-test",
           "author": "The Defiant",
           "description": "SambaNova’s SN50 led on decode efficiency in one configuration, but its mixed-chip system trailed Nvidia’s on total throughput per megawatt.",
@@ -972,86 +1052,6 @@
           "publishedOn": "2026-12-18T23:46:53.000Z",
           "wordCount": null,
           "title": "SEC Adopts Repeal of US Stock Order Protection Rule",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
-          "author": "The Defiant",
-          "description": "Instructors were asked to be ready to teach and grade exams without digital tools until at least February, Bloomberg reported.",
-          "link": "https://thedefiant.io/frontier/ai/university-of-toronto-tells-staff-to-plan-for-cyber-outages",
-          "publishedOn": "2026-12-18T23:19:39.000Z",
-          "wordCount": null,
-          "title": "University of Toronto Tells Staff to Plan for Cyber Outages",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-          "author": "The Defiant",
-          "description": "Jurors acquitted Gannon Ken Van Dyke on four counts, including three that relied on treating his bets as swaps under federal commodities law.",
-          "link": "https://thedefiant.io/news/regulation/soldier-guilty-of-wire-fraud-in-maduro-polymarket-case",
-          "publishedOn": "2026-12-18T23:01:21.000Z",
-          "wordCount": null,
-          "title": "Soldier Guilty of Wire Fraud in Maduro Polymarket Case",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
-          "author": "The Defiant",
-          "description": "The exchange says customers can move shares both ways without fees, but its brokerage guide documents only transfers in. Eligible holdings can back crypto trades and dollar loans.",
-          "link": "https://thedefiant.io/news/cefi/backpack-touts-stock-transfers-for-crypto-margin",
-          "publishedOn": "2026-12-18T22:48:40.000Z",
-          "wordCount": null,
-          "title": "Backpack Touts Stock Transfers for Crypto Margin",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-          "author": "The Defiant",
-          "description": "Shares of the Claude maker rose 12.78% Friday, three days after some pre-IPO holders became eligible to sell and ahead of its Nasdaq-100 debut.",
-          "link": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-          "publishedOn": "2026-12-18T21:53:44.000Z",
-          "wordCount": null,
-          "title": "Anthropic Shares Jump 12.78% to Close at Record $155.07",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
-          "author": "The Defiant",
-          "description": "Kraken says GALA deposits on Ethereum may be delayed or temporarily unavailable. Its notice did not link the issue to the bridge activity.",
-          "link": "https://thedefiant.io/news/hacks/gala-falls-up-to-23-on-okx-after-3-5-billion-tokens-are-minted",
-          "publishedOn": "2026-12-18T21:50:25.000Z",
-          "wordCount": null,
-          "title": "GALA Falls Up to 23% on OKX After 3.5 Billion Tokens Are Minted",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
-          "author": "The Defiant",
-          "description": "The rollout is gradual, and a holiday trial offers eligible ChatGPT Plus and Business Standard users up to an hour a week.",
-          "link": "https://thedefiant.io/frontier/ai/openai-brings-chatgpt-s-skydive-desktop-agent-to-windows",
-          "publishedOn": "2026-12-18T21:47:08.000Z",
-          "wordCount": null,
-          "title": "OpenAI Brings ChatGPT’s Skydive Desktop Agent to Windows",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
-          "author": "The Defiant",
-          "description": "The deal would give EDX a round-the-clock bank settlement channel and make it a launch partner for SoFi’s interest-bearing deposits for institutions.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/edx-markets-to-add-sofiusd-for-trading-and-collateral",
-          "publishedOn": "2026-12-18T21:44:43.000Z",
-          "wordCount": null,
-          "title": "EDX Markets to Add SoFiUSD for Trading and Collateral",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
-          "author": "The Defiant",
-          "description": "Galaxy traced 1.24 million BTC to apparent transfers between wallets controlled by the same owners. Filtering those moves cut its Dec. 16 loss estimate from $7.69 billion to $1.93 billion.",
-          "link": "https://thedefiant.io/news/markets/galaxy-says-wallet-moves-inflated-bitcoin-loss-data",
-          "publishedOn": "2026-12-18T21:44:02.000Z",
-          "wordCount": null,
-          "title": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data",
           "imageUrl": null
         }
       ]
