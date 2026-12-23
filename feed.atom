@@ -1,10 +1,130 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-22T22:45:59.084Z</id>
+    <id>urn:2026-12-23T03:05:44.860Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-22T22:45:59.084Z</updated>
+    <updated>2026-12-23T03:05:44.860Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Sacks Says Nvidia Drone Chips Fell Under Iran Embargo]]></title>
+        <id>https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo</id>
+        <link href="https://thedefiant.io/frontier/regulation/sacks-says-nvidia-drone-chips-fell-under-iran-embargo"/>
+        <updated>2026-12-23T02:49:14.000Z</updated>
+        <summary type="html"><![CDATA[The New York Times reported that Iran acquired Jetson Orin and Thor chips but did not specify which models US intelligence recovered.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump Warns Chip Export Bill Could Hurt US Chipmakers]]></title>
+        <id>https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers</id>
+        <link href="https://thedefiant.io/frontier/regulation/trump-warns-chip-export-bill-could-hurt-us-chipmakers"/>
+        <updated>2026-12-23T02:28:55.000Z</updated>
+        <summary type="html"><![CDATA[The House passed the bill 331–0. Asked whether he would sign it, Trump told reporters, “We’ll see,” The Wall Street Journal reported.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OCC Weighs Changes to Stablecoin Expense Backstop]]></title>
+        <id>https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop</id>
+        <link href="https://thedefiant.io/converge/regulation/occ-weighs-changes-to-stablecoin-expense-backstop"/>
+        <updated>2026-12-23T02:27:48.000Z</updated>
+        <summary type="html"><![CDATA[Stablecoin issuers can ask for a different backstop in their license applications, but the Jan. 18 approval requirement still stands.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chip Stocks Slide 4.6% the Day After House Passes Export Bill]]></title>
+        <id>https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill</id>
+        <link href="https://thedefiant.io/frontier/markets/chip-stocks-slide-4-6-the-day-after-house-passes-export-bill"/>
+        <updated>2026-12-23T01:37:04.000Z</updated>
+        <summary type="html"><![CDATA[Cadence fell nearly 14% and several chip-equipment makers lost more than 5%. The bill would reach beyond chip sales to the tools factories use to make them.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Geth Ships Mainnet Support for Ethereum’s Glamsterdam]]></title>
+        <id>https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam</id>
+        <link href="https://thedefiant.io/news/blockchains/geth-ships-mainnet-support-for-ethereum-s-glamsterdam"/>
+        <updated>2026-12-23T01:32:52.000Z</updated>
+        <summary type="html"><![CDATA[Version 1.17.12 covers the execution side of the Jan. 26 upgrade. Node operators still need compatible consensus software, and stakers must update their validator clients too.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Jumps 41%, Outpacing Bitcoin as AI Notes Surface]]></title>
+        <id>https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface</id>
+        <link href="https://thedefiant.io/news/markets/zcash-jumps-41-outpacing-bitcoin-as-ai-notes-surface"/>
+        <updated>2026-12-23T00:55:04.000Z</updated>
+        <summary type="html"><![CDATA[ZEC climbed from about $590 to $833 on Tuesday before paring its gains. The Claude-credited research explored ways to protect private payments but did not change the network.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PJM’s Projected Capacity Gap More Than Doubles to 16.3 GW]]></title>
+        <id>https://thedefiant.io/frontier/technology/pjm-s-projected-capacity-gap-more-than-doubles-to-16-3-gw</id>
+        <link href="https://thedefiant.io/frontier/technology/pjm-s-projected-capacity-gap-more-than-doubles-to-16-3-gw"/>
+        <updated>2026-12-22T23:52:46.000Z</updated>
+        <summary type="html"><![CDATA[The 2029–30 auction hit the federal price cap. PJM says data centers drove most of the increase in forecast electricity demand.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House Leaders Press Finance on Post-Quantum Security]]></title>
+        <id>https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security</id>
+        <link href="https://thedefiant.io/converge/regulation/house-leaders-press-finance-on-post-quantum-security"/>
+        <updated>2026-12-22T23:43:03.000Z</updated>
+        <summary type="html"><![CDATA[A bipartisan letter urges financial institutions to start switching to quantum-resistant cryptography now but sets no completion deadline and asks for no progress report.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Paribu Halts Withdrawals After Hot Wallet Incident]]></title>
+        <id>https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident</id>
+        <link href="https://thedefiant.io/news/hacks/paribu-halts-withdrawals-after-hot-wallet-incident"/>
+        <updated>2026-12-22T23:20:24.000Z</updated>
+        <summary type="html"><![CDATA[The Turkish exchange also paused lira and crypto deposits but kept trading open. Founder Yasin Oral said customer funds were safe.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Tops Its Recent Range at $49,500 as Ether Rallies]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-tops-its-recent-range-at-49-500-as-ether-rallies"/>
+        <updated>2026-12-22T22:58:17.000Z</updated>
+        <summary type="html"><![CDATA[Ether stopped just short of its prior-week high. Bets on falling prices accounted for most of the dollar value of bitcoin and ether liquidations in a four-hour CoinGlass snapshot.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BitMine Discloses $188 Million in Fiscal 2026 Compensation for Tom Lee]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/bitmine-discloses-188-million-in-fiscal-2026-compensation-for-tom-lee"/>
+        <updated>2026-12-22T22:57:12.000Z</updated>
+        <summary type="html"><![CDATA[Stock awards made up most of the reported pay. The same proxy put BitMine’s ether holdings at about $9.28 billion against a $20.44 billion cost basis as of Dec. 20.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Tops $49,000 Before Giving Up Part of Its Rally]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-tops-49-000-before-giving-up-part-of-its-rally"/>
+        <updated>2026-12-22T22:54:53.000Z</updated>
+        <summary type="html"><![CDATA[The gain reached 10% on Coinbase before slipping below the 7.83% rise on Dec. 6, the exchange’s strongest completed day for bitcoin since February.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic Brings 3D Design and Simulation to Claude]]></title>
         <id>https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude</id>
@@ -406,6 +526,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Lighter’s Perp Share Doubled in Six Days]]></title>
+        <id>https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six</id>
+        <link href="https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six"/>
+        <updated>2026-12-22T08:02:11.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[South Korea Plans Rules for Cross-Border Stablecoins]]></title>
         <id>https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins</id>
         <link href="https://thedefiant.io/converge/regulation/south-korea-plans-rules-for-cross-border-stablecoins"/>
@@ -443,6 +573,16 @@
         <summary type="html"><![CDATA[The network will stop processing transactions on March 31, but users must start official bridge withdrawals by Feb. 15 and claim them on the bridge website by Feb. 28.]]></summary>
         <author>
             <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Projects to watch and the money-making opportunities]]></title>
+        <id>https://news.todayindefi.com/p/projects-to-watch-and-the-money-making</id>
+        <link href="https://news.todayindefi.com/p/projects-to-watch-and-the-money-making"/>
+        <updated>2026-12-22T06:01:43.000Z</updated>
+        <summary type="html"><![CDATA[Conservative stablecoin yield is still winning.]]></summary>
+        <author>
+            <name>Stephen</name>
         </author>
     </entry>
     <entry>
@@ -886,123 +1026,83 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Amazon Backs 960-Megawatt Nuclear Plan at Beaver Valley]]></title>
-        <id>https://thedefiant.io/frontier/technology/amazon-backs-960-megawatt-nuclear-plan-at-beaver-valley</id>
-        <link href="https://thedefiant.io/frontier/technology/amazon-backs-960-megawatt-nuclear-plan-at-beaver-valley"/>
-        <updated>2026-12-21T12:14:36.000Z</updated>
-        <summary type="html"><![CDATA[Amazon will help fund development of 12 proposed reactors in Pennsylvania. A separate 20-year power contract covers the plant’s two existing units.]]></summary>
+        <title type="html"><![CDATA[Panoptic Pauses After Exploit, Court Shakes Up Ondo's CEO]]></title>
+        <id>https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes</id>
+        <link href="https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes"/>
+        <updated>2026-12-21T08:01:53.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Today in DeFi</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gala Games Warns Against Trading GALA on Solana]]></title>
-        <id>https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana</id>
-        <link href="https://thedefiant.io/news/hacks/gala-games-warns-against-trading-gala-on-solana"/>
-        <updated>2026-12-21T10:37:53.000Z</updated>
-        <summary type="html"><![CDATA[Bitget listed GALA deposits and withdrawals on Ethereum as disabled on Dec. 21, while Kraken warned that both could be delayed or temporarily unavailable.]]></summary>
+        <title type="html"><![CDATA[Premium Guide: Stocks Carry Trade on For 20% APY Without Betting on Prices]]></title>
+        <id>https://news.todayindefi.com/p/premium-guide-stocks-carry-trade</id>
+        <link href="https://news.todayindefi.com/p/premium-guide-stocks-carry-trade"/>
+        <updated>2026-12-21T06:01:59.000Z</updated>
+        <summary type="html"><![CDATA[This week’s alpha: earn yield from the biggest names in tech, without betting on their price.]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Stephen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Venus Proposes Winding Down Lending on Three Chains]]></title>
-        <id>https://thedefiant.io/news/defi/venus-proposes-winding-down-lending-on-three-chains</id>
-        <link href="https://thedefiant.io/news/defi/venus-proposes-winding-down-lending-on-three-chains"/>
-        <updated>2026-12-21T09:48:21.000Z</updated>
-        <summary type="html"><![CDATA[The protocol is asking users on Arbitrum, zkSync Era and Base to withdraw and repay loans ahead of a proposed pause on new deposits and borrowing.]]></summary>
+        <title type="html"><![CDATA[20% Yields That Get Paid In Scary Markets]]></title>
+        <id>https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary</id>
+        <link href="https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary"/>
+        <updated>2026-12-18T08:02:17.000Z</updated>
+        <summary type="html"><![CDATA[By Danger, Today in DeFi Founder]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Today in DeFi</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SlowMist Warns of Wider Use of Two iPhone Exploits]]></title>
-        <id>https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits</id>
-        <link href="https://thedefiant.io/news/security/slowmist-warns-of-wider-use-of-two-iphone-exploits"/>
-        <updated>2026-12-21T05:54:34.000Z</updated>
-        <summary type="html"><![CDATA[The firm’s security chief cited banking sites and food-delivery apps. Apple has issued fixes for the known exploits.]]></summary>
+        <title type="html"><![CDATA[Two 20%+ Risk-Adjusted Farms for a Rough Market]]></title>
+        <id>https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough</id>
+        <link href="https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough"/>
+        <updated>2026-12-18T07:20:03.000Z</updated>
+        <summary type="html"><![CDATA[Picked by Danger, Today in DeFi Founder]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>𝕯𝖆𝖓𝖌𝖊𝖗</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Texas Sets 15-Year Grid Billing Floor for Large Loads]]></title>
-        <id>https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads</id>
-        <link href="https://thedefiant.io/frontier/infrastructure/texas-sets-15-year-grid-billing-floor-for-large-loads"/>
-        <updated>2026-12-21T05:20:36.000Z</updated>
-        <summary type="html"><![CDATA[Qualifying AI data centers and bitcoin mines served by investor-owned utilities can start owing transmission charges before they draw power.]]></summary>
+        <title type="html"><![CDATA[Farm 15% Low-Risk Stablecoin Yields]]></title>
+        <id>https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr</id>
+        <link href="https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr"/>
+        <updated>2026-12-17T08:02:00.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Today in DeFi</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[30.8 Million SKY Transfer Tests New Disclosure Rule]]></title>
-        <id>https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule</id>
-        <link href="https://thedefiant.io/news/defi/30-8-million-sky-transfer-tests-new-disclosure-rule"/>
-        <updated>2026-12-21T05:12:12.000Z</updated>
-        <summary type="html"><![CDATA[Sky Frontier Foundation sent the tokens to an address not listed for it in Sky’s rulebook, just over three hours before the vote approving the rule closed.]]></summary>
+        <title type="html"><![CDATA[PT USDat Looping on Morpho XLayer For up to 20% APR]]></title>
+        <id>https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer</id>
+        <link href="https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer"/>
+        <updated>2026-12-17T05:14:45.000Z</updated>
+        <summary type="html"><![CDATA[The short version]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Stephen</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale]]></title>
-        <id>https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale</id>
-        <link href="https://thedefiant.io/news/hacks/doge-gay-bridge-exploit-yields-1-353-eth-in-one-sale"/>
-        <updated>2026-12-21T05:05:21.000Z</updated>
-        <summary type="html"><![CDATA[The Ethereum trade involved about 100 billion newly minted tokens. The bridge’s wrapped DOGE is distinct from native Dogecoin.]]></summary>
+        <title type="html"><![CDATA[Jumper Airdrop Checker, Predict.fun Claims]]></title>
+        <id>https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun</id>
+        <link href="https://news.todayindefi.com/p/jumper-airdrop-checker-predictfun"/>
+        <updated>2026-12-16T08:01:55.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
         <author>
-            <name>The Defiant</name>
+            <name>Today in DeFi</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[BOB Plans March 20 Chain Halt, Setting tBTC Deadline]]></title>
-        <id>https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline</id>
-        <link href="https://thedefiant.io/news/blockchains/bob-plans-march-20-chain-halt-setting-tbtc-deadline"/>
-        <updated>2026-12-21T05:00:42.000Z</updated>
-        <summary type="html"><![CDATA[Threshold Network says tBTC left on BOB after the shutdown cannot be recovered. BOB’s own token and DAO are moving to Ethereum.]]></summary>
+        <title type="html"><![CDATA[This $10M RWA Perp did $1B of Volume in a Day]]></title>
+        <id>https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume</id>
+        <link href="https://news.todayindefi.com/p/this-10m-rwa-perp-did-1b-of-volume"/>
+        <updated>2026-12-15T08:04:01.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
         <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Senate Confirms Four Commissioners for SEC and CFTC]]></title>
-        <id>https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc</id>
-        <link href="https://thedefiant.io/news/regulation/senate-confirms-four-commissioners-for-sec-and-cftc"/>
-        <updated>2026-12-21T04:51:12.000Z</updated>
-        <summary type="html"><![CDATA[Once the new commissioners take office, the SEC will have four members and the CFTC three, leaving vacancies at both agencies.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft Moves Up Post-Quantum Security Target to 2027]]></title>
-        <id>https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027</id>
-        <link href="https://thedefiant.io/frontier/technology/microsoft-moves-up-post-quantum-security-target-to-2027"/>
-        <updated>2026-12-21T04:43:30.000Z</updated>
-        <summary type="html"><![CDATA[The target covers critical products and services. Microsoft says it will share more details about the rollout in late January 2027.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Initia Remains Halted After $3.5 Million USDC Theft]]></title>
-        <id>https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft</id>
-        <link href="https://thedefiant.io/news/hacks/initia-remains-halted-after-3-5-million-usdc-theft"/>
-        <updated>2026-12-21T04:38:25.000Z</updated>
-        <summary type="html"><![CDATA[The Echelon rollup also shows no new blocks, and the team behind Yominet says it won’t restart. Initia’s Dec. 16 notice gave no commitment to cover the latest losses.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aptos Approves Quantum-Resistant Signing for Accounts]]></title>
-        <id>https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts</id>
-        <link href="https://thedefiant.io/news/blockchains/aptos-approves-quantum-resistant-signing-for-accounts"/>
-        <updated>2026-12-21T04:37:08.000Z</updated>
-        <summary type="html"><![CDATA[Once the proposal is executed on mainnet, users can change the key that authorizes transactions without moving funds or getting a new address.]]></summary>
-        <author>
-            <name>The Defiant</name>
+            <name>Stephen</name>
         </author>
     </entry>
     <entry>
@@ -1015,6 +1115,36 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Hylo Exploited for $5M, Aavenomics 3.0 Unveiled]]></title>
+        <id>https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics</id>
+        <link href="https://news.todayindefi.com/p/hylo-exploited-for-5m-aavenomics"/>
+        <updated>2026-12-14T08:01:20.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get Paid >20% to Buy Bitcoin Lower]]></title>
+        <id>https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower</id>
+        <link href="https://news.todayindefi.com/p/get-paid-20-to-buy-bitcoin-lower"/>
+        <updated>2026-12-11T08:00:50.000Z</updated>
+        <summary type="html"><![CDATA[Option prices doubled in the selloff. Four apps now pay you upfront to buy BTC or ETH at a lower price.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Farm Low-risk 15% Stablecoin Yields]]></title>
+        <id>https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields</id>
+        <link href="https://news.todayindefi.com/p/farm-low-risk-15-stablecoin-yields"/>
+        <updated>2026-12-10T08:01:47.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Fear is the Mind Killer]]></title>
         <id>https://medium.com/p/8f5ffca23147</id>
         <link href="https://cryptohayes.medium.com/fear-is-the-mind-killer-8f5ffca23147?source=rss-2f6e06954878------2"/>
@@ -1024,12 +1154,82 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Saturn TGE Today, Tether Invests in Ethena]]></title>
+        <id>https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in</id>
+        <link href="https://news.todayindefi.com/p/saturn-tge-today-tether-invests-in"/>
+        <updated>2026-12-09T08:00:40.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aave and Hyperliquid Achieve Record High Fees]]></title>
+        <id>https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record</id>
+        <link href="https://news.todayindefi.com/p/aave-and-hyperliquid-achieve-record"/>
+        <updated>2026-12-08T08:01:52.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin and Ethereum Developers Accelerate Quantum Proof Security]]></title>
+        <id>https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate</id>
+        <link href="https://news.todayindefi.com/p/bitcoin-and-ethereum-developers-accelerate"/>
+        <updated>2026-12-07T08:00:34.000Z</updated>
+        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Found a Faster Attack on Crypto Keys: What to Do]]></title>
+        <id>https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto</id>
+        <link href="https://news.todayindefi.com/p/ai-found-a-faster-attack-on-crypto"/>
+        <updated>2026-12-04T08:01:49.000Z</updated>
+        <summary type="html"><![CDATA[by Danger - Founder, Today in DeFi]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Low-Risk 18% LP and 8% Fixed on Stables]]></title>
+        <id>https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables</id>
+        <link href="https://news.todayindefi.com/p/low-risk-18-lp-and-8-fixed-on-stables"/>
+        <updated>2026-12-03T08:01:01.000Z</updated>
+        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The Gospel According to Huang]]></title>
         <id>https://medium.com/p/9fa0c7d3e412</id>
         <link href="https://cryptohayes.medium.com/the-gospel-according-to-huang-9fa0c7d3e412?source=rss-2f6e06954878------2"/>
         <updated>2026-12-02T23:01:03.000Z</updated>
         <author>
             <name>Arthur Hayes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extended $XTEN Claim, Variational $VAR Registration]]></title>
+        <id>https://news.todayindefi.com/p/extended-xten-claim-variational-var</id>
+        <link href="https://news.todayindefi.com/p/extended-xten-claim-variational-var"/>
+        <updated>2026-12-02T08:01:51.000Z</updated>
+        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
+        <author>
+            <name>Today in DeFi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeFi Tokens Rose 25%+ Last Week With Flows Improving]]></title>
+        <id>https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with</id>
+        <link href="https://news.todayindefi.com/p/defi-tokens-rose-25-last-week-with"/>
+        <updated>2026-12-01T08:01:02.000Z</updated>
+        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
+        <author>
+            <name>Today in DeFi</name>
         </author>
     </entry>
 </feed>
