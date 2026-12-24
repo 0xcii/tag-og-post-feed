@@ -1,10 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-23T23:39:17.829Z</id>
+    <id>urn:2026-12-24T04:59:04.996Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-23T23:39:17.829Z</updated>
+    <updated>2026-12-24T04:59:04.996Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[US Says China Trade Truce Extended to July 10, 2027]]></title>
+        <id>https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027</id>
+        <link href="https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027"/>
+        <updated>2026-12-24T03:41:12.000Z</updated>
+        <summary type="html"><![CDATA[The six-month extension puts off a January tariff deadline. A US official told Reuters the administration expects Chinese critical minerals to keep flowing.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Paribu Reopens Withdrawals After $13.6 Million Hack]]></title>
+        <id>https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack</id>
+        <link href="https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack"/>
+        <updated>2026-12-24T03:30:35.000Z</updated>
+        <summary type="html"><![CDATA[The Turkish exchange says it will absorb the full loss after 39 unauthorized transfers. Trading continued while deposits and withdrawals were temporarily paused.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Evernode Plans Shutdown and Relaunch After Hack]]></title>
+        <id>https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack</id>
+        <link href="https://thedefiant.io/news/hacks/evernode-plans-shutdown-and-relaunch-after-hack"/>
+        <updated>2026-12-24T01:46:00.000Z</updated>
+        <summary type="html"><![CDATA[The hosting network warned against buying EVR and said it would base a replacement token on balances from before the attack.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Drift Hack Suit Tests Circle’s Duty to Freeze USDC]]></title>
+        <id>https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc</id>
+        <link href="https://thedefiant.io/news/regulation/drift-hack-suit-tests-circle-s-duty-to-freeze-usdc"/>
+        <updated>2026-12-24T01:14:35.000Z</updated>
+        <summary type="html"><![CDATA[A federal judge kept both claims alive and asked Massachusetts’ highest court when a crypto firm may owe a duty of care to people who aren’t its customers.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Adds a Sound Model to ChatGPT and Codex]]></title>
+        <id>https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex</id>
+        <link href="https://thedefiant.io/frontier/ai/openai-adds-a-sound-model-to-chatgpt-and-codex"/>
+        <updated>2026-12-24T00:25:54.000Z</updated>
+        <summary type="html"><![CDATA[Paid users can generate layered audio from text. OpenAI says it screens both the request and the finished clip for policy violations.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12]]></title>
+        <id>https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12</id>
+        <link href="https://thedefiant.io/news/blockchains/zcash-opens-polls-on-proposed-sapling-freeze-for-jan-12"/>
+        <updated>2026-12-23T23:51:45.000Z</updated>
+        <summary type="html"><![CDATA[The polls are nonbinding, and miners would have to enforce the pause. Sapling still holds about 245,240 ZEC, and some older wallet keys may not qualify for the planned recovery.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla Delivers Its First Cybercab to a Private Buyer]]></title>
+        <id>https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer</id>
+        <link href="https://thedefiant.io/frontier/technology/tesla-delivers-its-first-cybercab-to-a-private-buyer"/>
+        <updated>2026-12-23T23:49:29.000Z</updated>
+        <summary type="html"><![CDATA[Tesla says the car drove itself to the Austin buyer. Owners need an active subscription to use it, and federal regulators are still reviewing how Tesla certified the vehicle.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Missouri Declares Cyber Emergency to Protect State Systems]]></title>
         <id>https://thedefiant.io/frontier/ai/missouri-declares-cyber-emergency-to-protect-state-systems</id>
@@ -931,76 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/openai-details-tighter-controls-for-gpt-6-2-cyber"/>
         <updated>2026-12-21T20:43:52.000Z</updated>
         <summary type="html"><![CDATA[The model outscored its predecessor in OpenAI’s cybersecurity tests. Access through OpenAI’s API and Codex is limited to a vetted subset of Daybreak Red members.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Rolls Out GPT-6.2 Cyber to Select Security Teams]]></title>
-        <id>https://thedefiant.io/frontier/ai/openai-rolls-out-gpt-6-2-cyber-to-select-security-teams</id>
-        <link href="https://thedefiant.io/frontier/ai/openai-rolls-out-gpt-6-2-cyber-to-select-security-teams"/>
-        <updated>2026-12-21T20:43:29.000Z</updated>
-        <summary type="html"><![CDATA[OpenAI says the model patched a router without the original source code and verified the fix on the device itself.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Launches Claude 5.6 With Wider Research Blocks]]></title>
-        <id>https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks</id>
-        <link href="https://thedefiant.io/frontier/ai/anthropic-launches-claude-5-6-with-wider-research-blocks"/>
-        <updated>2026-12-21T20:42:46.000Z</updated>
-        <summary type="html"><![CDATA[Opus 5.6 led Anthropic’s released models in its tests of offensive cyber capability. New filters can send legitimate research requests to older models.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mistral Upgrades Voxtral Speech Models at the Same Price]]></title>
-        <id>https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price</id>
-        <link href="https://thedefiant.io/frontier/ai/mistral-upgrades-voxtral-speech-models-at-the-same-price"/>
-        <updated>2026-12-21T20:41:30.000Z</updated>
-        <summary type="html"><![CDATA[Two Voxtral 3.1 models beat ElevenLabs’ Scribe v3 on a 21-language transcription test. Mistral offers the upgrade through EU- and US-hosted APIs.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic Launches Opus 5.6 With AI Research Limits]]></title>
-        <id>https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits</id>
-        <link href="https://thedefiant.io/frontier/ai/anthropic-launches-opus-5-6-with-ai-research-limits"/>
-        <updated>2026-12-21T20:01:31.000Z</updated>
-        <summary type="html"><![CDATA[The new Claude topped Artificial Analysis’s index at max effort. One setting lower, it matched Fable 5.2’s score at about a tenth of the cost per benchmark task.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aave Votes on Borrowing Speed Limits for Ethereum Core]]></title>
-        <id>https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core</id>
-        <link href="https://thedefiant.io/news/defi/aave-votes-on-borrowing-speed-limits-for-ethereum-core"/>
-        <updated>2026-12-21T19:57:43.000Z</updated>
-        <summary type="html"><![CDATA[Automated top-ups could occur at most once every 30 minutes per asset. Deposit limits would stay unchanged.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[micro1 Agrees to Buy AI Coding Platform OpenHands]]></title>
-        <id>https://thedefiant.io/frontier/ai/micro1-agrees-to-buy-ai-coding-platform-openhands</id>
-        <link href="https://thedefiant.io/frontier/ai/micro1-agrees-to-buy-ai-coding-platform-openhands"/>
-        <updated>2026-12-21T19:23:23.000Z</updated>
-        <summary type="html"><![CDATA[The AI training-data company values the deal at more than $100 million, including retention packages, and plans to offer credits to developers who share data.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Launches Antigravity App for iOS and Android]]></title>
-        <id>https://thedefiant.io/frontier/ai/google-launches-antigravity-app-for-ios-and-android</id>
-        <link href="https://thedefiant.io/frontier/ai/google-launches-antigravity-app-for-ios-and-android"/>
-        <updated>2026-12-21T19:04:27.000Z</updated>
-        <summary type="html"><![CDATA[Developers can start cloud jobs without a laptop or steer agents on a paired computer. Google’s documentation lists both modes on the free tier.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
