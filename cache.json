@@ -55,6 +55,26 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
+          "author": "The Defiant",
+          "description": "The reported text called for an emergency meeting with lawmakers. Congress passed the export controls without opposition, and the bill awaits presidential action.",
+          "link": "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
+          "publishedOn": "2026-12-27T18:46:17.000Z",
+          "wordCount": null,
+          "title": "Axios: White House Warns of Taiwan Attack Over Chip Bill",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+          "author": "The Defiant",
+          "description": "The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets.",
+          "link": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+          "publishedOn": "2026-12-27T16:14:33.000Z",
+          "wordCount": null,
+          "title": "Bank of Korea Sets February for Bigger Deposit Token Trial",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate",
           "author": "The Defiant",
           "description": "The DAO will use 100 million JUP already in its treasury to fund 2027 payouts. Jupiter says the cut is meant to discourage traders from staking JUP while shorting it.",
@@ -1032,26 +1052,6 @@
           "publishedOn": "2026-12-22T22:17:00.000Z",
           "wordCount": null,
           "title": "Anthropic Brings 3D Design and Simulation to Claude",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely",
-          "author": "The Defiant",
-          "description": "The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low.",
-          "link": "https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely",
-          "publishedOn": "2026-12-22T22:15:02.000Z",
-          "wordCount": null,
-          "title": "METR Warns Anthropic AI Could Misbehave More Severely",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
-          "author": "The Defiant",
-          "description": "The rally showed up on Kraken, Binance and Solana’s Orca. Zcash was still near $774 on Kraken at 4:50 p.m. ET.",
-          "link": "https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5",
-          "publishedOn": "2026-12-22T21:56:40.000Z",
-          "wordCount": null,
-          "title": "Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%",
           "imageUrl": null
         }
       ]

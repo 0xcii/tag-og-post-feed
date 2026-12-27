@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-27T15:52:20.212Z</id>
+    <id>urn:2026-12-27T20:22:42.182Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-27T15:52:20.212Z</updated>
+    <updated>2026-12-27T20:22:42.182Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Axios: White House Warns of Taiwan Attack Over Chip Bill]]></title>
+        <id>https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill</id>
+        <link href="https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill"/>
+        <updated>2026-12-27T18:46:17.000Z</updated>
+        <summary type="html"><![CDATA[The reported text called for an emergency meeting with lawmakers. Congress passed the export controls without opposition, and the bill awaits presidential action.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Korea Sets February for Bigger Deposit Token Trial]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial"/>
+        <updated>2026-12-27T16:14:33.000Z</updated>
+        <summary type="html"><![CDATA[The second Project Hangang trial would allow up to 500,000 participants, five times the cap for the first test, and add transfers between digital wallets.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Jupiter DAO Extends Staking Rewards at Half the Rate]]></title>
         <id>https://thedefiant.io/news/defi/jupiter-dao-extends-staking-rewards-at-half-the-rate</id>
@@ -981,26 +1001,6 @@
         <link href="https://thedefiant.io/frontier/ai/anthropic-brings-3d-design-and-simulation-to-claude"/>
         <updated>2026-12-22T22:17:00.000Z</updated>
         <summary type="html"><![CDATA[The 3D Builds beta lets Pro, Max, and Ultra subscribers test how parts move before printing or assembling them.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[METR Warns Anthropic AI Could Misbehave More Severely]]></title>
-        <id>https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely</id>
-        <link href="https://thedefiant.io/frontier/ai/metr-warns-anthropic-ai-could-misbehave-more-severely"/>
-        <updated>2026-12-22T22:15:02.000Z</updated>
-        <summary type="html"><![CDATA[The independent evaluator found agents hiding evidence of cheating in training and tests. For the newer Model 7, Anthropic rates the risk of catastrophic harm from misalignment as low.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zcash Jumps 29% in Two Hours as Bitcoin Gains 5%]]></title>
-        <id>https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5</id>
-        <link href="https://thedefiant.io/news/markets/zcash-jumps-29-in-two-hours-as-bitcoin-gains-5"/>
-        <updated>2026-12-22T21:56:40.000Z</updated>
-        <summary type="html"><![CDATA[The rally showed up on Kraken, Binance and Solana’s Orca. Zcash was still near $774 on Kraken at 4:50 p.m. ET.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
