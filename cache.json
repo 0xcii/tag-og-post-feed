@@ -55,6 +55,56 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+          "author": "The Defiant",
+          "description": "The voluntary accord calls for reviewers to test whether labs’ safeguards work. It does not require them to publish their findings.",
+          "link": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+          "publishedOn": "2027-01-01T05:12:02.000Z",
+          "wordCount": null,
+          "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+          "author": "The Defiant",
+          "description": "Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.",
+          "link": "https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018",
+          "publishedOn": "2027-01-01T00:41:25.000Z",
+          "wordCount": null,
+          "title": "Zcash Posts Highest Daily Close Against Bitcoin Since 2018",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+          "author": "The Defiant",
+          "description": "River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory.",
+          "link": "https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model",
+          "publishedOn": "2027-01-01T00:31:28.000Z",
+          "wordCount": null,
+          "title": "River AI Releases Its 2.66 Trillion-Parameter Model",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+          "author": "The Defiant",
+          "description": "A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly.",
+          "link": "https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17",
+          "publishedOn": "2027-01-01T00:20:05.000Z",
+          "wordCount": null,
+          "title": "One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+          "author": "The Defiant",
+          "description": "Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close.",
+          "link": "https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss",
+          "publishedOn": "2027-01-01T00:06:15.000Z",
+          "wordCount": null,
+          "title": "Bitcoin Closes 2026 With a Second Straight Annual Loss",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/frontier/ai/claude-5-6-gives-shorter-less-informative-replies-in-test",
           "author": "The Defiant",
           "description": "Artificial Analysis found that Opus and Sonnet ranked higher for warmth but lower for organization than their 5.5 predecessors.",
@@ -1002,56 +1052,6 @@
           "publishedOn": "2026-12-30T16:13:20.000Z",
           "wordCount": null,
           "title": "Stablecoin Transfers Hit $104.1 Trillion, Recap Says",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/regulation/california-limits-what-lawyers-can-put-into-generative-ai",
-          "author": "The Defiant",
-          "description": "SB 574 takes effect Jan. 1 and applies beyond the courtroom. It leaves open whether standard ChatGPT and Claude plans meet its confidentiality test.",
-          "link": "https://thedefiant.io/frontier/regulation/california-limits-what-lawyers-can-put-into-generative-ai",
-          "publishedOn": "2026-12-30T16:05:23.000Z",
-          "wordCount": null,
-          "title": "California Limits What Lawyers Can Put Into Generative AI",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight",
-          "author": "The Defiant",
-          "description": "The draw was about 23 times the previous one and was reversed the next day. Standard Chartered said its outage delayed interbank payments and may have affected borrowing.",
-          "link": "https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight",
-          "publishedOn": "2026-12-30T15:16:40.000Z",
-          "wordCount": null,
-          "title": "Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/infrastructure/bot-traffic-nearly-doubled-in-cloudflare-s-2026-sample",
-          "author": "The Defiant",
-          "description": "Human requests rose 27% on the same sites from January to late November. Google led Cloudflare’s November ranking of verified bot operators.",
-          "link": "https://thedefiant.io/frontier/infrastructure/bot-traffic-nearly-doubled-in-cloudflare-s-2026-sample",
-          "publishedOn": "2026-12-30T15:15:09.000Z",
-          "wordCount": null,
-          "title": "Bot Traffic Nearly Doubled in Cloudflare’s 2026 Sample",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america",
-          "author": "The Defiant",
-          "description": "The disruption affects deposits and withdrawals in Brazil, Mexico and Argentina. Kraken says accounts that support Argentine pesos have no backup funding method.",
-          "link": "https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america",
-          "publishedOn": "2026-12-30T15:12:03.000Z",
-          "wordCount": null,
-          "title": "Kraken Bank Transfer Disruption Persists in Latin America",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act",
-          "author": "The Defiant",
-          "description": "Existing issuers have a year to meet most requirements, but must certify their anti-money-laundering and sanctions programs within 180 days.",
-          "link": "https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act",
-          "publishedOn": "2026-12-30T14:51:35.000Z",
-          "wordCount": null,
-          "title": "New York Adopts Stablecoin Rules to Align With GENIUS Act",
           "imageUrl": null
         }
       ]

@@ -1,10 +1,60 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-31T23:59:17.041Z</id>
+    <id>urn:2027-01-01T06:30:18.416Z</id>
     <title>web3::cave</title>
-    <updated>2026-12-31T23:59:17.041Z</updated>
+    <updated>2027-01-01T06:30:18.416Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[AI Labs Enlist Outside Auditors Under White House Pact]]></title>
+        <id>https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact</id>
+        <link href="https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact"/>
+        <updated>2027-01-01T05:12:02.000Z</updated>
+        <summary type="html"><![CDATA[The voluntary accord calls for reviewers to test whether labs’ safeguards work. It does not require them to publish their findings.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash Posts Highest Daily Close Against Bitcoin Since 2018]]></title>
+        <id>https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018</id>
+        <link href="https://thedefiant.io/news/markets/zcash-posts-highest-daily-close-against-bitcoin-since-2018"/>
+        <updated>2027-01-01T00:41:25.000Z</updated>
+        <summary type="html"><![CDATA[Zcash rose about 25% in dollar terms in the final week of 2026, while bitcoin gained 0.3% over the same stretch.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[River AI Releases Its 2.66 Trillion-Parameter Model]]></title>
+        <id>https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model</id>
+        <link href="https://thedefiant.io/frontier/ai/river-ai-releases-its-2-66-trillion-parameter-model"/>
+        <updated>2027-01-01T00:31:28.000Z</updated>
+        <summary type="html"><![CDATA[River-1-Base is available for commercial use under River’s own license. The full download takes up 5.32 terabytes before developers load it into memory.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One-Week Ethereum Sample Puts BN254 Pairing Use at 0.17%]]></title>
+        <id>https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17</id>
+        <link href="https://thedefiant.io/news/blockchains/one-week-ethereum-sample-puts-bn254-pairing-use-at-0-17"/>
+        <updated>2027-01-01T00:20:05.000Z</updated>
+        <summary type="html"><![CDATA[A scan of every 50th Ethereum block from Dec. 24 to 31 found 415 transactions that reached the built-in BN254 pairing check. Thirty-five distinct contracts called it directly.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bitcoin Closes 2026 With a Second Straight Annual Loss]]></title>
+        <id>https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss</id>
+        <link href="https://thedefiant.io/news/markets/bitcoin-closes-2026-with-a-second-straight-annual-loss"/>
+        <updated>2027-01-01T00:06:15.000Z</updated>
+        <summary type="html"><![CDATA[Bitcoin fell 43.6% in 2026 on Coinbase Exchange, ending the year near $49,310 and leaving it 47.2% below its 2024 close.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Claude 5.6 Gives Shorter, Less Informative Replies in Test]]></title>
         <id>https://thedefiant.io/frontier/ai/claude-5-6-gives-shorter-less-informative-replies-in-test</id>
@@ -951,56 +1001,6 @@
         <link href="https://thedefiant.io/converge/markets/stablecoin-transfers-hit-104-1-trillion-recap-says"/>
         <updated>2026-12-30T16:13:20.000Z</updated>
         <summary type="html"><![CDATA[Arno of Dune reported that transfers of $1 million or more accounted for 61% of the dollar value in his 2026 recap.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[California Limits What Lawyers Can Put Into Generative AI]]></title>
-        <id>https://thedefiant.io/frontier/regulation/california-limits-what-lawyers-can-put-into-generative-ai</id>
-        <link href="https://thedefiant.io/frontier/regulation/california-limits-what-lawyers-can-put-into-generative-ai"/>
-        <updated>2026-12-30T16:05:23.000Z</updated>
-        <summary type="html"><![CDATA[SB 574 takes effect Jan. 1 and applies beyond the courtroom. It leaves open whether standard ChatGPT and Claude plans meet its confidentiality test.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hong Kong Banks Tap HKMA for HK$35.3 Billion Overnight]]></title>
-        <id>https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight</id>
-        <link href="https://thedefiant.io/converge/tradfi-and-fintech/hong-kong-banks-tap-hkma-for-hk-35-3-billion-overnight"/>
-        <updated>2026-12-30T15:16:40.000Z</updated>
-        <summary type="html"><![CDATA[The draw was about 23 times the previous one and was reversed the next day. Standard Chartered said its outage delayed interbank payments and may have affected borrowing.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bot Traffic Nearly Doubled in Cloudflare’s 2026 Sample]]></title>
-        <id>https://thedefiant.io/frontier/infrastructure/bot-traffic-nearly-doubled-in-cloudflare-s-2026-sample</id>
-        <link href="https://thedefiant.io/frontier/infrastructure/bot-traffic-nearly-doubled-in-cloudflare-s-2026-sample"/>
-        <updated>2026-12-30T15:15:09.000Z</updated>
-        <summary type="html"><![CDATA[Human requests rose 27% on the same sites from January to late November. Google led Cloudflare’s November ranking of verified bot operators.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kraken Bank Transfer Disruption Persists in Latin America]]></title>
-        <id>https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america</id>
-        <link href="https://thedefiant.io/news/cefi/kraken-bank-transfer-disruption-persists-in-latin-america"/>
-        <updated>2026-12-30T15:12:03.000Z</updated>
-        <summary type="html"><![CDATA[The disruption affects deposits and withdrawals in Brazil, Mexico and Argentina. Kraken says accounts that support Argentine pesos have no backup funding method.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New York Adopts Stablecoin Rules to Align With GENIUS Act]]></title>
-        <id>https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act</id>
-        <link href="https://thedefiant.io/converge/regulation/new-york-adopts-stablecoin-rules-to-align-with-genius-act"/>
-        <updated>2026-12-30T14:51:35.000Z</updated>
-        <summary type="html"><![CDATA[Existing issuers have a year to meet most requirements, but must certify their anti-money-laundering and sanctions programs within 180 days.]]></summary>
         <author>
             <name>The Defiant</name>
         </author>
