@@ -51,6 +51,66 @@
       "siteUrl": "https://thedefiant.io",
       "articles": [
         {
+          "id": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+          "author": "The Defiant",
+          "description": "Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link.",
+          "link": "https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll",
+          "publishedOn": "2027-01-02T02:09:46.000Z",
+          "wordCount": null,
+          "title": "ZODL Founder Alleges Pressure Over Zcash Security Poll",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+          "author": "The Defiant",
+          "description": "Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations.",
+          "link": "https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns",
+          "publishedOn": "2027-01-02T01:24:47.000Z",
+          "wordCount": null,
+          "title": "China’s Draft Law Would Let Beijing Order AI Shutdowns",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+          "author": "The Defiant",
+          "description": "Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date.",
+          "link": "https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect",
+          "publishedOn": "2027-01-02T00:54:18.000Z",
+          "wordCount": null,
+          "title": "California’s Age-Bracket Rules for Apps Take Effect",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+          "author": "The Defiant",
+          "description": "Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.",
+          "link": "https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum",
+          "publishedOn": "2027-01-02T00:00:06.000Z",
+          "wordCount": null,
+          "title": "ENSv2 Handles New .eth Registrations on Ethereum",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+          "author": "The Defiant",
+          "description": "Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.",
+          "link": "https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident",
+          "publishedOn": "2027-01-01T23:41:13.000Z",
+          "wordCount": null,
+          "title": "Relay Bridge Estimates $12 Million Loss in Security Incident",
+          "imageUrl": null
+        },
+        {
+          "id": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+          "author": "The Defiant",
+          "description": "The cross-chain service said most of the loss came from funds used to fill swaps. It restored service on all but three networks Friday.",
+          "link": "https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident",
+          "publishedOn": "2027-01-01T23:35:31.000Z",
+          "wordCount": null,
+          "title": "Relay Puts Losses at About $12 Million After Bridge Incident",
+          "imageUrl": null
+        },
+        {
           "id": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
           "author": "The Defiant",
           "description": "Liquidation tracker Undertow reported $35.3 million in forced closures of bitcoin positions on Binance and Bybit in 15 minutes, nearly all of them bets on higher prices by dollar value.",
@@ -988,66 +1048,6 @@
           "publishedOn": "2026-12-31T07:23:08.000Z",
           "wordCount": null,
           "title": "Nvidia’s SceneAnything Turns Video Into Editable 3D Scenes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad",
-          "author": "The Defiant",
-          "description": "LlamaRisk found that all 20 of the reserve’s largest suppliers had debt, with a median of about $102 in liquidation-adjusted collateral for every $100 owed.",
-          "link": "https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad",
-          "publishedOn": "2026-12-31T07:22:23.000Z",
-          "wordCount": null,
-          "title": "Aave Raises syrupUSDC Deposit Cap to 95 Million on Monad",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto",
-          "author": "The Defiant",
-          "description": "The draft sets no minimum value for crypto holdings. Cash deposits would qualify at 500,000 won per account, and public comments are open until Feb. 10.",
-          "link": "https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto",
-          "publishedOn": "2026-12-31T07:21:18.000Z",
-          "wordCount": null,
-          "title": "South Korea Proposes Letting Courts Check Debtors’ Crypto",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1",
-          "author": "The Defiant",
-          "description": "Installed copies can still be used, but Bither says users should back up their recovery credentials and move their bitcoin to another wallet.",
-          "link": "https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1",
-          "publishedOn": "2026-12-31T07:18:57.000Z",
-          "wordCount": null,
-          "title": "Bitcoin Wallet Bither to End Support on Jan. 1",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
-          "author": "The Defiant",
-          "description": "Onchain records show the BNB Smart Chain vault was left with no MUSD or MAI to cover user withdrawals.",
-          "link": "https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault",
-          "publishedOn": "2026-12-31T07:08:27.000Z",
-          "wordCount": null,
-          "title": "SlowMist Reports $143.7K Exploit of FlashMall Trading Vault",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge",
-          "author": "The Defiant",
-          "description": "Maintainers credit bug reports from the community and Anthropic’s AI scanner. They plan to release fixes more often for now.",
-          "link": "https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge",
-          "publishedOn": "2026-12-31T07:07:39.000Z",
-          "wordCount": null,
-          "title": "OpenSSH 10.7 Ships After a Nearly 12-Week Commit Surge",
-          "imageUrl": null
-        },
-        {
-          "id": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
-          "author": "The Defiant",
-          "description": "On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck’s first- and second-half 2026 lease averages.",
-          "link": "https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers",
-          "publishedOn": "2026-12-31T05:34:13.000Z",
-          "wordCount": null,
-          "title": "Costlier Debt Could Squeeze AI Data Center Developers",
           "imageUrl": null
         }
       ]

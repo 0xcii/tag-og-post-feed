@@ -1,10 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2027-01-01T21:58:00.023Z</id>
+    <id>urn:2027-01-02T02:31:22.763Z</id>
     <title>web3::cave</title>
-    <updated>2027-01-01T21:58:00.023Z</updated>
+    <updated>2027-01-02T02:31:22.763Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[ZODL Founder Alleges Pressure Over Zcash Security Poll]]></title>
+        <id>https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll</id>
+        <link href="https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll"/>
+        <updated>2027-01-02T02:09:46.000Z</updated>
+        <summary type="html"><![CDATA[Josh Swihart said he suspects his opposition to the poll influenced the rejection of ZODL’s $950,000 grant request, but offered no evidence of a link.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[China’s Draft Law Would Let Beijing Order AI Shutdowns]]></title>
+        <id>https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns</id>
+        <link href="https://thedefiant.io/frontier/regulation/china-s-draft-law-would-let-beijing-order-ai-shutdowns"/>
+        <updated>2027-01-02T01:24:47.000Z</updated>
+        <summary type="html"><![CDATA[Providers of systems designated as critical would have to assess whether emergency shutdown features work. Regulators could order destruction for particularly serious violations.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[California’s Age-Bracket Rules for Apps Take Effect]]></title>
+        <id>https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect</id>
+        <link href="https://thedefiant.io/frontier/regulation/california-s-age-bracket-rules-for-apps-take-effect"/>
+        <updated>2027-01-02T00:54:18.000Z</updated>
+        <summary type="html"><![CDATA[Covered providers must require account holders to enter age information at setup. The signal sent to app developers gives an age range, not a birth date.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ENSv2 Handles New .eth Registrations on Ethereum]]></title>
+        <id>https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum</id>
+        <link href="https://thedefiant.io/news/nfts-and-web3/ensv2-handles-new-eth-registrations-on-ethereum"/>
+        <updated>2027-01-02T00:00:06.000Z</updated>
+        <summary type="html"><![CDATA[Migration is optional for names reserved in v2. Holders can renew those names through the 28-day grace period after the reservation expires.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Relay Bridge Estimates $12 Million Loss in Security Incident]]></title>
+        <id>https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident</id>
+        <link href="https://thedefiant.io/news/hacks/relay-bridge-estimates-12-million-loss-in-security-incident"/>
+        <updated>2027-01-01T23:41:13.000Z</updated>
+        <summary type="html"><![CDATA[Relay paused transfers on all supported chains Friday and restored service on most by the afternoon. Binance Wallet suspended its Relay route.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Relay Puts Losses at About $12 Million After Bridge Incident]]></title>
+        <id>https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident</id>
+        <link href="https://thedefiant.io/news/hacks/relay-puts-losses-at-about-12-million-after-bridge-incident"/>
+        <updated>2027-01-01T23:35:31.000Z</updated>
+        <summary type="html"><![CDATA[The cross-chain service said most of the loss came from funds used to fill swaps. It restored service on all but three networks Friday.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Bitcoin Falls Below $48,000 as Ether and Solana Slide]]></title>
         <id>https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide</id>
@@ -956,56 +1016,6 @@
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aave Raises syrupUSDC Deposit Cap to 95 Million on Monad]]></title>
-        <id>https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad</id>
-        <link href="https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad"/>
-        <updated>2026-12-31T07:22:23.000Z</updated>
-        <summary type="html"><![CDATA[LlamaRisk found that all 20 of the reserve’s largest suppliers had debt, with a median of about $102 in liquidation-adjusted collateral for every $100 owed.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[South Korea Proposes Letting Courts Check Debtors’ Crypto]]></title>
-        <id>https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto</id>
-        <link href="https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto"/>
-        <updated>2026-12-31T07:21:18.000Z</updated>
-        <summary type="html"><![CDATA[The draft sets no minimum value for crypto holdings. Cash deposits would qualify at 500,000 won per account, and public comments are open until Feb. 10.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bitcoin Wallet Bither to End Support on Jan. 1]]></title>
-        <id>https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1</id>
-        <link href="https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1"/>
-        <updated>2026-12-31T07:18:57.000Z</updated>
-        <summary type="html"><![CDATA[Installed copies can still be used, but Bither says users should back up their recovery credentials and move their bitcoin to another wallet.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SlowMist Reports $143.7K Exploit of FlashMall Trading Vault]]></title>
-        <id>https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault</id>
-        <link href="https://thedefiant.io/news/hacks/slowmist-reports-143-7k-exploit-of-flashmall-trading-vault"/>
-        <updated>2026-12-31T07:08:27.000Z</updated>
-        <summary type="html"><![CDATA[Onchain records show the BNB Smart Chain vault was left with no MUSD or MAI to cover user withdrawals.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenSSH 10.7 Ships After a Nearly 12-Week Commit Surge]]></title>
-        <id>https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge</id>
-        <link href="https://thedefiant.io/frontier/ai/openssh-10-7-ships-after-a-nearly-12-week-commit-surge"/>
-        <updated>2026-12-31T07:07:39.000Z</updated>
-        <summary type="html"><![CDATA[Maintainers credit bug reports from the community and Anthropic’s AI scanner. They plan to release fixes more often for now.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Farm 18% on USDT Without Manual Loops or Bridging]]></title>
         <id>https://news.todayindefi.com/p/farm-18-on-usdt-without-manual-loops</id>
         <link href="https://news.todayindefi.com/p/farm-18-on-usdt-without-manual-loops"/>
@@ -1013,16 +1023,6 @@
         <summary type="html"><![CDATA[This week’s premium farm turns a steady 4.6% from institutional crypto lending into about 18% a year, using a one-click loop with no manual rounds and no bridging.]]></summary>
         <author>
             <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Costlier Debt Could Squeeze AI Data Center Developers]]></title>
-        <id>https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers</id>
-        <link href="https://thedefiant.io/frontier/infrastructure/costlier-debt-could-squeeze-ai-data-center-developers"/>
-        <updated>2026-12-31T05:34:13.000Z</updated>
-        <summary type="html"><![CDATA[On $10 million of debt per megawatt, a 1.5-percentage-point rise in borrowing costs would absorb about 40% of the gap between VanEck’s first- and second-half 2026 lease averages.]]></summary>
-        <author>
-            <name>The Defiant</name>
         </author>
     </entry>
     <entry>
