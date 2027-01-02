@@ -1,10 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2027-01-02T02:31:22.763Z</id>
+    <id>urn:2027-01-02T09:55:14.306Z</id>
     <title>web3::cave</title>
-    <updated>2027-01-02T02:31:22.763Z</updated>
+    <updated>2027-01-02T09:55:14.306Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Bitmax Completes Bitcoin Exit, Taking Payment in Tether]]></title>
+        <id>https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether</id>
+        <link href="https://thedefiant.io/converge/tradfi-and-fintech/bitmax-completes-bitcoin-exit-taking-payment-in-tether"/>
+        <updated>2027-01-02T09:32:58.000Z</updated>
+        <summary type="html"><![CDATA[The South Korean company received 25.07 million USDT. Its pre-sale valuation of the deal was about half the reported purchase cost.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Espresso’s Bitcoin Quantum Test Ran Without an Upgrade]]></title>
+        <id>https://thedefiant.io/news/security/espresso-s-bitcoin-quantum-test-ran-without-an-upgrade</id>
+        <link href="https://thedefiant.io/news/security/espresso-s-bitcoin-quantum-test-ran-without-an-upgrade"/>
+        <updated>2027-01-02T08:20:12.000Z</updated>
+        <summary type="html"><![CDATA[The December experiment went through Bitcoin’s public network like a regular payment. The design aims to protect only coins moved into a special lock.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Arthur Hayes Says He Sold Portfolio and Will Hold T-Bills]]></title>
+        <id>https://thedefiant.io/news/markets/arthur-hayes-says-he-sold-portfolio-and-will-hold-t-bills</id>
+        <link href="https://thedefiant.io/news/markets/arthur-hayes-says-he-sold-portfolio-and-will-hold-t-bills"/>
+        <updated>2027-01-02T07:04:31.000Z</updated>
+        <summary type="html"><![CDATA[The BitMEX co-founder cited uncertainty over the US-Iran war, less than three weeks after saying he was taking on more crypto risk at Maelstrom.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zcash’s Shielded Transaction Share More Than Doubles]]></title>
+        <id>https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles</id>
+        <link href="https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles"/>
+        <updated>2027-01-02T04:26:47.000Z</updated>
+        <summary type="html"><![CDATA[ZecBlock data put the year-end share at 49%, below a reported majority, even as the amount of ZEC held in shielded pools fell.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Grok 5 Outscores GPT-6.3 Astra in Low-Effort Benchmark]]></title>
+        <id>https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark</id>
+        <link href="https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark"/>
+        <updated>2027-01-02T04:10:25.000Z</updated>
+        <summary type="html"><![CDATA[Artificial Analysis estimated 1.4 minutes per benchmark task for both models, at 47 cents for Grok 5 and 41 cents for Astra.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alby Says It Shut Down Systems After a Security Breach]]></title>
+        <id>https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach</id>
+        <link href="https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach"/>
+        <updated>2027-01-02T04:08:44.000Z</updated>
+        <summary type="html"><![CDATA[The Bitcoin wallet provider said the breach affected hosted Alby Hubs. Its initial statement did not address whether users’ funds were taken.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[California Requires Human Teachers in Public Schools]]></title>
+        <id>https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools</id>
+        <link href="https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools"/>
+        <updated>2027-01-02T03:25:12.000Z</updated>
+        <summary type="html"><![CDATA[The staffing rule also covers other school employees and contractors, but it does not ban AI tools or set a minimum amount of human-led instruction.]]></summary>
+        <author>
+            <name>The Defiant</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ZODL Founder Alleges Pressure Over Zcash Security Poll]]></title>
         <id>https://thedefiant.io/news/blockchains/zodl-founder-alleges-pressure-over-zcash-security-poll</id>
@@ -933,276 +1003,6 @@
         <summary type="html"><![CDATA[The split extended to chipmaking equipment: Applied Materials and Lam Research fell about 15% over the same 20 sessions, while ASML’s US-listed shares gained.]]></summary>
         <author>
             <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alibaba’s Qwen Audio 4 Live Alpha Tops Customer-Service Test]]></title>
-        <id>https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test</id>
-        <link href="https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test"/>
-        <updated>2026-12-31T08:58:01.000Z</updated>
-        <summary type="html"><![CDATA[The alpha completed more simulated tasks than Qwen Audio 3.1 Realtime Flash, but cost more in a separate audio test and ranked lower in blind caller preference.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TRON Sets Jan. 25 Deadline for Mandatory Node Upgrade]]></title>
-        <id>https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade</id>
-        <link href="https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade"/>
-        <updated>2026-12-31T08:41:56.000Z</updated>
-        <summary type="html"><![CDATA[Antisthenes changes how nodes download blocks. Stricter rules for validating signatures in blocks and closing the remaining Bancor pool operations require onchain votes.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Crypto.com Warns of Possible Exchange Data Exposure]]></title>
-        <id>https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure</id>
-        <link href="https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure"/>
-        <updated>2026-12-31T08:27:06.000Z</updated>
-        <summary type="html"><![CDATA[The company says it contacted all potentially affected Exchange customers and that their funds were never at risk.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meteora Says Fees Put 3.9 Million Positions in Profit]]></title>
-        <id>https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit</id>
-        <link href="https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit"/>
-        <updated>2026-12-31T08:10:16.000Z</updated>
-        <summary type="html"><![CDATA[In a review of 16.9 million closed positions on the Solana protocol, 60.8% were profitable in dollar terms when fee income was counted, up from 37.6% without it.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Most Major Altcoins Fell Less Than Bitcoin in Selloff]]></title>
-        <id>https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff</id>
-        <link href="https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff"/>
-        <updated>2026-12-31T08:07:41.000Z</updated>
-        <summary type="html"><![CDATA[Bitcoin fell 21.5% in the 30 days through Dec. 22, when a broader 90-day gauge was below its altcoin-season threshold.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Start 2027 With 13%+ on Your Stablecoins]]></title>
-        <id>https://news.todayindefi.com/p/start-2027-with-13-on-your-stablecoins</id>
-        <link href="https://news.todayindefi.com/p/start-2027-with-13-on-your-stablecoins"/>
-        <updated>2026-12-31T08:05:14.000Z</updated>
-        <summary type="html"><![CDATA[Selected picks across USD stables. APYs are current as of today — verify live before entering.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Arisk Links Bittensor Hack Funds to Cross-Chain Wallet Network]]></title>
-        <id>https://thedefiant.io/news/hacks/arisk-links-bittensor-hack-funds-to-cross-chain-wallet-network</id>
-        <link href="https://thedefiant.io/news/hacks/arisk-links-bittensor-hack-funds-to-cross-chain-wallet-network"/>
-        <updated>2026-12-31T08:05:12.000Z</updated>
-        <summary type="html"><![CDATA[Arisk said the network spans at least 12 blockchains and tied it to 19 incidents. The transfers do not establish who controlled the wallets.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia’s SceneAnything Turns Video Into Editable 3D Scenes]]></title>
-        <id>https://thedefiant.io/frontier/ai/nvidia-s-sceneanything-turns-video-into-editable-3d-scenes</id>
-        <link href="https://thedefiant.io/frontier/ai/nvidia-s-sceneanything-turns-video-into-editable-3d-scenes"/>
-        <updated>2026-12-31T07:23:08.000Z</updated>
-        <summary type="html"><![CDATA[Creators can download 100 Blender scenes and change the lighting or move objects. The release does not include the software for converting their own footage.]]></summary>
-        <author>
-            <name>The Defiant</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Farm 18% on USDT Without Manual Loops or Bridging]]></title>
-        <id>https://news.todayindefi.com/p/farm-18-on-usdt-without-manual-loops</id>
-        <link href="https://news.todayindefi.com/p/farm-18-on-usdt-without-manual-loops"/>
-        <updated>2026-12-31T05:39:51.000Z</updated>
-        <summary type="html"><![CDATA[This week’s premium farm turns a steady 4.6% from institutional crypto lending into about 18% a year, using a one-click loop with no manual rounds and no bridging.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Judge Blocks Stock Perps Trading, Register Extended Perp Airdrop]]></title>
-        <id>https://news.todayindefi.com/p/judge-blocks-stock-perps-trading</id>
-        <link href="https://news.todayindefi.com/p/judge-blocks-stock-perps-trading"/>
-        <updated>2026-12-30T07:50:26.000Z</updated>
-        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A “Fair” Tokenless Exchange That Pays Takers to Trade]]></title>
-        <id>https://news.todayindefi.com/p/a-fair-tokenless-exchange-that-pays</id>
-        <link href="https://news.todayindefi.com/p/a-fair-tokenless-exchange-that-pays"/>
-        <updated>2026-12-30T05:47:35.000Z</updated>
-        <summary type="html"><![CDATA[Most onchain exchanges run on cloud servers, where the fastest bots quietly win.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[X Layer Hits Record TVL, Up 18% Last Week]]></title>
-        <id>https://news.todayindefi.com/p/x-layer-hits-record-tvl-up-18-last</id>
-        <link href="https://news.todayindefi.com/p/x-layer-hits-record-tvl-up-18-last"/>
-        <updated>2026-12-29T08:08:47.000Z</updated>
-        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[5 TVL Gainers and the Yields Behind Them: Up to 12%]]></title>
-        <id>https://news.todayindefi.com/p/5-tvl-gainers-and-the-yields-behind</id>
-        <link href="https://news.todayindefi.com/p/5-tvl-gainers-and-the-yields-behind"/>
-        <updated>2026-12-29T06:33:58.000Z</updated>
-        <summary type="html"><![CDATA[These gains are deposits, with one exception. We split each protocol’s change into tokens added and price moves, using DefiLlama’s token balances for Dec 21 to 28.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Circle Bets $300M on Variational, Pendle Loop Goes Zero-Fee]]></title>
-        <id>https://news.todayindefi.com/p/circle-bets-300m-on-variational-pendleloop</id>
-        <link href="https://news.todayindefi.com/p/circle-bets-300m-on-variational-pendleloop"/>
-        <updated>2026-12-28T08:00:36.000Z</updated>
-        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Premium Guide: Earn 17%+ Rewards APR on USDT]]></title>
-        <id>https://news.todayindefi.com/p/premium-guide-earn-17-rewards-apr</id>
-        <link href="https://news.todayindefi.com/p/premium-guide-earn-17-rewards-apr"/>
-        <updated>2026-12-28T05:29:37.000Z</updated>
-        <summary type="html"><![CDATA[Today’s premium farm is a promo-boosted way to earn high-teens yield on plain USDT, and you don’t need to bridge, loop or leave your exchange app to get it.]]></summary>
-        <author>
-            <name>Stephen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[14% on Stables Without Leverage, 10% on PayPal's Dollar]]></title>
-        <id>https://news.todayindefi.com/p/14-on-stables-without-leverage-10</id>
-        <link href="https://news.todayindefi.com/p/14-on-stables-without-leverage-10"/>
-        <updated>2026-12-24T08:05:26.000Z</updated>
-        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amplify Fixed Yield For 30%+ APY]]></title>
-        <id>https://news.todayindefi.com/p/30-apy-on-a-rwa-backed-stablecoin</id>
-        <link href="https://news.todayindefi.com/p/30-apy-on-a-rwa-backed-stablecoin"/>
-        <updated>2026-12-24T06:02:20.000Z</updated>
-        <summary type="html"><![CDATA[While most stablecoin yields have compressed, we’ve found a farm offering over 30% APY on an asset with one of DeFi's more interesting backing structures.]]></summary>
-        <author>
-            <name>Stephen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ink Launching Token, Circle Invests in Variational]]></title>
-        <id>https://news.todayindefi.com/p/ink-launching-token-circle-invests</id>
-        <link href="https://news.todayindefi.com/p/ink-launching-token-circle-invests"/>
-        <updated>2026-12-23T08:01:38.000Z</updated>
-        <summary type="html"><![CDATA[Today’s News Digest]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New Perps Exchange Where You Earn the Token by Losing]]></title>
-        <id>https://news.todayindefi.com/p/a-new-perps-exchange-where-you-earn</id>
-        <link href="https://news.todayindefi.com/p/a-new-perps-exchange-where-you-earn"/>
-        <updated>2026-12-23T06:26:33.000Z</updated>
-        <summary type="html"><![CDATA[A founding engineer from one of crypto’s biggest perp DEXs and a former trader from the world’s largest CFD broker are building a new exchange for stocks, gold, FX, and crypto, with no leverage cap at all.]]></summary>
-        <author>
-            <name>Stephen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lighter’s Perp Share Doubled in Six Days]]></title>
-        <id>https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six</id>
-        <link href="https://news.todayindefi.com/p/lighters-perp-share-doubled-in-six"/>
-        <updated>2026-12-22T08:02:11.000Z</updated>
-        <summary type="html"><![CDATA[What the on-chain data says about risk this week, and which projects are moving.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Projects to watch and the money-making opportunities]]></title>
-        <id>https://news.todayindefi.com/p/projects-to-watch-and-the-money-making</id>
-        <link href="https://news.todayindefi.com/p/projects-to-watch-and-the-money-making"/>
-        <updated>2026-12-22T06:01:43.000Z</updated>
-        <summary type="html"><![CDATA[Conservative stablecoin yield is still winning.]]></summary>
-        <author>
-            <name>Stephen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Panoptic Pauses After Exploit, Court Shakes Up Ondo's CEO]]></title>
-        <id>https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes</id>
-        <link href="https://news.todayindefi.com/p/initia-exploited-for-35m-court-shakes"/>
-        <updated>2026-12-21T08:01:53.000Z</updated>
-        <summary type="html"><![CDATA[The week’s biggest DeFi stories, hacks and launches, each with an official source.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Premium Guide: Stocks Carry Trade on For 20% APY Without Betting on Prices]]></title>
-        <id>https://news.todayindefi.com/p/premium-guide-stocks-carry-trade</id>
-        <link href="https://news.todayindefi.com/p/premium-guide-stocks-carry-trade"/>
-        <updated>2026-12-21T06:01:59.000Z</updated>
-        <summary type="html"><![CDATA[This week’s alpha: earn yield from the biggest names in tech, without betting on their price.]]></summary>
-        <author>
-            <name>Stephen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[20% Yields That Get Paid In Scary Markets]]></title>
-        <id>https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary</id>
-        <link href="https://news.todayindefi.com/p/20-yields-that-get-paid-in-scary"/>
-        <updated>2026-12-18T08:02:17.000Z</updated>
-        <summary type="html"><![CDATA[By Danger, Today in DeFi Founder]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two 20%+ Risk-Adjusted Farms for a Rough Market]]></title>
-        <id>https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough</id>
-        <link href="https://news.todayindefi.com/p/two-adjusted-risk-farms-for-a-rough"/>
-        <updated>2026-12-18T07:20:03.000Z</updated>
-        <summary type="html"><![CDATA[Picked by Danger, Today in DeFi Founder]]></summary>
-        <author>
-            <name>𝕯𝖆𝖓𝖌𝖊𝖗</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Farm 15% Low-Risk Stablecoin Yields]]></title>
-        <id>https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr</id>
-        <link href="https://news.todayindefi.com/p/low-risk-stable-yields-for-18-apr"/>
-        <updated>2026-12-17T08:02:00.000Z</updated>
-        <summary type="html"><![CDATA[Selected picks across USD stables and ETH. APYs are current as of today — verify live before entering.]]></summary>
-        <author>
-            <name>Today in DeFi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PT USDat Looping on Morpho XLayer For up to 20% APR]]></title>
-        <id>https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer</id>
-        <link href="https://news.todayindefi.com/p/pt-usdat-looping-on-morpho-xlayer"/>
-        <updated>2026-12-17T05:14:45.000Z</updated>
-        <summary type="html"><![CDATA[The short version]]></summary>
-        <author>
-            <name>Stephen</name>
         </author>
     </entry>
     <entry>
